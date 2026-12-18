@@ -45,6 +45,12 @@ jobs:
           if [ ! -d android ]; then npx cap add android; fi
           npx cap sync android
 
+      - name: Apply Techipedia launcher artwork
+        working-directory: app
+        run: |
+          python -m pip install --disable-pip-version-check Pillow
+          python scripts/generate-android-icons.py
+
       - name: Build debug APK
         working-directory: app/android
         run: |
