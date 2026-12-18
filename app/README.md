@@ -7,7 +7,7 @@ A monochrome, offline-first technology dictionary built with HTML, CSS and vanil
 Serve this folder over HTTP; service workers do not work reliably from file URLs.
 
     cd app
-    npx serve .
+    npx serve web
 
 ## Android packaging
 
