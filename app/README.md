@@ -39,4 +39,4 @@ The current app dataset is a small starter collection, not the 100,000-word corp
 
 ## Native launcher icon
 
-The supplied serif T mark is currently used as the in-app brand mark, favicon and web-app icon. Capacitor's Android launcher icon is a separate native resource and must be generated as Android mipmap assets from the same off-white/black artwork before creating the Play Store AAB. Verify adaptive-icon safe areas and the actual launcher icon on a physical Android device.
+The supplied 512×512 T artwork is stored at web/assets/techipedia-icon.png and is used for the in-app brand mark, favicon, notification icon and web-app icon. Android's launcher icon is a separate native resource: generate the Android mipmap/adaptive-icon assets from this same PNG before creating the Play Store AAB. Verify adaptive-icon safe areas and the actual launcher icon on a physical Android device.
