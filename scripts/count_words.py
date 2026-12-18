@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ENTRY_DIR = ROOT / "data" / "entries"
 INCLUDED_FIELDS = ("term", "definition", "explanation", "howItWorks")
 STATUSES = {"approved", "published"}
-WORD_RE = re.compile(r"(?u)\\b[\\w]+(?:[’'-][\\w]+)*\\b")
+WORD_RE = re.compile(r"(?u)\b[\w]+(?:[’'-][\w]+)*\b")
 
 def strings(value):
     if isinstance(value, str):
