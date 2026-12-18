@@ -1,0 +1,166 @@
+[
+  {
+    "id": "TEC-000001",
+    "term": "Algorithm",
+    "pronunciation": "AL-guh-rith-um",
+    "partOfSpeech": "noun",
+    "category": "algorithms-data-structures",
+    "level": "beginner",
+    "definition": "A finite, clearly specified sequence of steps for solving a problem or carrying out a computation.",
+    "explanation": "An algorithm describes a method for transforming input into an output. It is independent of any particular programming language, although it can be implemented in one. A well-specified algorithm has defined inputs and outputs, unambiguous instructions and a stopping condition. Computer scientists examine correctness, meaning whether the procedure produces the intended result, and efficiency, meaning how its time and memory requirements grow as the input becomes larger. Different algorithms can solve the same problem with different trade-offs. For example, a simple search through a list is easy to implement but may take longer than a suitable indexed lookup when the collection is large.",
+    "howItWorks": "A problem is represented as inputs and a desired result. The algorithm applies ordered operations, decisions and repetitions. It terminates when its stopping condition is reached and returns an output. Performance is often described using time and space complexity.",
+    "examples": [
+      {
+        "title": "Find the largest number",
+        "description": "Keep the first number as the current maximum. Examine each remaining number and replace the maximum whenever a larger value appears. The final stored value is the largest.",
+        "language": "JavaScript",
+        "code": "function maxValue(numbers) {\\n  if (numbers.length === 0) throw new Error('Array is empty');\\n  let max = numbers[0];\\n  for (const value of numbers) {\\n    if (value > max) max = value;\\n  }\\n  return max;\\n}\\nconsole.log(maxValue([4, 9, 2, 7])); // 9",
+        "expectedOutput": "9",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A teacher wants the highest score in a class list.",
+        "application": "A maximum-finding algorithm examines each score and retains the largest value seen so far.",
+        "outcome": "The highest score is found in one pass without sorting the entire list.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes a solution precise and repeatable.",
+      "Can be analysed before choosing a programming language.",
+      "Allows alternative solutions to be compared."
+    ],
+    "limitations": [
+      "A correct algorithm may still be too slow or memory-intensive for a large input.",
+      "An incorrectly defined problem can lead to a procedure that solves the wrong task."
+    ],
+    "relatedTerms": [
+      "data structure",
+      "time complexity",
+      "pseudocode",
+      "flowchart"
+    ],
+    "references": [
+      {
+        "title": "NIST Dictionary of Algorithms and Data Structures",
+        "url": "https://www.nist.gov/dads",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000002",
+    "term": "Binary",
+    "pronunciation": "BY-nuh-ree",
+    "partOfSpeech": "noun and adjective",
+    "category": "computer-fundamentals",
+    "level": "beginner",
+    "definition": "A base-two numeral system that uses only the digits 0 and 1.",
+    "explanation": "Binary is a positional number system. Each digit position represents a power of two, beginning with 2 to the power of zero at the right. The value of a binary number is the sum of the place values whose digits are 1. Digital electronic systems commonly use two distinguishable states, making binary a practical foundation for representing numbers, instructions, text, images and other information. A single binary digit is called a bit. Groups of bits can be interpreted as integers, characters, colours, machine instructions or parts of a file, depending on the encoding and data format being used.",
+    "howItWorks": "For example, binary 1101 equals 1×8 + 1×4 + 0×2 + 1×1, which is 13 in decimal. The same bit pattern can represent something else when interpreted under a different encoding or data type.",
+    "examples": [
+      {
+        "title": "Convert 1101 to decimal",
+        "description": "Add the place values associated with the 1 digits: 8 + 4 + 0 + 1.",
+        "language": "text",
+        "code": "1101₂ = 13₁₀",
+        "expectedOutput": "13 in decimal",
+        "tested": true
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A computer stores a digital image.",
+        "application": "Pixel colour and image metadata are encoded as bit patterns and interpreted according to the image format.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Two-state representation suits electronic switching circuits.",
+      "Provides a common basis for digital computation and storage."
+    ],
+    "limitations": [
+      "Long binary strings are difficult for people to read directly.",
+      "A bit pattern needs an agreed data type or encoding to give it meaning."
+    ],
+    "relatedTerms": [
+      "bit",
+      "byte",
+      "hexadecimal",
+      "Boolean logic",
+      "digital logic"
+    ],
+    "references": [
+      {
+        "title": "Computer Systems: A Programmer's Perspective",
+        "url": "https://csapp.cs.cmu.edu/",
+        "publisher": "Carnegie Mellon University"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000003",
+    "term": "Application programming interface (API)",
+    "pronunciation": "ap-li-KAY-shun PROH-gram-ing IN-ter-fays",
+    "partOfSpeech": "noun",
+    "acronymExpansion": "Application programming interface",
+    "aliases": [
+      "API"
+    ],
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "A defined interface through which one software component or system can request services or exchange data with another.",
+    "explanation": "An API describes the operations a software component makes available and the rules a consumer must follow to use them. It may be a set of function calls inside a program, an interface between operating-system services, or a network interface used by separate applications. A web API commonly uses HTTP methods and structured data such as JSON. A useful API contract documents inputs, outputs, errors, authentication requirements, limits and compatibility expectations. The contract is distinct from the internal implementation: developers can change internal code while preserving the documented behaviour expected by clients.",
+    "howItWorks": "A client makes a request that follows the interface contract. The receiving component validates the request, performs the operation and returns a result or a defined error. Network APIs may additionally use authentication, authorisation, rate limiting and encrypted transport.",
+    "examples": [
+      {
+        "title": "Fetch JSON from an endpoint",
+        "description": "This JavaScript example requests a resource, checks the HTTP status and parses JSON. example.com is illustrative; replace it with a real documented endpoint before running.",
+        "language": "JavaScript",
+        "code": "async function loadResource() {\\n  const response = await fetch('https://example.com/api/items');\\n  if (!response.ok) throw new Error(`HTTP ${response.status}`);\\n  return response.json();\\n}",
+        "expectedOutput": "A parsed JavaScript value if the endpoint returns valid JSON.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A mobile dictionary app needs a catalogue update.",
+        "application": "The app can request a versioned API resource, validate the response and cache approved dictionary data for offline use.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Allows components to integrate without sharing internal implementation.",
+      "Supports reuse, automation and independent development."
+    ],
+    "limitations": [
+      "A remote API introduces network and service-availability dependencies.",
+      "Poor versioning or weak access control can create compatibility and security problems."
+    ],
+    "securityNotes": [
+      "Use HTTPS for network APIs.",
+      "Validate inputs and enforce authorisation on the server.",
+      "Never embed long-lived private secrets in a distributed client application."
+    ],
+    "relatedTerms": [
+      "REST",
+      "HTTP",
+      "JSON",
+      "SDK",
+      "authentication",
+      "rate limiting"
+    ],
+    "references": [
+      {
+        "title": "MDN Web APIs",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/API",
+        "publisher": "MDN Web Docs"
+      }
+    ],
+    "status": "draft"
+  }
+]
