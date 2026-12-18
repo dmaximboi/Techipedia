@@ -162,5 +162,211 @@
       }
     ],
     "status": "draft"
+  },
+  {
+    "id": "TEC-000004",
+    "term": "Bit",
+    "category": "computer-fundamentals",
+    "level": "beginner",
+    "definition": "The smallest conventional unit of digital information, representing one of two values: 0 or 1.",
+    "explanation": "Bit is a contraction of binary digit. A bit can represent a Boolean state such as false or true, off or on, or one of two alternatives. Physical systems encode bits using distinguishable states, such as voltage ranges in electronic circuits or magnetic states in storage media. A bit has no fixed meaning by itself; groups of bits are interpreted using a defined representation.",
+    "howItWorks": "A system maps two physical or logical states to 0 and 1. Eight bits form a byte in modern general-purpose computing. Larger groups represent numbers, characters, addresses and encoded data.",
+    "examples": [
+      {
+        "title": "Represent a yes/no answer",
+        "description": "A single bit can encode two possible states.",
+        "code": "0 = No; 1 = Yes",
+        "expectedOutput": "Two possible values."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Digital communication",
+        "application": "Information is encoded into bit sequences and carried as electrical, optical or radio signals."
+      }
+    ],
+    "benefits": [
+      "Simple two-state representation is robust in digital circuits."
+    ],
+    "limitations": [
+      "One bit represents only two states; richer information requires groups of bits."
+    ],
+    "relatedTerms": [
+      "binary",
+      "byte",
+      "bit rate",
+      "Boolean logic"
+    ],
+    "references": [
+      {
+        "title": "NIST Computer Security Resource Center Glossary",
+        "url": "https://csrc.nist.gov/glossary"
+      }
+    ]
+  },
+  {
+    "id": "TEC-000005",
+    "term": "Byte",
+    "category": "computer-fundamentals",
+    "level": "beginner",
+    "definition": "A unit of digital information consisting of eight bits in modern general-purpose computing.",
+    "explanation": "A byte groups eight binary digits into a convenient unit for representing data. It can encode 256 distinct bit patterns. Bytes are used to describe file sizes, memory capacity and encoded text, although a character may occupy more than one byte in encodings such as UTF-8. Storage manufacturers and software tools may use decimal or binary multiples, so the context matters when interpreting KB, MB or GB.",
+    "howItWorks": "Eight bit positions provide 2 to the power of 8, or 256, possible combinations. A program interprets each byte according to a data format, such as an integer, character fragment, pixel component or instruction data.",
+    "examples": [
+      {
+        "title": "Count possible patterns",
+        "description": "Each of eight bit positions has two possible values.",
+        "code": "2^8 = 256 possible patterns",
+        "expectedOutput": "256"
+      }
+    ],
+    "useCases": [
+      {
+        "context": "File storage",
+        "application": "A file system reports how many bytes a document, image or application occupies."
+      }
+    ],
+    "benefits": [
+      "A practical unit for measuring and addressing data."
+    ],
+    "limitations": [
+      "A byte does not always correspond to one human-readable character."
+    ],
+    "relatedTerms": [
+      "bit",
+      "kilobyte",
+      "UTF-8",
+      "word"
+    ],
+    "references": [
+      {
+        "title": "NIST Guide to SI Units",
+        "url": "https://www.nist.gov/pml/owm/metric-si/si-units"
+      }
+    ]
+  },
+  {
+    "id": "TEC-000006",
+    "term": "CPU",
+    "category": "computer-architecture",
+    "level": "beginner",
+    "definition": "The central processing unit is the processor that executes program instructions and coordinates many operations in a computer.",
+    "explanation": "A CPU fetches instructions from memory, decodes their meaning and executes the required operations. Modern processors contain cores, registers, arithmetic and logic units, control logic and cache memory. They communicate with memory and input/output devices through system interconnects. Clock frequency is only one performance factor; instruction efficiency, core count, cache behaviour, thermal limits and the workload also matter.",
+    "howItWorks": "A simplified instruction cycle fetches an instruction, decodes it, obtains operands, performs an operation and stores the result. Modern processors overlap and reorder work to improve throughput while preserving required program behaviour.",
+    "examples": [
+      {
+        "title": "Integer addition",
+        "description": "A processor executes an arithmetic instruction to add values held in registers.",
+        "code": "ADD R1, R2, R3  ; R1 = R2 + R3",
+        "expectedOutput": "The sum is stored in register R1."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A laptop runs a spreadsheet",
+        "application": "The CPU executes application instructions and coordinates calculations, memory access and system services."
+      }
+    ],
+    "benefits": [
+      "General-purpose processing supports a wide range of software."
+    ],
+    "limitations": [
+      "Performance is constrained by heat, power, memory access and workload parallelism."
+    ],
+    "relatedTerms": [
+      "GPU",
+      "register",
+      "cache",
+      "instruction set architecture"
+    ],
+    "references": [
+      {
+        "title": "Intel Developer Documentation",
+        "url": "https://www.intel.com/content/www/us/en/developer/overview.html"
+      }
+    ]
+  },
+  {
+    "id": "TEC-000007",
+    "term": "RAM",
+    "category": "hardware",
+    "level": "beginner",
+    "definition": "Random access memory is a computer's working memory, holding data and instructions that active programs need quickly.",
+    "explanation": "RAM allows locations to be read or written without reading every preceding location. Main memory in personal computers is usually volatile DRAM, meaning its contents are lost when power is removed. Operating systems and applications use RAM for active code, data, caches and buffers. More RAM can improve multitasking and reduce reliance on slower storage, but it does not automatically make every program faster.",
+    "howItWorks": "A memory controller transfers data between RAM and the processor. The operating system allocates memory to processes and reclaims it when no longer needed. When physical memory is scarce, systems may move pages to secondary storage, which is much slower.",
+    "examples": [
+      {
+        "title": "Multitasking",
+        "description": "A browser, editor and music player keep active working data in RAM so the CPU can access it quickly."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A student edits a large presentation while researching online",
+        "application": "RAM holds active application state and recently used data."
+      }
+    ],
+    "benefits": [
+      "Much faster access than ordinary SSD or hard-drive storage.",
+      "Supports simultaneous active programs."
+    ],
+    "limitations": [
+      "Main memory is typically volatile.",
+      "Insufficient capacity can cause paging and slowdowns."
+    ],
+    "relatedTerms": [
+      "DRAM",
+      "cache memory",
+      "virtual memory",
+      "SSD"
+    ],
+    "references": [
+      {
+        "title": "NIST Glossary",
+        "url": "https://csrc.nist.gov/glossary"
+      }
+    ]
+  },
+  {
+    "id": "TEC-000008",
+    "term": "HTML",
+    "category": "web-internet",
+    "level": "beginner",
+    "definition": "HyperText Markup Language is the standard markup language used to structure content on web pages.",
+    "explanation": "HTML describes the meaning and structure of web content using elements represented by tags. Headings, paragraphs, links, images, forms and semantic regions are expressed in an HTML document. A browser parses the document into a Document Object Model (DOM), which scripts and styles can interact with. HTML is not a programming language: it describes document structure rather than general-purpose computational logic.",
+    "howItWorks": "The browser parses HTML tokens into a tree of nodes called the DOM. CSS controls presentation, while JavaScript can respond to events and update the document.",
+    "examples": [
+      {
+        "title": "A basic HTML document",
+        "description": "A minimal document defines a page heading and paragraph.",
+        "code": "<h1>Hello, web</h1><p>A structured page.</p>",
+        "expectedOutput": "A page displaying a heading and paragraph."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A dictionary entry page",
+        "application": "HTML marks the term as a heading, its meaning as a paragraph and examples as structured sections."
+      }
+    ],
+    "benefits": [
+      "Provides interoperable document structure.",
+      "Semantic elements improve accessibility and machine interpretation."
+    ],
+    "limitations": [
+      "HTML alone does not provide advanced styling or application logic."
+    ],
+    "relatedTerms": [
+      "CSS",
+      "JavaScript",
+      "DOM",
+      "accessibility"
+    ],
+    "references": [
+      {
+        "title": "WHATWG HTML Living Standard",
+        "url": "https://html.spec.whatwg.org/"
+      }
+    ]
   }
 ]
