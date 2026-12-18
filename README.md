@@ -83,3 +83,8 @@ Only submit material you wrote or have permission to license. Third-party quotat
 ## Project principles
 
 Accuracy over volume. Clear explanations over jargon. Practical examples over empty definitions. Transparent sources over unsupported claims. Accessibility and offline usability by design.
+
+
+## Application
+
+The first offline-first HTML/CSS/JavaScript application is in [`app/`](app/). It includes local dictionary search, category browsing, word details, IndexedDB bookmarks, a daily word, a monochrome interface and service-worker caching. See [`app/README.md`](app/README.md) for local and Android packaging instructions. The current dataset is a small starter set; the 100,000+ word target remains a long-term editorial goal, not a current count.
