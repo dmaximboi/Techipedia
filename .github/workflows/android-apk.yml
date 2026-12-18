@@ -48,7 +48,7 @@ jobs:
       - name: Apply Techipedia launcher artwork
         working-directory: app
         run: |
-          python -m pip install --disable-pip-version-check Pillow
+          python -m pip install --disable-pip-version-check Pillow CairoSVG
           python scripts/generate-android-icons.py
 
       - name: Build debug APK
