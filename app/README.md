@@ -35,3 +35,8 @@ Replace the generic Buy Me a Coffee URL in index.html with your actual creator p
 ## Dictionary content
 
 The current app dataset is a small starter collection, not the 100,000-word corpus. New entries should follow the JSON schema in the parent schema folder, be reviewed against the editorial standards and have trustworthy references. Do not bulk-generate unverified definitions to inflate the word count.
+
+
+## Native launcher icon
+
+The supplied serif T mark is currently used as the in-app brand mark, favicon and web-app icon. Capacitor's Android launcher icon is a separate native resource and must be generated as Android mipmap assets from the same off-white/black artwork before creating the Play Store AAB. Verify adaptive-icon safe areas and the actual launcher icon on a physical Android device.
