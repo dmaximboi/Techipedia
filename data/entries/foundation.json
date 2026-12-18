@@ -14,7 +14,7 @@
         "title": "Find the largest number",
         "description": "Keep the first number as the current maximum. Examine each remaining number and replace the maximum whenever a larger value appears. The final stored value is the largest.",
         "language": "JavaScript",
-        "code": "function maxValue(numbers) {\\n  if (numbers.length === 0) throw new Error('Array is empty');\\n  let max = numbers[0];\\n  for (const value of numbers) {\\n    if (value > max) max = value;\\n  }\\n  return max;\\n}\\nconsole.log(maxValue([4, 9, 2, 7])); // 9",
+        "code": "function maxValue(numbers) {\n  if (numbers.length === 0) throw new Error('Array is empty');\n  let max = numbers[0];\n  for (const value of numbers) {\n    if (value > max) max = value;\n  }\n  return max;\n}\nconsole.log(maxValue([4, 9, 2, 7])); // 9",
         "expectedOutput": "9",
         "tested": false
       }
@@ -121,7 +121,7 @@
         "title": "Fetch JSON from an endpoint",
         "description": "This JavaScript example requests a resource, checks the HTTP status and parses JSON. example.com is illustrative; replace it with a real documented endpoint before running.",
         "language": "JavaScript",
-        "code": "async function loadResource() {\\n  const response = await fetch('https://example.com/api/items');\\n  if (!response.ok) throw new Error(`HTTP ${response.status}`);\\n  return response.json();\\n}",
+        "code": "async function loadResource() {\n  const response = await fetch('https://example.com/api/items');\n  if (!response.ok) throw new Error(`HTTP ${response.status}`);\n  return response.json();\n}",
         "expectedOutput": "A parsed JavaScript value if the endpoint returns valid JSON.",
         "tested": false
       }
