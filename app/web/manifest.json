@@ -9,9 +9,9 @@
   "theme_color": "#fef9f8",
   "icons": [
     {
-      "src": "./assets/techipedia-mark.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "./assets/techipedia-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
       "purpose": "any maskable"
     }
   ]
