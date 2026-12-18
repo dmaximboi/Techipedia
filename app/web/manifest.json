@@ -9,10 +9,10 @@
   "theme_color": "#fef9f8",
   "icons": [
     {
-      "src": "./assets/techipedia-icon.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "src": "./assets/techipedia-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
   ]
 }
