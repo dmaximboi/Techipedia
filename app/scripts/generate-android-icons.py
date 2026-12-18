@@ -1,8 +1,10 @@
+from io import BytesIO
 from pathlib import Path
+import cairosvg
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "assets" / "techipedia-icon.png"
+SOURCE = ROOT / "web" / "assets" / "techipedia-logo.svg"
 RES = ROOT / "android" / "app" / "src" / "main" / "res"
 
 if not SOURCE.is_file():
@@ -10,10 +12,9 @@ if not SOURCE.is_file():
 if not RES.is_dir():
     raise SystemExit(f"Android resources directory not found: {RES}")
 
-with Image.open(SOURCE) as original:
+png = cairosvg.svg2png(url=str(SOURCE), output_width=1024, output_height=1024)
+with Image.open(BytesIO(png)) as original:
     image = original.convert("RGBA")
-    # Keep the supplied square artwork intact; the warm off-white canvas
-    # makes it safe for Android's circular and squircle launcher masks.
     for density, size in {
         "mdpi": 48, "hdpi": 72, "xhdpi": 96,
         "xxhdpi": 144, "xxxhdpi": 192,
@@ -52,4 +53,4 @@ color = '''<?xml version="1.0" encoding="utf-8"?>
 </resources>
 '''
 (values / "techipedia_icon_background.xml").write_text(color, encoding="utf-8")
-print("Generated Techipedia Android launcher icons from the supplied T artwork.")
+print("Generated all Android launcher icons from the exact supplied Techipedia T SVG.")
