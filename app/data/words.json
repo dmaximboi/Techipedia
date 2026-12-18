@@ -49,7 +49,18 @@
         "publisher": "National Institute of Standards and Technology"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "analogy": "Think of an algorithm as a cooking recipe. The ingredients are the inputs, the ordered instructions are the procedure, and the finished meal is the output. A recipe that says 'cook until ready' without explaining what ready means is incomplete in the same way that an algorithm without a clear stopping condition is incomplete.",
+    "commonMisconceptions": [
+      "An algorithm is not the same thing as a computer programme; a programme is one implementation of an algorithm.",
+      "The fastest algorithm for a tiny input is not necessarily the most efficient choice for a very large input.",
+      "An algorithm does not have to be written in a programming language; it can be expressed in plain language, pseudocode or a flowchart."
+    ],
+    "learningNotes": [
+      "Identify the input, processing steps, output and stopping condition.",
+      "Check correctness before comparing speed.",
+      "Use time and space complexity to reason about how performance changes as input size grows."
+    ]
   },
   {
     "id": "TEC-000002",
@@ -100,7 +111,18 @@
         "publisher": "Carnegie Mellon University"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "analogy": "Binary is like a row of switches, each of which has only two positions: off or on. A computer combines many such positions to represent numbers, text, images, instructions and other information.",
+    "commonMisconceptions": [
+      "Binary is not a different kind of electricity; it is a representation system used by digital hardware.",
+      "A binary digit does not always mean a physical switch is literally off or on; it is a logical state represented by a voltage range or another physical mechanism.",
+      "Binary numbers are not read using ordinary decimal place values."
+    ],
+    "learningNotes": [
+      "Each binary position represents a power of two.",
+      "A bit can hold one of two possible values: 0 or 1.",
+      "Groups of bits can encode numbers, characters, colours and machine instructions."
+    ]
   },
   {
     "id": "TEC-000003",
@@ -161,7 +183,18 @@
         "publisher": "MDN Web Docs"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "analogy": "An API is similar to a clearly defined service counter. You make a request in the format the counter accepts, the service performs an operation, and you receive a response without needing to know the internal machinery.",
+    "commonMisconceptions": [
+      "An API is not necessarily a website or a graphical interface; it is a defined way for software components to communicate.",
+      "An API does not automatically make a service secure. Authentication, authorisation, validation and rate limiting still matter.",
+      "Not every API uses HTTP; APIs can exist inside an operating system, a library or a local application."
+    ],
+    "learningNotes": [
+      "Learn the available operations and their required inputs.",
+      "Understand response formats, status codes and error behaviour.",
+      "Treat API keys and access tokens as secrets and validate data on both sides of a connection."
+    ]
   },
   {
     "id": "TEC-000004",
@@ -203,7 +236,18 @@
         "url": "https://csrc.nist.gov/glossary"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "analogy": "A bit is one yes-or-no answer. A single bit can distinguish between two possibilities, while a group of bits can represent a much larger set of possibilities.",
+    "commonMisconceptions": [
+      "A bit and a byte are not interchangeable; one byte commonly contains eight bits.",
+      "A bit is a unit of information, not a unit of file size by itself.",
+      "A bit rate and a byte rate use different units and should not be confused."
+    ],
+    "learningNotes": [
+      "One bit represents two possible states.",
+      "n bits can represent 2ⁿ distinct patterns.",
+      "Network speeds are commonly expressed in bits per second, while file sizes are commonly expressed in bytes."
+    ]
   },
   {
     "id": "TEC-000005",
@@ -245,7 +289,18 @@
         "url": "https://www.nist.gov/pml/owm/metric-si/si-units"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "analogy": "If a bit is one switch, a byte is a small bundle of switches considered together. Eight bits provide 256 possible patterns, enough to represent a useful range of values and, under a character encoding, parts of written text.",
+    "commonMisconceptions": [
+      "A byte is not always the same as a character; modern text characters can require different numbers of bytes.",
+      "Kilobyte and kibibyte are not identical in strict technical usage.",
+      "A file's size in bytes does not directly tell you how much memory a programme will use while processing it."
+    ],
+    "learningNotes": [
+      "A byte is conventionally eight bits in modern computing.",
+      "Storage units increase by powers of 1,000 in decimal notation or 1,024 in binary notation.",
+      "Encoding determines how byte sequences represent text and other data."
+    ]
   },
   {
     "id": "TEC-000006",
@@ -287,7 +342,18 @@
         "url": "https://www.intel.com/content/www/us/en/developer/overview.html"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "analogy": "The CPU is like the central coordinator in a workshop. It fetches instructions, interprets what they require and carries out operations, while memory and other components supply data and store results.",
+    "commonMisconceptions": [
+      "A higher clock speed alone does not guarantee that one processor is faster than another.",
+      "The CPU is not the only component that affects overall system performance.",
+      "More cores can help with parallel workloads, but software must be able to use those cores effectively."
+    ],
+    "learningNotes": [
+      "The CPU executes machine instructions through repeated processing cycles.",
+      "Core count, architecture, cache, clock behaviour and workload all affect performance.",
+      "The operating system schedules processes and threads to share processor time."
+    ]
   },
   {
     "id": "TEC-000007",
@@ -329,7 +395,18 @@
         "url": "https://csrc.nist.gov/glossary"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "analogy": "RAM is like a work desk. The larger the desk, the more documents and tools you can keep immediately available while working. A full desk forces you to move things elsewhere, which can slow the work down.",
+    "commonMisconceptions": [
+      "RAM is temporary working memory, not a replacement for long-term storage.",
+      "Adding more RAM does not automatically make every task faster.",
+      "Unused RAM is not necessarily wasted; operating systems may use available memory for caching."
+    ],
+    "learningNotes": [
+      "RAM provides fast, directly accessible working storage for active tasks.",
+      "Its contents are generally lost when power is removed.",
+      "Capacity, speed, latency and memory configuration can all influence performance."
+    ]
   },
   {
     "id": "TEC-000008",
@@ -372,6 +449,710 @@
         "url": "https://html.spec.whatwg.org/"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "analogy": "HTML is the structural framework of a building. It identifies the rooms and their purpose; CSS handles much of the visual finish, while JavaScript can add behaviour and interaction.",
+    "commonMisconceptions": [
+      "HTML is a markup language, not a general-purpose programming language.",
+      "HTML alone does not define a complete visual design or interactive application.",
+      "Semantic HTML is more than choosing tags that look right; elements communicate meaning to browsers and assistive technologies."
+    ],
+    "learningNotes": [
+      "Use elements according to their meaning and purpose.",
+      "Keep document structure logical, with headings in a sensible hierarchy.",
+      "Use labels, alternative text and native controls to improve accessibility."
+    ]
+  },
+  {
+    "term": "Database",
+    "category": "databases",
+    "level": "beginner",
+    "definition": "An organised collection of data stored so that it can be searched, retrieved, updated and managed in a controlled way.",
+    "explanation": "A database is more than a folder of files. It is a structured data resource managed through rules and software that help applications store information consistently and retrieve it when needed. A school system, for example, may store student profiles, class enrolments, attendance, assessment results and payment records. The design of the database determines how those facts relate to one another, which values are allowed, how duplicate records are avoided and who is permitted to read or change information. Some databases use tables with rows and columns and support a query language such as SQL. Others use document, key-value, graph or wide-column models to suit different access patterns. Good database design considers data integrity, security, availability, performance, backup and recovery rather than simply choosing a product.",
+    "howItWorks": "An application sends a query or command to a database management system. The system checks permissions and constraints, plans how to perform the operation, reads or changes the relevant data and returns a result. Transactions can group multiple changes so they succeed or fail together.",
+    "analogy": "A database is like a carefully indexed library. The catalogue describes what is available, the shelves hold the material, and library rules control how items are found, borrowed and updated.",
+    "examples": [
+      {
+        "title": "Student records",
+        "description": "A college database can store each student's unique identifier, name, programme and enrolment status. Related tables can store courses and results without repeating every student detail in every record.",
+        "code": "SELECT name, programme FROM students WHERE status = 'active';",
+        "expectedOutput": "A list of active students with their programme information."
+      },
+      {
+        "title": "Inventory tracking",
+        "description": "A shop can store products, current stock, suppliers and sales. A transaction can reduce stock after a confirmed sale so two simultaneous sales do not accidentally overwrite each other's changes."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Education",
+        "application": "Maintain student profiles, attendance, timetables, fees and examination records.",
+        "outcome": "Staff can retrieve consistent information and produce reports without keeping disconnected spreadsheets."
+      },
+      {
+        "context": "E-commerce",
+        "application": "Store product catalogues, customer orders, payment references and stock movements.",
+        "outcome": "The platform can track purchases and inventory while preserving a record of each transaction."
+      }
+    ],
+    "benefits": [
+      "Centralised and organised information management.",
+      "Queries and indexes can make retrieval efficient.",
+      "Constraints and transactions help protect data integrity.",
+      "Access controls and audit records can support security and accountability."
+    ],
+    "limitations": [
+      "Poorly designed schemas can create duplication and inconsistent records.",
+      "A database can become a performance bottleneck without suitable indexing and capacity planning.",
+      "Backups, access control, patching and recovery procedures require ongoing attention."
+    ],
+    "commonMisconceptions": [
+      "A database and a database management system are related but not identical; one is the organised data, while the other is the software used to manage it.",
+      "A database is not automatically secure simply because it requires a password.",
+      "No single database model is best for every workload."
+    ],
+    "learningNotes": [
+      "Identify entities, attributes and relationships before designing tables.",
+      "Use primary keys to identify records and foreign keys to represent relationships.",
+      "Understand transactions, indexes, constraints, backups and permissions."
+    ],
+    "relatedTerms": [
+      "SQL",
+      "Database management system",
+      "Primary key",
+      "Transaction",
+      "Index"
+    ],
+    "status": "published",
+    "id": "TEC-000009",
+    "partOfSpeech": "noun",
+    "pronunciation": ""
+  },
+  {
+    "term": "Operating system",
+    "category": "operating-systems",
+    "level": "beginner",
+    "definition": "System software that manages a computer's hardware resources and provides common services for applications and users.",
+    "explanation": "An operating system coordinates the components that make a computer usable. It manages processes, memory, files, devices, networking, user accounts and permissions. When an application starts, the operating system creates and schedules the process, allocates memory, provides access to files and communicates with hardware through drivers and kernel services. It also separates applications from many hardware details, allowing developers to use consistent interfaces rather than writing a different programme for every device model. Desktop systems, mobile platforms, servers and embedded devices all use operating systems, but their priorities differ. A server operating system may emphasise reliability and remote administration, while a mobile operating system may place greater emphasis on battery use, touch interaction and application sandboxing.",
+    "howItWorks": "The kernel is the privileged core that coordinates processes, memory and device access. Applications request services through system calls and APIs. Drivers help the operating system communicate with hardware, while user interfaces and background services provide additional functionality.",
+    "analogy": "An operating system resembles the manager of a busy workplace. It allocates rooms and equipment, decides which task can use a resource, keeps records organised and enforces rules about access.",
+    "examples": [
+      {
+        "title": "Opening an application",
+        "description": "When a user opens a browser, the operating system loads its executable code, creates a process, assigns memory and schedules its threads for CPU time."
+      },
+      {
+        "title": "Saving a document",
+        "description": "An application asks the operating system to write data to a file. The operating system checks permissions and coordinates the file system and storage device."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Personal computing",
+        "application": "Provide a desktop, manage files, connect peripherals and run productivity software.",
+        "outcome": "Users can work with hardware through a consistent environment."
+      },
+      {
+        "context": "Servers",
+        "application": "Manage network services, user permissions, processes and storage for hosted applications.",
+        "outcome": "Multiple services can run in a controlled and maintainable environment."
+      }
+    ],
+    "benefits": [
+      "Provides a common platform for applications.",
+      "Coordinates competing demands for processor, memory and devices.",
+      "Enforces user permissions and process isolation.",
+      "Offers file, networking and device services."
+    ],
+    "limitations": [
+      "Operating systems can contain security vulnerabilities and require updates.",
+      "A system can become unstable when drivers or applications conflict.",
+      "Resource management has overhead and cannot remove hardware limitations."
+    ],
+    "commonMisconceptions": [
+      "An operating system is not the same as a graphical user interface; the interface is only one part of the overall system.",
+      "The kernel is not the entire operating system, although it is a central component.",
+      "A computer can run without a conventional desktop interface, as many servers and embedded systems do."
+    ],
+    "learningNotes": [
+      "Learn the roles of the kernel, shell, file system and device drivers.",
+      "Distinguish a process from a thread.",
+      "Understand permissions, scheduling, virtual memory and system calls."
+    ],
+    "relatedTerms": [
+      "Kernel",
+      "Process",
+      "Thread",
+      "File system",
+      "Device driver"
+    ],
+    "status": "published",
+    "id": "TEC-000011",
+    "partOfSpeech": "noun",
+    "pronunciation": ""
+  },
+  {
+    "term": "IP address",
+    "category": "networking",
+    "level": "beginner",
+    "definition": "A numerical address assigned to a network interface so that devices can be identified and data can be routed across an Internet Protocol network.",
+    "explanation": "An IP address provides a logical addressing system for moving packets between network interfaces. IPv4 addresses contain 32 bits and are commonly written as four decimal numbers separated by dots, such as 192.0.2.10. IPv6 uses 128 bits and is written in hexadecimal groups, allowing a vastly larger address space. An address may be public or private, static or dynamically assigned. Routers examine destination addresses and forwarding information to move packets towards their destination. An IP address identifies a network endpoint at a particular time and within a particular addressing context; it does not necessarily identify a person or a permanent physical device. Network address translation, shared connections, VPNs and dynamic allocation all affect how an address appears to external services.",
+    "howItWorks": "A device receives an address manually or through a configuration service such as DHCP. When it sends an IP packet, the source and destination addresses are included in the packet header. Routers use routing tables to decide where to forward the packet next.",
+    "analogy": "An IP address is like a delivery address for network traffic. It tells the network where a packet should be delivered, although the route may pass through several sorting points before reaching its destination.",
+    "examples": [
+      {
+        "title": "Private home network",
+        "description": "A router may assign a laptop an address such as 192.168.1.20 while the router uses a separate public address for communication with the wider internet."
+      },
+      {
+        "title": "IPv6 notation",
+        "description": "An IPv6 address such as 2001:db8::10 represents a 128-bit address. The shortened notation omits leading zeroes and compresses a sequence of zero groups."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Network communication",
+        "application": "Address packets so routers can forward them between networks.",
+        "outcome": "Devices can exchange data across local networks and the internet."
+      },
+      {
+        "context": "Network administration",
+        "application": "Use address ranges and subnetting to organise devices and apply routing or firewall rules.",
+        "outcome": "Networks can be segmented and managed more predictably."
+      }
+    ],
+    "benefits": [
+      "Enables logical addressing across interconnected networks.",
+      "Supports routing between different network segments.",
+      "IPv6 provides a very large address space."
+    ],
+    "limitations": [
+      "An IP address alone does not prove a user's identity or exact physical location.",
+      "Dynamic addressing can cause an endpoint's address to change.",
+      "Misconfigured subnet masks or routes can prevent communication."
+    ],
+    "commonMisconceptions": [
+      "An IP address is not a person's permanent identity.",
+      "A private IP address is not directly routable across the public internet in the same way as a public address.",
+      "IPv4 and IPv6 are different protocol versions, not merely two display formats for the same address."
+    ],
+    "learningNotes": [
+      "Know the difference between IPv4 and IPv6.",
+      "Understand public and private addressing, subnet masks and default gateways.",
+      "Remember that routers forward packets using destination addresses and routing tables."
+    ],
+    "relatedTerms": [
+      "Router",
+      "DNS",
+      "DHCP",
+      "Subnet",
+      "Packet"
+    ],
+    "status": "published",
+    "id": "TEC-000013",
+    "partOfSpeech": "noun",
+    "pronunciation": ""
+  },
+  {
+    "term": "Domain Name System (DNS)",
+    "category": "networking",
+    "level": "beginner",
+    "definition": "A distributed naming system that translates human-readable domain names into information such as IP addresses and other service records.",
+    "explanation": "People find websites more easily by using names such as example.com than by memorising numerical IP addresses. DNS provides the distributed directory that connects those names with the records needed by network services. A resolver may answer from its cache or ask DNS servers through a hierarchy that includes root servers, top-level domain servers and authoritative servers. DNS records can contain IPv4 addresses, IPv6 addresses, mail-routing information, aliases and other data. The system is distributed because no single server stores every domain record. Caching improves performance, while time-to-live values indicate how long a record may be reused. DNS is essential to many internet services, but it is not the same as the web itself: email, applications and other services also rely on DNS.",
+    "howItWorks": "A device asks a configured recursive resolver for a domain record. If the answer is not cached, the resolver follows the DNS hierarchy, obtains the authoritative answer, caches it according to its TTL and returns the result to the device.",
+    "analogy": "DNS is like the contacts list on a phone. You choose a familiar name, and the directory supplies the number or destination needed to reach the person or service.",
+    "examples": [
+      {
+        "title": "Looking up a website",
+        "description": "A browser needs an address for a domain. DNS resolution returns an A record for IPv4 or an AAAA record for IPv6, after which the browser can attempt a network connection."
+      },
+      {
+        "title": "Email routing",
+        "description": "Mail servers use MX records to discover which systems accept email for a domain."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Web browsing",
+        "application": "Resolve domain names into network addresses before connecting to web servers.",
+        "outcome": "People can use memorable names rather than numerical addresses."
+      },
+      {
+        "context": "Email delivery",
+        "application": "Publish mail exchange records and related authentication records.",
+        "outcome": "Mail systems can locate receiving servers and check domain-level sending policies."
+      }
+    ],
+    "benefits": [
+      "Makes internet services easier for people to address.",
+      "Distributes responsibility across a scalable hierarchy.",
+      "Caching reduces repeated lookup work and latency."
+    ],
+    "limitations": [
+      "Incorrect or stale records can direct users to unavailable or unintended destinations.",
+      "DNS queries can reveal information about browsing activity unless protected by suitable mechanisms.",
+      "DNS does not itself guarantee that the destination website is trustworthy."
+    ],
+    "commonMisconceptions": [
+      "DNS is not a search engine; it resolves names and records rather than finding pages by topic.",
+      "Changing a DNS record may take time to appear everywhere because of caching and TTL settings.",
+      "A successful DNS lookup does not prove that a website is safe."
+    ],
+    "learningNotes": [
+      "Understand recursive resolvers, authoritative servers and caching.",
+      "Know the common roles of A, AAAA, CNAME, MX and TXT records.",
+      "Separate name resolution from the later connection to a website."
+    ],
+    "relatedTerms": [
+      "IP address",
+      "Resolver",
+      "A record",
+      "CNAME",
+      "HTTPS"
+    ],
+    "status": "published",
+    "id": "TEC-000015",
+    "partOfSpeech": "noun",
+    "pronunciation": ""
+  },
+  {
+    "term": "HTTP",
+    "category": "web-technologies",
+    "level": "beginner",
+    "definition": "The Hypertext Transfer Protocol, an application-layer protocol used for exchanging requests and responses between clients and servers.",
+    "explanation": "HTTP defines how a client, such as a browser or mobile application, requests resources and how a server responds. A request commonly includes a method, a target path, headers and sometimes a body. The server returns a status code, response headers and often a body containing HTML, JSON, an image or another resource. Methods such as GET, POST, PUT, PATCH and DELETE communicate the intended operation, although the actual behaviour depends on the server's implementation. HTTP is designed to be stateless at the protocol level: each request can be understood independently, while applications use cookies, tokens or other mechanisms to maintain sessions. HTTP/1.1, HTTP/2 and HTTP/3 differ in how they handle connections and transport, but they share the central request-response model.",
+    "howItWorks": "A client establishes a connection to a server and sends an HTTP request. The server processes it and returns a response containing a status code and any requested content. Modern HTTPS connections protect HTTP traffic using TLS.",
+    "analogy": "HTTP is like a standard form used between a customer and a service desk. The form states what is being requested, and the desk returns a result with an indication of whether the request succeeded.",
+    "examples": [
+      {
+        "title": "Requesting a page",
+        "description": "A browser can send a GET request for /about. The server may respond with status 200 and an HTML document."
+      },
+      {
+        "title": "Submitting a form",
+        "description": "A client may send a POST request containing form data. The server validates the data and returns a response describing the result."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Websites",
+        "application": "Deliver pages, images, scripts and stylesheets to browsers.",
+        "outcome": "Browsers can retrieve the resources needed to display a site."
+      },
+      {
+        "context": "Web APIs",
+        "application": "Exchange structured JSON requests and responses between applications.",
+        "outcome": "Different software systems can communicate through a standard protocol."
+      }
+    ],
+    "benefits": [
+      "Widely supported across browsers, servers and development platforms.",
+      "Provides standard methods, headers and status codes.",
+      "Supports caching, content negotiation and intermediary proxies."
+    ],
+    "limitations": [
+      "Plain HTTP does not encrypt traffic in transit.",
+      "Applications must implement authentication and authorisation correctly.",
+      "Poorly designed endpoints can expose data or allow unsafe operations."
+    ],
+    "commonMisconceptions": [
+      "HTTP and HTML are different: HTTP is a communication protocol, while HTML is a markup language.",
+      "A 200 status code means the HTTP request was handled successfully, not necessarily that the application-level outcome is what the user expected.",
+      "HTTP is not limited to loading web pages; it is also widely used by APIs."
+    ],
+    "learningNotes": [
+      "Learn the request-response model and common HTTP methods.",
+      "Read status codes and headers rather than relying only on response bodies.",
+      "Use HTTPS for real services that handle user or business data."
+    ],
+    "relatedTerms": [
+      "HTTPS",
+      "URL",
+      "REST API",
+      "Status code",
+      "TLS"
+    ],
+    "status": "published",
+    "id": "TEC-000017",
+    "partOfSpeech": "noun",
+    "pronunciation": ""
+  },
+  {
+    "term": "HTTPS",
+    "category": "web-technologies",
+    "level": "beginner",
+    "definition": "HTTP communication protected by Transport Layer Security (TLS), providing encryption and server authentication for data exchanged over a network.",
+    "explanation": "HTTPS protects the HTTP conversation between a client and a server. TLS helps prevent an observer on the network from reading or silently modifying protected traffic, and certificates allow the client to verify that it is communicating with a server authorised for the requested domain. During a TLS handshake, the parties negotiate cryptographic settings and establish shared session keys. After the handshake, application data is encrypted and integrity-protected. HTTPS does not make a website automatically honest, free of malware or safe to use; it protects the connection to the domain that the browser has verified. A phishing website can also use HTTPS. Correct certificate management, secure application code, strong authentication and careful handling of user data remain necessary.",
+    "howItWorks": "The client connects to the server and performs a TLS handshake. The server presents a certificate, the client validates it and both sides establish cryptographic session keys. HTTP messages are then exchanged inside the protected TLS channel.",
+    "analogy": "HTTPS is like placing a letter inside a sealed, tamper-evident courier envelope and checking the courier's identity. It protects the journey, but it does not guarantee that the letter's contents are truthful.",
+    "examples": [
+      {
+        "title": "Secure sign-in",
+        "description": "A login form should be submitted over HTTPS so credentials are encrypted in transit rather than sent as readable network traffic."
+      },
+      {
+        "title": "Certificate warning",
+        "description": "If a certificate is expired, invalid or issued for another domain, the browser may warn that it cannot reliably authenticate the connection."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Online banking",
+        "application": "Protect account details and transaction requests while they travel between a browser or app and the service.",
+        "outcome": "Network observers cannot casually read or alter the protected session."
+      },
+      {
+        "context": "Public Wi-Fi",
+        "application": "Encrypt communication even when users connect through networks they do not administer.",
+        "outcome": "The connection is less exposed to passive interception and certain active network attacks."
+      }
+    ],
+    "benefits": [
+      "Encrypts data in transit.",
+      "Provides integrity protection against undetected modification.",
+      "Uses certificates to authenticate the server's domain identity."
+    ],
+    "limitations": [
+      "Does not guarantee that the website itself is legitimate or free from malicious content.",
+      "Does not protect data after it has been decrypted on a compromised device or server.",
+      "Certificate and TLS configuration must be maintained correctly."
+    ],
+    "commonMisconceptions": [
+      "The padlock does not mean a website is trustworthy; it means the connection has passed the browser's security checks.",
+      "HTTPS does not replace secure passwords, multi-factor authentication or safe application design.",
+      "HTTPS protects data in transit, not every copy of data stored at either endpoint."
+    ],
+    "learningNotes": [
+      "HTTPS is HTTP carried through TLS.",
+      "Certificate validation is about domain identity and trust, not business reputation.",
+      "Use secure cookies, strong server configuration and modern TLS settings."
+    ],
+    "relatedTerms": [
+      "HTTP",
+      "TLS",
+      "Certificate",
+      "Encryption",
+      "Authentication"
+    ],
+    "status": "published",
+    "id": "TEC-000019",
+    "partOfSpeech": "noun",
+    "pronunciation": ""
+  },
+  {
+    "term": "Encryption",
+    "category": "cybersecurity",
+    "level": "beginner",
+    "definition": "The process of transforming readable information into a protected form using a cryptographic algorithm and key so that only authorised parties can recover the original data.",
+    "explanation": "Encryption is a central tool for protecting confidentiality. A plaintext message is transformed into ciphertext using an algorithm and a key. A party with the appropriate decryption key can recover the original information. Symmetric encryption uses the same secret key, or closely related key material, for encryption and decryption. Asymmetric cryptography uses a public and private key pair and is commonly used for key establishment and digital signatures. Modern secure systems often combine techniques: asymmetric methods help establish a shared secret, then efficient symmetric encryption protects the bulk data. Security depends on sound algorithms, correct implementation, key management and the surrounding system. If a private key is exposed or a weak password protects encrypted data, the protection can fail even when the algorithm itself is strong.",
+    "howItWorks": "The sender selects an algorithm and key, transforms plaintext into ciphertext and sends the result. The recipient uses the correct key and algorithm to decrypt it. Authenticated encryption also provides a way to detect unauthorised changes to the protected data.",
+    "analogy": "Encryption is like placing a document in a locked box. The algorithm describes the lock mechanism, while the key determines who can open it. A strong box is of little use if the key is left beside it.",
+    "examples": [
+      {
+        "title": "Encrypting a file",
+        "description": "A user can encrypt a sensitive document before storing it on a laptop or sending it through a service that should not be able to read its contents."
+      },
+      {
+        "title": "Secure website session",
+        "description": "TLS uses cryptographic techniques to establish session keys and protect data exchanged between a browser and a server."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Messaging",
+        "application": "Protect message contents so that unauthorised parties cannot read them in transit or at rest.",
+        "outcome": "Private conversations gain a confidentiality layer."
+      },
+      {
+        "context": "Data storage",
+        "application": "Encrypt sensitive files, database fields or entire storage volumes.",
+        "outcome": "A stolen storage device is less likely to expose readable information."
+      }
+    ],
+    "benefits": [
+      "Helps preserve confidentiality of stored and transmitted data.",
+      "Can reduce the impact of lost or stolen storage devices.",
+      "Supports secure communication when combined with authentication and integrity controls."
+    ],
+    "limitations": [
+      "Lost keys can make protected data unrecoverable.",
+      "Weak passwords, poor random number generation or incorrect implementation can undermine security.",
+      "Encryption does not prevent every form of attack, such as endpoint compromise or social engineering."
+    ],
+    "commonMisconceptions": [
+      "Encoding and encryption are not the same; encoding changes representation, while encryption is designed to require a key for recovery.",
+      "A hash is not encryption because a secure hash is not intended to be decrypted.",
+      "Encryption alone does not prove who sent a message unless it is combined with suitable authentication mechanisms."
+    ],
+    "learningNotes": [
+      "Distinguish plaintext, ciphertext, algorithms and keys.",
+      "Understand symmetric and asymmetric cryptography.",
+      "Protect key material and use authenticated encryption in modern applications."
+    ],
+    "relatedTerms": [
+      "Cryptography",
+      "Hash function",
+      "TLS",
+      "Public key",
+      "Authentication"
+    ],
+    "status": "published",
+    "id": "TEC-000021",
+    "partOfSpeech": "noun",
+    "pronunciation": ""
+  },
+  {
+    "term": "Cloud computing",
+    "category": "cloud-computing",
+    "level": "beginner",
+    "definition": "The delivery of computing resources such as servers, storage, databases, networking and software over a network, commonly with on-demand provisioning and usage-based pricing.",
+    "explanation": "Cloud computing allows organisations and individuals to use computing capacity without owning and maintaining every physical server themselves. A provider operates data centres and exposes resources through dashboards, APIs and managed services. Customers can provision virtual machines, object storage, databases, networking, application platforms and software. Service models are often described as infrastructure as a service, platform as a service and software as a service, while deployment models include public, private and hybrid cloud. The cloud does not remove the need for architecture, security or operations. Customers still have responsibilities for identity management, data classification, configuration, application security, backups and cost control. The exact division of responsibility depends on the service being used.",
+    "howItWorks": "A provider pools physical infrastructure in data centres and exposes virtualised or managed resources. Customers request resources through a console, API or deployment workflow. The provider handles the underlying facilities and selected layers, while the customer manages the responsibilities defined by the service model.",
+    "analogy": "Cloud computing is like renting a serviced workspace instead of constructing and maintaining your own building. You gain access to facilities when needed, but you still need to manage your people, equipment and the way you use the space.",
+    "examples": [
+      {
+        "title": "Hosting a website",
+        "description": "A developer deploys a web application to a cloud platform. The provider supplies compute, networking and deployment infrastructure while the developer configures the application and its data services."
+      },
+      {
+        "title": "Object storage",
+        "description": "A business stores uploaded documents in a managed object-storage service and controls access through identities and permissions."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Start-ups",
+        "application": "Provision application hosting and managed databases without purchasing physical servers.",
+        "outcome": "A small team can launch and scale a service while paying for the resources it uses."
+      },
+      {
+        "context": "Enterprise operations",
+        "application": "Use cloud services for analytics, backups, disaster recovery and globally distributed applications.",
+        "outcome": "Teams can access managed capabilities across regions and business units."
+      }
+    ],
+    "benefits": [
+      "Reduces the need to own and maintain physical infrastructure.",
+      "Can scale resources as demand changes.",
+      "Offers managed services and automation interfaces.",
+      "Can improve geographic reach and disaster-recovery options when designed correctly."
+    ],
+    "limitations": [
+      "Costs can grow through idle resources, data transfer and unmonitored usage.",
+      "Misconfiguration can expose data or services.",
+      "Provider outages and service changes can affect availability.",
+      "Moving between providers can involve technical and contractual complexity."
+    ],
+    "commonMisconceptions": [
+      "Cloud computing is not simply storing files online; it includes compute, networking, databases and many managed services.",
+      "Cloud services are not automatically cheaper than self-hosting for every workload.",
+      "The provider does not take responsibility for every security decision; responsibilities are shared."
+    ],
+    "learningNotes": [
+      "Understand IaaS, PaaS and SaaS.",
+      "Review the shared-responsibility model before deploying sensitive workloads.",
+      "Plan identity, network boundaries, backups, monitoring and cost controls."
+    ],
+    "relatedTerms": [
+      "Virtual machine",
+      "Container",
+      "Object storage",
+      "Serverless computing",
+      "Infrastructure as a service"
+    ],
+    "status": "published",
+    "id": "TEC-000023",
+    "partOfSpeech": "noun",
+    "pronunciation": ""
+  },
+  {
+    "term": "Machine learning",
+    "category": "artificial-intelligence",
+    "level": "beginner",
+    "definition": "A field of artificial intelligence in which computer systems learn patterns from data to make predictions, classifications or decisions without every rule being explicitly programmed.",
+    "explanation": "Machine learning builds a model by using data and an optimisation process to adjust internal parameters. In supervised learning, examples include inputs paired with known target answers. In unsupervised learning, the system looks for structure in data without supplied labels. Reinforcement learning studies how an agent can learn behaviour through actions and feedback from an environment. A trained model is evaluated on data that was not used for fitting, because performance on training examples alone can be misleading. The quality and representativeness of the data, the choice of model, the evaluation method and the deployment environment all affect usefulness. Machine learning can identify patterns at scale, but it can also reproduce bias, overfit noisy data or fail when real-world conditions differ from the training data.",
+    "howItWorks": "A dataset is prepared and divided for training and evaluation. A learning algorithm adjusts model parameters to reduce an objective such as prediction error. The resulting model is tested on unseen data and, if suitable, deployed to make predictions on new inputs.",
+    "analogy": "Machine learning is like learning to recognise different fruits from many labelled examples. Instead of memorising one fixed rule, the learner adjusts its internal pattern recognition based on repeated examples and feedback.",
+    "examples": [
+      {
+        "title": "Email classification",
+        "description": "A model can learn patterns in labelled messages to estimate whether a new email is spam. Its predictions should be evaluated because false positives can hide legitimate messages."
+      },
+      {
+        "title": "Predicting house prices",
+        "description": "A regression model can learn relationships between features such as location, size and age and known sale prices, then estimate a price for a new property."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Healthcare research",
+        "application": "Analyse medical images or structured data to support research and clinical workflows under appropriate validation and oversight.",
+        "outcome": "Professionals may gain an additional signal for investigation, not an automatic replacement for judgement."
+      },
+      {
+        "context": "Manufacturing",
+        "application": "Use sensor data to identify unusual patterns that may indicate equipment faults.",
+        "outcome": "Maintenance teams can investigate potential problems earlier."
+      }
+    ],
+    "benefits": [
+      "Can identify complex patterns in large datasets.",
+      "Supports prediction, classification, recommendation and anomaly detection.",
+      "Models can improve as suitable data and evaluation processes become available."
+    ],
+    "limitations": [
+      "Models can learn bias or errors present in their training data.",
+      "Overfitting can make a model perform well on training data but poorly on new cases.",
+      "Some models are difficult to interpret and may require careful monitoring after deployment."
+    ],
+    "commonMisconceptions": [
+      "Machine learning is not the same as human understanding or consciousness.",
+      "A model does not become reliable simply because it was trained on a large dataset.",
+      "A prediction is not automatically a causal explanation."
+    ],
+    "learningNotes": [
+      "Separate training, validation and test data appropriately.",
+      "Compare model performance with a meaningful baseline.",
+      "Monitor data quality, bias, drift, errors and real-world impact."
+    ],
+    "relatedTerms": [
+      "Artificial intelligence",
+      "Neural network",
+      "Training data",
+      "Overfitting",
+      "Classification"
+    ],
+    "status": "published",
+    "id": "TEC-000025",
+    "partOfSpeech": "noun",
+    "pronunciation": ""
+  },
+  {
+    "term": "Git",
+    "category": "software-development",
+    "level": "beginner",
+    "definition": "A distributed version-control system used to record changes to files and coordinate development work across branches and repositories.",
+    "explanation": "Git records project history as a sequence of commits. Each commit identifies a snapshot of tracked content and metadata describing the change. Developers can work on separate branches, compare changes, merge work and restore earlier versions. Because Git is distributed, a local repository contains substantial project history and can support many operations without a network connection. A remote repository on a hosting service can be used to share work, review changes and coordinate a team, but Git itself is the version-control system rather than the hosting website. Understanding the difference between the working tree, staging area, local commits and remote branches is essential for using Git safely.",
+    "howItWorks": "Git calculates content identifiers and stores repository objects that represent files, trees, commits and references. A developer edits files, stages selected changes, creates a commit and optionally pushes the resulting history to a remote repository.",
+    "analogy": "Git is like a detailed laboratory notebook for a software project. It records meaningful checkpoints, shows what changed between experiments and lets collaborators work on separate lines of development before combining their results.",
+    "examples": [
+      {
+        "title": "Recording a change",
+        "description": "A developer edits a file, stages it and commits the change with a message explaining its purpose.",
+        "code": "git add app.js\\ngit commit -m \"Improve search behaviour\"",
+        "expectedOutput": "A new commit is created in the current local branch."
+      },
+      {
+        "title": "Sharing work",
+        "description": "A developer sends local commits to a configured remote branch.",
+        "code": "git push origin main",
+        "expectedOutput": "The remote main branch is updated if the push is accepted."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Individual projects",
+        "application": "Track changes, experiment with features and return to known working versions.",
+        "outcome": "Mistakes are easier to investigate and recover from."
+      },
+      {
+        "context": "Team development",
+        "application": "Use branches and pull requests to review work before integrating it into a shared codebase.",
+        "outcome": "Contributors can collaborate with a traceable history."
+      }
+    ],
+    "benefits": [
+      "Provides a detailed history of project changes.",
+      "Supports parallel work through branches.",
+      "Works locally without requiring a constant network connection.",
+      "Makes code review and rollback workflows possible."
+    ],
+    "limitations": [
+      "Merge conflicts require careful resolution.",
+      "A commit history does not replace backups or secure repository access.",
+      "Large binary files can make ordinary Git repositories inefficient without specialised storage."
+    ],
+    "commonMisconceptions": [
+      "Git and GitHub are not the same product; Git is the version-control system, while GitHub is a hosting and collaboration platform.",
+      "A commit is not automatically uploaded to a remote repository.",
+      "Deleting a file in the working tree does not necessarily erase it from repository history."
+    ],
+    "learningNotes": [
+      "Know the working tree, staging area, commits and branches.",
+      "Use meaningful commit messages.",
+      "Review diffs before committing and understand pull, fetch, merge and rebase."
+    ],
+    "relatedTerms": [
+      "Repository",
+      "Commit",
+      "Branch",
+      "Merge conflict",
+      "Version control"
+    ],
+    "status": "published",
+    "id": "TEC-000027",
+    "partOfSpeech": "noun",
+    "pronunciation": ""
+  },
+  {
+    "term": "Firewall",
+    "category": "cybersecurity",
+    "level": "beginner",
+    "definition": "A hardware-based, software-based or cloud-delivered security control that monitors and filters network traffic according to defined rules.",
+    "explanation": "A firewall enforces a boundary policy between networks, devices or workloads. It evaluates traffic characteristics such as source and destination addresses, ports, protocols, connection state and, in some products, application-level content. A rule may allow, deny or log a connection. Network firewalls often protect the boundary between a trusted internal network and an external network, while host-based firewalls control traffic to and from an individual computer. Modern environments may also use cloud security groups, web application firewalls and next-generation firewalls. A firewall is only as effective as its policy and configuration. Overly permissive rules can expose services, while overly restrictive rules can disrupt legitimate operations. Firewalls should be part of a broader security strategy that includes patching, identity controls, monitoring and secure application design.",
+    "howItWorks": "Traffic reaches a firewall enforcement point and is compared with an ordered set of rules or policies. The firewall allows, blocks or records the traffic according to the match. Stateful firewalls also track connection context so replies to permitted sessions can be handled appropriately.",
+    "analogy": "A firewall is like a security checkpoint at the entrance to a building. It checks whether a person or delivery meets the entry rules, but it cannot guarantee that everyone already inside behaves safely.",
+    "examples": [
+      {
+        "title": "Blocking an unused service",
+        "description": "A server firewall can deny inbound traffic to a management port from unapproved networks while allowing the public web ports required by the service."
+      },
+      {
+        "title": "Protecting a web application",
+        "description": "A web application firewall can inspect HTTP requests for patterns associated with common web attacks and apply configured rules."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Office networks",
+        "application": "Restrict incoming and outgoing connections between internal systems and external networks.",
+        "outcome": "Unnecessary network exposure can be reduced."
+      },
+      {
+        "context": "Cloud infrastructure",
+        "application": "Use network security rules to limit which services can reach a database or application instance.",
+        "outcome": "Workloads can be separated and access narrowed to required paths."
+      }
+    ],
+    "benefits": [
+      "Reduces exposure by blocking traffic that is not required.",
+      "Can log connection attempts for investigation.",
+      "Supports network segmentation and layered security."
+    ],
+    "limitations": [
+      "Cannot stop every attack, especially those using permitted traffic or compromised credentials.",
+      "Incorrect rules can block legitimate services or leave dangerous access open.",
+      "Encrypted traffic may limit inspection unless suitable controls are used."
+    ],
+    "commonMisconceptions": [
+      "A firewall is not a complete antivirus or endpoint protection solution.",
+      "A firewall does not make a vulnerable application safe if the required port is open.",
+      "Having a firewall enabled does not mean every rule is correctly configured."
+    ],
+    "learningNotes": [
+      "Apply least privilege to network access rules.",
+      "Review logs and remove obsolete rules.",
+      "Combine network controls with patching, identity security and monitoring."
+    ],
+    "relatedTerms": [
+      "Packet filtering",
+      "Network segmentation",
+      "VPN",
+      "Intrusion detection system",
+      "Web application firewall"
+    ],
+    "status": "published",
+    "id": "TEC-000029",
+    "partOfSpeech": "noun",
+    "pronunciation": ""
   }
 ]
