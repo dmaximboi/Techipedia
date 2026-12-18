@@ -1,1 +1,9 @@
-{"appId":"com.techipedia.app","appName":"Techipedia","webDir":".","bundledWebRuntime":false,"server":{"androidScheme":"https"}}
+{
+  "appId": "com.techipedia.app",
+  "appName": "Techipedia",
+  "webDir": "web",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
