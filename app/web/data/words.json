@@ -202,7 +202,8 @@
         "title": "NIST Computer Security Resource Center Glossary",
         "url": "https://csrc.nist.gov/glossary"
       }
-    ]
+    ],
+    "status": "draft"
   },
   {
     "id": "TEC-000005",
@@ -243,7 +244,8 @@
         "title": "NIST Guide to SI Units",
         "url": "https://www.nist.gov/pml/owm/metric-si/si-units"
       }
-    ]
+    ],
+    "status": "draft"
   },
   {
     "id": "TEC-000006",
@@ -284,7 +286,8 @@
         "title": "Intel Developer Documentation",
         "url": "https://www.intel.com/content/www/us/en/developer/overview.html"
       }
-    ]
+    ],
+    "status": "draft"
   },
   {
     "id": "TEC-000007",
@@ -325,7 +328,8 @@
         "title": "NIST Glossary",
         "url": "https://csrc.nist.gov/glossary"
       }
-    ]
+    ],
+    "status": "draft"
   },
   {
     "id": "TEC-000008",
@@ -367,6 +371,7 @@
         "title": "WHATWG HTML Living Standard",
         "url": "https://html.spec.whatwg.org/"
       }
-    ]
+    ],
+    "status": "draft"
   }
 ]
