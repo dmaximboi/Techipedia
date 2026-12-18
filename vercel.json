@@ -1,0 +1,14 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "rewrites": [
+    {
+      "source": "/app",
+      "destination": "/app/web/index.html"
+    },
+    {
+      "source": "/app/:path*",
+      "destination": "/app/web/:path*"
+    }
+  ]
+}
