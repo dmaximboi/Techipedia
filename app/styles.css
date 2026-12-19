@@ -45,3 +45,13 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
  footer{width:100%;padding:14px 15px calc(18px + env(safe-area-inset-bottom))}
 }
 @media(max-width:360px){.shell{padding-left:12px;padding-right:12px}.daily-card{padding:16px 14px}.brand{font-size:15px}.icon-button{width:37px}}
+
+
+/* Bold, reference-matched menu icon system */
+.menu-icon{width:42px;height:42px;min-width:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:50%;background:#4935f2;color:#fff;font-size:16px;font-weight:900;box-shadow:0 2px 5px rgba(45,35,180,.16);transition:transform .16s ease,background .16s ease}
+.menu-icon svg{display:block;width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.menu-icon .icon-fill{fill:currentColor;stroke:currentColor;stroke-width:1.2}
+.menu-icon-index{font-size:15px;letter-spacing:-1px}
+.menu-list button{gap:16px;min-height:58px;padding:9px 7px;font-size:15px;font-weight:650}
+.menu-list button:hover .menu-icon,.menu-list button:focus-visible .menu-icon{background:#3020d8;transform:scale(1.05)}
+@media(max-width:600px){.menu-icon{width:40px;height:40px;min-width:40px;flex-basis:40px}.menu-icon svg{width:24px;height:24px}.menu-list button{min-height:56px;font-size:15px}}
