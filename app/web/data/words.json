@@ -3884,5 +3884,2865 @@
       "Compare benefits with limitations before selecting an implementation.",
       "Test the result in the environment where it will actually be used."
     ]
+  },
+  {
+    "id": "TEC-000059",
+    "term": "API gateway",
+    "pronunciation": "api gateway",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A managed entry point that receives API requests and routes them to backend services while applying shared policies such as authentication, rate limits, request validation and observability.",
+    "explanation": "An API gateway sits between clients and backend services. It can route requests, validate access tokens, enforce quotas, transform messages and hide internal service addresses. It should handle cross-cutting concerns rather than absorb all business logic. Backend services must still enforce resource-level permissions.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A university portal can expose one public API address while the gateway routes course, student and assessment requests to separate services.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A university portal can expose one public API address while the gateway routes course, student and assessment requests to separate services.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "A gateway can simplify client integration, but it can become a bottleneck or single point of failure. Incorrect token validation or routing can expose services.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000060",
+    "term": "GraphQL",
+    "pronunciation": "graphql",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A query language and execution model for APIs in which clients request a specific shape of data from a typed schema.",
+    "explanation": "GraphQL describes available types, fields and operations in a schema. A client sends a query, and resolver functions obtain the requested values. This can reduce over-fetching when a screen needs related fields from several resources. It does not automatically make an API faster: inefficient resolvers can create many database calls, so query depth, cost and rate limits matter. Mutations represent changes; subscriptions support updates through compatible transports.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A student dashboard can request a student's name, enrolled courses and latest assessment summaries in one query, selecting only the fields the screen needs.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A student dashboard can request a student's name, enrolled courses and latest assessment summaries in one query, selecting only the fields the screen needs.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Flexible queries can reduce unnecessary data transfer, but schema design, resolver performance, caching and field-level authorisation require careful planning.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000061",
+    "term": "Database transaction",
+    "pronunciation": "database transaction",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A logical unit of database work that is committed as a whole or rolled back so partial changes are not left behind.",
+    "explanation": "A transaction groups operations that must satisfy a shared correctness rule. Relational databases commonly describe transaction guarantees through ACID: atomicity, consistency, isolation and durability. Atomicity means all included changes succeed or none do; consistency preserves defined constraints; isolation governs concurrent interactions; durability preserves committed changes through supported failures. Isolation levels involve trade-offs between concurrency and phenomena such as non-repeatable reads or serialization conflicts.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A bank transfer should debit one account and credit another within one transaction. If either update fails, the transaction is rolled back so the system does not keep only half of the transfer.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A bank transfer should debit one account and credit another within one transaction. If either update fails, the transaction is rolled back so the system does not keep only half of the transfer.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Transactions protect data integrity but do not automatically solve distributed workflows. Long transactions can hold locks, reduce throughput or create deadlocks; external payment APIs cannot usually be rolled back by a local database transaction.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000062",
+    "term": "ACID properties",
+    "pronunciation": "acid properties",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "Four commonly cited properties—atomicity, consistency, isolation and durability—that describe important guarantees of database transactions.",
+    "explanation": "ACID is a framework for understanding transaction reliability. Atomicity prevents partial completion. Consistency means a transaction takes the database from one valid state to another while respecting constraints. Isolation controls what concurrent transactions can observe. Durability means committed changes remain recorded despite supported failures. Actual guarantees depend on the database engine, storage configuration and chosen isolation level.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "When registering a student, a transaction might insert the student record and enrolment record together. A constraint failure in the enrolment step should roll back both operations.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "When registering a student, a transaction might insert the student record and enrolment record together. A constraint failure in the enrolment step should roll back both operations.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "ACID does not mean every database is immune to data loss or every transaction is serialised. Developers must understand isolation levels, constraints, backups and durability configuration.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000063",
+    "term": "Database normalisation",
+    "pronunciation": "database normalisation",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A relational database design process that organises tables and relationships to reduce unnecessary duplication and prevent data anomalies.",
+    "explanation": "Normalisation uses relational principles and functional dependencies to structure data. First normal form requires well-formed atomic values and no repeating groups. Second normal form removes partial dependencies on part of a candidate key, and third normal form removes certain transitive dependencies of non-key attributes. Normalisation reduces update, insertion and deletion anomalies. Some systems deliberately denormalise selected data for performance, but they must manage consistency explicitly.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "Instead of repeating a lecturer's phone number in every course registration row, store lecturer details once and reference the lecturer with a foreign key.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "Instead of repeating a lecturer's phone number in every course registration row, store lecturer details once and reference the lecturer with a foreign key.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Normalisation improves integrity and maintainability, but joins can complicate some read-heavy workloads. Denormalisation may be justified after measuring performance, not merely as an early guess.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000064",
+    "term": "Foreign key",
+    "pronunciation": "foreign key",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A database constraint that requires a value in one table to match a referenced candidate or primary key in another table, preserving referential integrity.",
+    "explanation": "A foreign key represents a relationship between tables. An orders table may contain customer_id referencing customers.id. The database can reject an order that refers to a nonexistent customer. Referential actions such as RESTRICT, CASCADE or SET NULL define what happens when a referenced row is updated or deleted. Foreign keys protect relationships at database level even when data is written through different application paths.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "An enrolments table can reference students.id and courses.id so an enrolment cannot refer to a student or course that does not exist.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "An enrolments table can reference students.id and courses.id so an enrolment cannot refer to a student or course that does not exist.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Foreign keys preserve relational consistency but do not replace application authorisation. A valid reference does not prove that the current user is permitted to access the referenced record.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000065",
+    "term": "Primary key",
+    "pronunciation": "primary key",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A column or set of columns chosen to uniquely identify each row in a database table.",
+    "explanation": "A primary key enforces uniqueness and non-null identity for each row. It may be a natural key, such as a carefully chosen official identifier, or a surrogate key, such as a generated integer or UUID. Other tables can reference it through foreign keys. Primary keys should be stable and should not encode mutable business facts unless those facts are genuinely immutable and unique.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A users table may use an internally generated UUID as its primary key while keeping email as a separately constrained unique attribute.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A users table may use an internally generated UUID as its primary key while keeping email as a separately constrained unique attribute.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "A primary key is not automatically secret and should not be treated as an authorisation token. A generated identifier can be difficult to guess, but access checks are still required.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000066",
+    "term": "Environment variable",
+    "pronunciation": "environment variable",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A named value supplied to a process through its execution environment, often used to configure behaviour without hard-coding settings into source code.",
+    "explanation": "Environment variables commonly configure deployment-specific settings such as database connection strings, public base URLs, logging levels and feature flags. They allow the same code artefact to run in development, staging and production with different settings. They are not automatically secure: processes, logs, crash reports or misconfigured deployment tools may expose them. Secrets should be stored in an appropriate secret manager and granted only to processes that need them.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A server can read DATABASE_URL from its environment at startup instead of committing a production database password to a repository.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A server can read DATABASE_URL from its environment at startup instead of committing a production database password to a repository.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Environment variables improve configuration separation but do not provide encryption or access control by themselves. Never expose server-only secrets through frontend build variables or public mobile bundles.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000067",
+    "term": "Semantic versioning",
+    "pronunciation": "semantic versioning",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A version-numbering convention that communicates compatibility expectations through MAJOR.MINOR.PATCH components.",
+    "explanation": "Semantic Versioning commonly uses a version such as 2.4.1. The major component is incremented for incompatible public API changes, the minor component for backward-compatible functionality, and the patch component for backward-compatible bug fixes. Pre-release and build metadata provide additional information. SemVer is meaningful only when a project clearly defines its public API and follows the convention consistently.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A library moving from 1.4.2 to 1.4.3 signals a patch-level fix, while a move from 1.x to 2.0.0 indicates an intended breaking change.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A library moving from 1.4.2 to 1.4.3 signals a patch-level fix, while a move from 1.x to 2.0.0 indicates an intended breaking change.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Version numbers do not guarantee quality or perfect compatibility. Developers must read release notes, test upgrades and understand whether a package follows SemVer strictly.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000068",
+    "term": "Package manager",
+    "pronunciation": "package manager",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A tool that installs, updates, removes and resolves software dependencies for a project or operating environment.",
+    "explanation": "Package managers automate dependency retrieval and version resolution. In JavaScript projects, npm, pnpm and Yarn manage packages and lockfiles. A package manifest describes declared dependencies, while a lockfile records a more exact dependency tree for repeatable installs. Package managers may also run scripts and manage workspaces. Because packages can execute code or influence build output, dependency provenance and lifecycle scripts are security considerations.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A web project can declare a framework and testing library in package.json, then use npm ci in CI to install the versions recorded in package-lock.json.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A web project can declare a framework and testing library in package.json, then use npm ci in CI to install the versions recorded in package-lock.json.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "A package manager cannot guarantee that every dependency is trustworthy or vulnerability-free. Keep dependencies updated, review changes and avoid installing packages solely because their names look familiar.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000069",
+    "term": "Dependency",
+    "pronunciation": "dependency",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "An external library, package, service or component that software relies on to perform some function.",
+    "explanation": "Dependencies let developers reuse capabilities rather than implementing everything themselves. Direct dependencies are declared by a project; transitive dependencies are installed because a direct dependency requires them. Dependencies can introduce vulnerabilities, licence obligations, compatibility constraints and maintenance risk. Lockfiles and automated scanning help teams understand what is included in a build. A dependency should have a clear purpose and acceptable maintenance and security profile.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A web application may depend directly on a database client, while that client brings several transitive packages for protocol handling and connection pooling.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A web application may depend directly on a database client, while that client brings several transitive packages for protocol handling and connection pooling.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "More dependencies can increase functionality but also enlarge the attack surface and maintenance burden. Avoid unnecessary packages and review updates before deploying them.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000070",
+    "term": "Command-line interface (CLI)",
+    "pronunciation": "command-line interface (cli)",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A text-based interface through which a user operates a program by entering commands and arguments in a terminal.",
+    "explanation": "A CLI accepts commands, flags, positional arguments and sometimes interactive prompts. It is useful for automation because commands can be scripted and integrated into build pipelines. A well-designed CLI provides help text, predictable exit codes, clear error messages and safe defaults. Commands may read files, contact remote services or change infrastructure, so their permissions and arguments should be checked before execution.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "The Git command-line tool lets a developer inspect repository status, create commits, switch branches and push changes to a remote repository.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "The Git command-line tool lets a developer inspect repository status, create commits, switch branches and push changes to a remote repository.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "A command can have destructive effects even when it looks short. Read help, verify the current directory and inspect the target environment before running commands that delete, overwrite or deploy resources.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000071",
+    "term": "Application programming interface endpoint",
+    "pronunciation": "application programming interface endpoint",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A specific address or route through which an API exposes an operation or resource.",
+    "explanation": "An endpoint is usually described by a URL path together with an HTTP method, such as GET /api/courses/12. The method and path identify the operation, while headers and request bodies carry additional information. An endpoint definition should document authentication requirements, accepted parameters, response schemas, status codes and error conditions. Endpoints should be versioned or evolved carefully so existing clients are not unexpectedly broken.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A learning platform might expose GET /api/students/42/results to retrieve assessment results for a student, subject to the caller's permissions.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A learning platform might expose GET /api/students/42/results to retrieve assessment results for a student, subject to the caller's permissions.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "A URL being difficult to guess is not access control. Every endpoint must validate the caller and enforce permission checks for the specific resource and action.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000072",
+    "term": "Session management",
+    "pronunciation": "session management",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "The mechanisms used to maintain a user's authenticated state across multiple requests after an initial login.",
+    "explanation": "HTTP is stateless at protocol level, so applications use sessions or tokens to associate later requests with an authenticated identity. A server-side session commonly uses a random session identifier stored in a cookie, while token-based designs may use signed or opaque tokens. Session identifiers must be unpredictable, protected in transit and stored safely. Applications should rotate identifiers after authentication, expire inactive sessions and provide revocation or logout mechanisms. Cookie attributes such as Secure, HttpOnly and SameSite help reduce specific risks.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "After a user signs in, the server creates a session and sends a secure cookie. The browser includes that cookie on later requests, allowing the server to recognise the session.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "After a user signs in, the server creates a session and sends a secure cookie. The browser includes that cookie on later requests, allowing the server to recognise the session.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "A long-lived token is not automatically safer than a server-side session. Token theft, poor storage, missing expiry and weak revocation can create account-takeover risks.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000073",
+    "term": "Cross-origin resource sharing (CORS)",
+    "pronunciation": "cross-origin resource sharing (cors)",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A browser security mechanism that uses HTTP headers to control whether a web page from one origin may read responses from another origin.",
+    "explanation": "An origin is defined by scheme, host and port. Browsers enforce the same-origin policy and use CORS to determine whether a cross-origin web request may expose its response to calling JavaScript. Servers opt in by returning headers such as Access-Control-Allow-Origin and, when appropriate, Access-Control-Allow-Methods and Access-Control-Allow-Headers. Some requests trigger a preflight OPTIONS request. CORS is a browser-enforced response-sharing policy, not authentication and not a general firewall for an API.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A frontend hosted at app.example.com may call an API at api.example.com when the API explicitly allows the frontend origin.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A frontend hosted at app.example.com may call an API at api.example.com when the API explicitly allows the frontend origin.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "CORS does not stop curl, server-to-server clients or malicious programs from sending requests. It does not replace authentication, authorisation or CSRF protection.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000074",
+    "term": "Cross-site request forgery (CSRF)",
+    "pronunciation": "cross-site request forgery (csrf)",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "An attack in which a victim's browser is induced to send an unwanted authenticated request to a website where the victim already has an active session.",
+    "explanation": "CSRF takes advantage of the browser automatically attaching credentials such as cookies to requests. If a sensitive endpoint accepts a request without verifying that it was intentionally initiated by the legitimate site, an attacker may cause a victim's browser to perform an unwanted action. Defences include anti-CSRF tokens, SameSite cookies, origin checks and requiring appropriate request methods and content types. Applications must consider their authentication model and browser behaviour rather than relying on one control alone.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A logged-in administrator could be tricked into visiting an unrelated page that attempts to submit an unintended settings change to the administration site.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A logged-in administrator could be tricked into visiting an unrelated page that attempts to submit an unintended settings change to the administration site.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "CSRF differs from XSS: CSRF abuses authenticated browser request behaviour, while XSS executes attacker-controlled script in a site's browser context. SameSite cookies help but should be part of a broader design.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000075",
+    "term": "Data encryption at rest",
+    "pronunciation": "data encryption at rest",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "The protection of stored data by transforming it into ciphertext using cryptographic keys so unauthorised parties cannot readily read the underlying information.",
+    "explanation": "Encryption at rest protects information stored on devices, disks, database files, backups or object storage. It may be provided by full-disk encryption, database encryption, application-level encryption or cloud storage controls. Key management is central: keys must be protected, rotated according to policy and separated from encrypted data where appropriate. Encryption at rest helps if storage media or backups are exposed, but it does not protect data from an authorised application or attacker who already has access to decryption keys.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A cloud database can encrypt its storage volumes and backups, while an application may additionally encrypt especially sensitive fields before storing them.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A cloud database can encrypt its storage volumes and backups, while an application may additionally encrypt especially sensitive fields before storing them.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Encryption at rest does not replace access controls, secure backups or encryption in transit. If an attacker compromises an application with permission to decrypt data, stored encryption may not prevent access.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000076",
+    "term": "Object storage",
+    "pronunciation": "object storage",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A storage architecture that manages data as objects containing content, metadata and a unique identifier within a bucket-based namespace.",
+    "explanation": "Object storage is designed for large amounts of unstructured data such as images, videos, documents, backups and static assets. Applications interact with objects through APIs rather than treating them as ordinary files in a hierarchical filesystem. Providers commonly offer buckets, access policies, lifecycle rules, versioning and durability features. Object storage is useful for scalable file delivery, but it is not a drop-in replacement for a relational database or low-latency block device.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A learning platform can store uploaded assignment PDFs in a private bucket and keep the file's object key and ownership metadata in its relational database.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A learning platform can store uploaded assignment PDFs in a private bucket and keep the file's object key and ownership metadata in its relational database.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Public access policies can accidentally expose private files. Applications should validate uploads, restrict file types and sizes, use short-lived signed URLs where appropriate and configure lifecycle and backup policies.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000077",
+    "term": "Message queue",
+    "pronunciation": "message queue",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A messaging component that stores messages temporarily so producers and consumers can exchange work asynchronously.",
+    "explanation": "A message queue decouples the system that creates a task from the system that processes it. A producer publishes a message, the queue retains it according to delivery and durability settings, and a consumer retrieves and handles it. Queues can smooth traffic spikes, support retries and allow slow work to run outside an interactive HTTP request. Delivery guarantees vary: some systems provide at-least-once delivery, meaning consumers must handle duplicates. Dead-letter queues can isolate messages that repeatedly fail.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "When a student uploads a large assignment, the API can save the upload and publish a message for a background worker to generate a preview and run checks.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "When a student uploads a large assignment, the API can save the upload and publish a message for a background worker to generate a preview and run checks.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Queues introduce operational complexity and eventual consistency. Consumers should be idempotent, messages should be versioned carefully, and monitoring should detect growing backlogs and repeated failures.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000078",
+    "term": "Background job",
+    "pronunciation": "background job",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A unit of work executed outside the immediate request-response path, often by a worker process or scheduled task.",
+    "explanation": "Background jobs handle tasks that are slow, resource-intensive or do not need to finish before the user receives an initial response. Examples include sending email, generating reports, processing media and synchronising external systems. Jobs may be queued, retried and scheduled. A reliable job system needs idempotency, failure handling, timeouts, observability and a strategy for tasks that repeatedly fail. The user interface should communicate whether work is pending, completed or failed.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "After a user requests a certificate, the platform can queue PDF generation and notify the user when the document is ready.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "After a user requests a certificate, the platform can queue PDF generation and notify the user when the document is ready.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Background processing improves responsiveness but does not guarantee completion. Workers can crash, messages can be duplicated and external services can fail, so job state and retries must be designed deliberately.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000079",
+    "term": "Observability",
+    "pronunciation": "observability",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "The ability to understand a system's internal state from the outputs it produces, commonly through logs, metrics and distributed traces.",
+    "explanation": "Observability helps engineers investigate behaviour they did not explicitly predict in advance. Logs record events and contextual details, metrics measure values over time, and traces follow a request across services. Correlating these signals helps identify latency, errors, saturation and dependency failures. Useful observability requires consistent identifiers, meaningful event names, appropriate retention and careful handling of personal or secret data. Monitoring alerts are built on selected signals, while observability supports deeper diagnosis.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A slow checkout request can be traced from the frontend through the API, payment service and database, while metrics show whether the slowdown affects all users or one dependency.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A slow checkout request can be traced from the frontend through the API, payment service and database, while metrics show whether the slowdown affects all users or one dependency.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Collecting huge volumes of logs does not automatically create observability. Poorly structured signals, missing context and sensitive-data leakage can make a system harder and riskier to operate.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000080",
+    "term": "Throughput",
+    "pronunciation": "throughput",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "The amount of useful work a system completes in a given period, such as requests per second, transactions per minute or bytes per second.",
+    "explanation": "Throughput describes processing capacity over time. It depends on resources, concurrency, workload characteristics, bottlenecks and system design. Increasing the number of workers may raise throughput until another resource becomes saturated. Throughput should be measured alongside latency, error rate and resource use because pushing more work through a system can increase queueing delays or failures.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A service that successfully completes 1,200 requests in one minute has an average throughput of 20 requests per second over that minute.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A service that successfully completes 1,200 requests in one minute has an average throughput of 20 requests per second over that minute.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Throughput is not the same as bandwidth or latency. High throughput does not necessarily mean every request is fast, and peak throughput under a synthetic test may not represent real production behaviour.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000081",
+    "term": "Cache invalidation",
+    "pronunciation": "cache invalidation",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "The process of ensuring that cached data is removed, expired or refreshed when the underlying source changes.",
+    "explanation": "A cache stores copies of data to reduce repeated computation or retrieval. Cache invalidation determines when those copies should no longer be treated as current. Strategies include time-to-live expiry, explicit deletion, versioned keys, write-through updates and event-driven invalidation. Incorrect invalidation can serve stale data or expose one user's private content to another. Cache design should identify which data is safe to cache and how consistency is maintained.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "When a product price changes, the application can invalidate the product cache or write a new versioned cache entry so users do not continue seeing the old price indefinitely.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "When a product price changes, the application can invalidate the product cache or write a new versioned cache entry so users do not continue seeing the old price indefinitely.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Cache invalidation is difficult because multiple cache layers may exist, including application memory, CDN, browser and database caches. A purge at one layer does not necessarily clear the others.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000082",
+    "term": "Feature flag",
+    "pronunciation": "feature flag",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A configuration-controlled switch that changes whether a feature or behaviour is available without requiring a new application deployment for every change.",
+    "explanation": "Feature flags separate deployment from release. Developers can deploy code while keeping a feature disabled, enable it for internal testers, gradually expose it to a percentage of users or turn it off if a problem appears. Flags may be evaluated locally or through a service. They need ownership, expiry and cleanup because old flags create branching complexity. Security-sensitive permissions must never rely solely on a feature flag in the client.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A new dashboard can be enabled for staff first, then for a small user cohort, and finally for everyone after performance and usability checks.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A new dashboard can be enabled for staff first, then for a small user cohort, and finally for everyone after performance and usability checks.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Feature flags can support safer releases but do not replace access control, testing or rollback planning. A client-side flag can be modified by users and must not protect sensitive backend operations.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000083",
+    "term": "Canary deployment",
+    "pronunciation": "canary deployment",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A release strategy that sends a limited portion of production traffic to a new software version before increasing exposure.",
+    "explanation": "Canary deployment reduces release risk by comparing a new version with a known stable version under real traffic. Operators may route a small percentage of requests to the canary and monitor errors, latency, resource usage and business outcomes. If the new version behaves well, traffic is increased; if it performs poorly, traffic is shifted back. A valid comparison requires meaningful metrics and attention to differences in traffic, data and user cohorts.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A platform sends 5 percent of requests to version 2.1 while 95 percent remain on version 2.0, then compares error and latency metrics before expanding the rollout.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A platform sends 5 percent of requests to version 2.1 while 95 percent remain on version 2.0, then compares error and latency metrics before expanding the rollout.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "A small traffic percentage does not guarantee safety if the canary handles a special or high-risk workflow. Database changes and irreversible side effects need compatibility planning.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000084",
+    "term": "Infrastructure as code (IaC)",
+    "pronunciation": "infrastructure as code (iac)",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "The practice of defining and managing infrastructure through machine-readable configuration files and automated tools rather than relying only on manual setup.",
+    "explanation": "IaC makes infrastructure changes reviewable, repeatable and easier to reproduce. Tools such as Terraform, OpenTofu and cloud-native templates describe resources including networks, databases, permissions and compute. A plan or preview can show intended changes before they are applied. State management, secrets, drift detection and access permissions are important parts of a safe workflow. IaC can reduce configuration drift but can also automate destructive mistakes if changes are not reviewed.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A team can define a database, network rules and application hosting configuration in version-controlled files and apply the same reviewed configuration to a new environment.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A team can define a database, network rules and application hosting configuration in version-controlled files and apply the same reviewed configuration to a new environment.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "IaC does not automatically make infrastructure secure or cost-effective. Review plans, protect state files, restrict credentials and avoid storing secret values in plain-text configuration.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000085",
+    "term": "Reverse proxy",
+    "pronunciation": "reverse proxy",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A server that receives requests from clients and forwards them to one or more backend servers, presenting a controlled entry point to those services.",
+    "explanation": "A reverse proxy sits in front of application servers. Clients connect to the proxy rather than directly to each backend. The proxy can route requests by hostname or path, terminate TLS, compress responses, cache content, enforce request limits and hide internal network topology. Unlike a forward proxy, which typically acts on behalf of clients accessing external resources, a reverse proxy acts in front of servers receiving client traffic. It is commonly used with web applications and microservices.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A reverse proxy can route /api requests to an API service and other paths to the frontend while presenting one public domain.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A reverse proxy can route /api requests to an API service and other paths to the frontend while presenting one public domain.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "A misconfigured proxy can become a bottleneck or single point of failure. Forwarded headers must be trusted only from known infrastructure, and caching must not expose private responses.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000086",
+    "term": "Webhook",
+    "pronunciation": "webhook",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "An HTTP callback mechanism through which one service sends an event notification to a URL supplied by another service when a specified event occurs.",
+    "explanation": "A webhook lets a system notify another system about an event without requiring the receiver to repeatedly poll. A payment provider can send an event to a shop when a payment succeeds or fails. The receiving endpoint should verify the sender using the provider's signature mechanism, validate the event, handle duplicates and respond quickly. Delivery may be retried, delayed or occur more than once, so webhook processing should be idempotent and observable.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A payment provider sends a signed payment.succeeded event to a merchant backend, which verifies it and updates the matching order record.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A payment provider sends a signed payment.succeeded event to a merchant backend, which verifies it and updates the matching order record.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Events can be delayed, duplicated or delivered out of order. Public endpoints require strong verification and abuse protection, and receivers need replay and reconciliation procedures.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000087",
+    "term": "Rate limiting",
+    "pronunciation": "rate limiting",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A technique that restricts how many requests or operations a client can perform within a defined period or resource budget.",
+    "explanation": "Rate limiting protects services from excessive usage, accidental request loops, brute-force attempts and certain forms of abuse. A system may apply limits per account, API key, IP address, endpoint or combination of attributes. Common algorithms include fixed window, sliding window, token bucket and leaky bucket. A limit should account for legitimate traffic patterns and return clear feedback when exceeded. Rate limiting is not a complete denial-of-service defence because distributed attackers can use many sources.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A login endpoint can limit repeated attempts per account and IP, while a public API can apply per-key request quotas.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A login endpoint can limit repeated attempts per account and IP, while a public API can apply per-key request quotas.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Shared NAT addresses can cause legitimate users to share an IP limit, while distributed attacks can bypass simplistic controls. Incorrect limits can block legitimate traffic.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000088",
+    "term": "Public-key cryptography",
+    "pronunciation": "public-key cryptography",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A cryptographic approach that uses a mathematically related public key and private key to support operations such as encryption, key agreement and digital signatures.",
+    "explanation": "In asymmetric cryptography, a public key can be shared while the corresponding private key must remain secret. Different algorithms use the pair for different purposes. In public-key encryption, data encrypted for a recipient using their public key can be decrypted using the corresponding private key. In digital signatures, a private key signs data and the public key verifies the signature. Key-agreement protocols establish shared secrets. Modern systems often combine public-key methods with symmetric encryption because symmetric algorithms are efficient for bulk data.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A software publisher signs a release using a protected private key and users verify it using the publisher's trusted public key.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A software publisher signs a release using a protected private key and users verify it using the publisher's trusted public key.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Private-key compromise can undermine security. Public keys need trustworthy identity binding, and incorrect algorithms or parameters can invalidate security assumptions.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000089",
+    "term": "Virtual private network (VPN)",
+    "pronunciation": "virtual private network (vpn)",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A technology that creates an authenticated, protected communication tunnel across an underlying network, commonly allowing remote devices or networks to communicate as though connected through a private network.",
+    "explanation": "A VPN encapsulates traffic and typically encrypts it between VPN endpoints. Remote-access VPNs connect individual devices to an organisation's network, while site-to-site VPNs connect separate locations. Protocols differ in authentication, encryption, routing and performance. A VPN can protect traffic between a device and the VPN endpoint on an untrusted network, but it does not make a user anonymous in every respect or protect against malware and unsafe websites. The VPN provider or organisation operating the endpoint may still observe traffic metadata and, depending on configuration, traffic beyond the tunnel.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "An employee authenticates to an organisation's VPN before accessing internal tools that are not exposed directly to the public internet.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "An employee authenticates to an organisation's VPN before accessing internal tools that are not exposed directly to the public internet.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "A VPN does not protect compromised devices or malicious destinations. It can add latency, and misconfigured DNS or split tunnelling can expose traffic outside the intended route.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000090",
+    "term": "Software development kit (SDK)",
+    "pronunciation": "software development kit (sdk)",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A collection of tools, libraries, documentation, sample code and other resources that helps developers build software for a particular platform, service or technology.",
+    "explanation": "An SDK provides a supported way to integrate with a platform or service. It may include client libraries, command-line tools, compilers, debuggers, emulators, type definitions and examples. A payment provider SDK can simplify creating payment sessions, while an Android SDK provides build tools and platform APIs. An SDK is broader than a single library, although vendors sometimes use the term loosely. Developers remain responsible for correct configuration, error handling and security.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "An Android developer uses the Android SDK to compile, test and package an application for supported platform versions.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "An Android developer uses the Android SDK to compile, test and package an application for supported platform versions.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "SDK versions can introduce breaking changes or vulnerabilities. Client-side SDKs must never contain server-only secret credentials, and developers should review permissions and network behaviour.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000091",
+    "term": "Cross-site scripting (XSS)",
+    "pronunciation": "cross-site scripting (xss)",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A web security vulnerability in which untrusted content is executed as script in another user's browser within the security context of a website.",
+    "explanation": "XSS occurs when an application places untrusted data into a page in a way that the browser interprets as executable markup or script. The content may be stored by the application, reflected in a response or introduced through client-side DOM manipulation. XSS can allow actions as the victim, alter content or expose sensitive page data. Defences include context-aware output encoding, safe DOM APIs, sanitisation when HTML is intentionally allowed, Content Security Policy and secure cookie settings.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A public comment system should render plain user comments as text, not pass them directly into an HTML parser.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A public comment system should render plain user comments as text, not pass them directly into an HTML parser.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Output encoding must match the exact HTML, attribute, URL or script context. Content Security Policy is defence in depth, not a replacement for safe output handling.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000092",
+    "term": "Multi-factor authentication (MFA)",
+    "pronunciation": "multi-factor authentication (mfa)",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "An authentication method that requires a user to prove identity using at least two different categories of evidence.",
+    "explanation": "MFA combines independent authentication factors: something known, such as a password; something possessed, such as a registered security key; or something inherent, such as a biometric characteristic. Two passwords do not count as two factors because both belong to the knowledge category. MFA can reduce the impact of stolen passwords, although strength depends on the method. Passkeys and hardware security keys are generally more resistant to credential phishing than codes users manually type.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A user enters a password and then confirms sign-in with a registered security key or authenticator method.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A user enters a password and then confirms sign-in with a registered security key or authenticator method.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Users can lose enrolled devices, and some MFA methods can be phished. Account recovery must be protected because attackers may target recovery instead of the primary login.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000093",
+    "term": "OAuth 2.0",
+    "pronunciation": "oauth 2.0",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "An authorisation framework that allows a client application to obtain limited access to protected resources on behalf of a resource owner without receiving the owner's password.",
+    "explanation": "OAuth 2.0 defines roles, grants and token-based authorisation flows. A resource owner may approve a client to access specific resources; the client obtains an access token from an authorisation server; and the resource server validates that token before serving data. OAuth is about delegated authorisation, not by itself a complete user-authentication protocol. OpenID Connect adds an identity layer for sign-in use cases. Modern implementations should use appropriate flows such as Authorization Code with PKCE for public clients.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A calendar integration requests permission to read selected events without collecting the user's account password.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A calendar integration requests permission to read selected events without collecting the user's account password.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Incorrect redirect URI or token handling can create serious vulnerabilities. Client secrets cannot be kept confidential inside public mobile or browser applications.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000094",
+    "term": "Cryptographic hash function",
+    "pronunciation": "cryptographic hash function",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A deterministic mathematical function that maps input data of arbitrary length to a fixed-length output called a hash or digest, designed for efficient computation and specific security properties.",
+    "explanation": "A cryptographic hash produces a digest that acts as a compact fingerprint of data. The same input produces the same digest, while a small input change should produce a substantially different-looking result. Secure hash functions aim to make it computationally infeasible to find an input for a chosen digest, a second input with the same digest as a given input, or any two distinct inputs with the same digest. Hashing is not encryption. Passwords should be stored using dedicated password-hashing schemes such as Argon2id, scrypt or bcrypt rather than a fast general-purpose hash alone.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A software publisher can publish a SHA-256 checksum so users can compare the digest of a downloaded file with a trusted expected value.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A software publisher can publish a SHA-256 checksum so users can compare the digest of a downloaded file with a trusted expected value.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "A hash does not provide confidentiality. A checksum is only useful against tampering when the expected value comes from a trusted source, and fast hashes are unsuitable as the only password-storage mechanism.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000095",
+    "term": "Database index",
+    "pronunciation": "database index",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "An auxiliary data structure that helps a database locate rows efficiently without scanning every row in a table for many query patterns.",
+    "explanation": "An index stores selected column values in an organised structure together with references to corresponding rows. Many relational databases use B-tree or B+ tree structures for general-purpose indexes, while other types support text search or geospatial queries. An index can reduce the amount of data a query must examine, but it consumes storage and must be maintained when rows are inserted, updated or deleted. The best index depends on query patterns, selectivity, ordering and the database engine's query planner.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "An index on a frequently searched student number can help a database locate a student's record without scanning the entire table as it grows.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "An index on a frequently searched student number can help a database locate a student's record without scanning the entire table as it grows.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Adding an index does not make every query faster. Too many indexes can slow writes, and the query planner may choose a table scan when it estimates that scan to be cheaper.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000096",
+    "term": "Infrastructure as code (IaC)",
+    "pronunciation": "infrastructure as code (iac)",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "The practice of defining and managing infrastructure through machine-readable configuration files and automated tools rather than relying only on manual setup.",
+    "explanation": "IaC makes infrastructure changes reviewable, repeatable and easier to reproduce. Tools such as Terraform and OpenTofu describe resources including networks, databases, permissions and compute. A plan or preview can show intended changes before they are applied. State management, secrets, drift detection and access permissions are important. IaC can reduce configuration drift but can also automate destructive mistakes if changes are not reviewed.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A team can define a database, network rules and application hosting configuration in version-controlled files and apply the same reviewed configuration to a new environment.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A team can define a database, network rules and application hosting configuration in version-controlled files and apply the same reviewed configuration to a new environment.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "IaC does not automatically make infrastructure secure or cost-effective. Review plans, protect state files, restrict credentials and avoid storing secret values in plain-text configuration.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000097",
+    "term": "Feature flag",
+    "pronunciation": "feature flag",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A configuration-controlled switch that changes whether a feature or behaviour is available without requiring a new application deployment for every change.",
+    "explanation": "Feature flags separate deployment from release. Developers can deploy code while keeping a feature disabled, enable it for internal testers, gradually expose it to a percentage of users or turn it off if a problem appears. Flags may be evaluated locally or through a service. They need ownership, expiry and cleanup because old flags create branching complexity. Security-sensitive permissions must never rely solely on a feature flag in the client.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A new dashboard can be enabled for staff first, then for a small user cohort, and finally for everyone after performance and usability checks.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A new dashboard can be enabled for staff first, then for a small user cohort, and finally for everyone after performance and usability checks.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Feature flags can support safer releases but do not replace access control, testing or rollback planning. A client-side flag can be modified by users and must not protect sensitive backend operations.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000098",
+    "term": "Canary deployment",
+    "pronunciation": "canary deployment",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A release strategy that sends a limited portion of production traffic to a new software version before increasing exposure.",
+    "explanation": "Canary deployment reduces release risk by comparing a new version with a stable version under real traffic. Operators may route a small percentage of requests to the canary and monitor errors, latency, resource use and business outcomes. If the new version behaves well, traffic is increased; if it performs poorly, traffic is shifted back. A valid comparison requires meaningful metrics and attention to differences in traffic, data and user cohorts.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A platform sends 5 percent of requests to version 2.1 while 95 percent remain on version 2.0, then compares error and latency metrics before expanding the rollout.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A platform sends 5 percent of requests to version 2.1 while 95 percent remain on version 2.0, then compares error and latency metrics before expanding the rollout.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "A small traffic percentage does not guarantee safety if the canary handles a special or high-risk workflow. Database changes and irreversible side effects need compatibility planning.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000099",
+    "term": "Message queue",
+    "pronunciation": "message queue",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "A messaging component that stores messages temporarily so producers and consumers can exchange work asynchronously.",
+    "explanation": "A message queue decouples the system that creates a task from the system that processes it. A producer publishes a message, the queue retains it according to delivery and durability settings, and a consumer retrieves and handles it. Queues can smooth traffic spikes, support retries and allow slow work to run outside an interactive HTTP request. Some systems provide at-least-once delivery, meaning consumers must handle duplicates. Dead-letter queues can isolate messages that repeatedly fail.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "When a student uploads a large assignment, the API can publish a message for a background worker to generate a preview and run checks.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "When a student uploads a large assignment, the API can publish a message for a background worker to generate a preview and run checks.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Queues introduce operational complexity and eventual consistency. Consumers should be idempotent, messages should be versioned carefully, and monitoring should detect growing backlogs and repeated failures.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000100",
+    "term": "Observability",
+    "pronunciation": "observability",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "The ability to understand a system's internal state from the outputs it produces, commonly through logs, metrics and distributed traces.",
+    "explanation": "Observability helps engineers investigate behaviour they did not explicitly predict in advance. Logs record events and contextual details, metrics measure values over time, and traces follow a request across services. Correlating these signals helps identify latency, errors, saturation and dependency failures. Useful observability requires consistent identifiers, meaningful event names, appropriate retention and careful handling of personal or secret data.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A slow checkout request can be traced from the frontend through the API, payment service and database, while metrics show whether the slowdown affects all users or one dependency.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A slow checkout request can be traced from the frontend through the API, payment service and database, while metrics show whether the slowdown affects all users or one dependency.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Collecting huge volumes of logs does not automatically create observability. Poorly structured signals, missing context and sensitive-data leakage can make a system harder and riskier to operate.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000101",
+    "term": "Throughput",
+    "pronunciation": "throughput",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "The amount of useful work a system completes in a given period, such as requests per second, transactions per minute or bytes per second.",
+    "explanation": "Throughput describes processing capacity over time. It depends on resources, concurrency, workload characteristics, bottlenecks and system design. Increasing the number of workers may raise throughput until another resource becomes saturated. Throughput should be measured alongside latency, error rate and resource use because pushing more work through a system can increase queueing delays or failures.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "A service that successfully completes 1,200 requests in one minute has an average throughput of 20 requests per second over that minute.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "A service that successfully completes 1,200 requests in one minute has an average throughput of 20 requests per second over that minute.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Throughput is not the same as bandwidth or latency. High throughput does not necessarily mean every request is fast, and synthetic peak throughput may not represent production behaviour.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
+  },
+  {
+    "id": "TEC-000102",
+    "term": "Cache invalidation",
+    "pronunciation": "cache invalidation",
+    "partOfSpeech": "noun",
+    "category": "technology-concepts",
+    "level": "intermediate",
+    "definition": "The process of ensuring that cached data is removed, expired or refreshed when the underlying source changes.",
+    "explanation": "A cache stores copies of data to reduce repeated computation or retrieval. Cache invalidation determines when those copies should no longer be treated as current. Strategies include time-to-live expiry, explicit deletion, versioned keys, write-through updates and event-driven invalidation. Incorrect invalidation can serve stale data or expose one user's private content to another. Cache design should identify which data is safe to cache and how consistency is maintained.",
+    "howItWorks": "A practical implementation begins by identifying the problem, inputs, outputs, dependencies and trust boundaries. The relevant components are configured according to documented rules, then tested under normal, boundary and failure conditions. Engineers monitor the implementation after release and revise it when real usage reveals bottlenecks or incorrect assumptions.",
+    "analogy": "Think of this as a carefully designed service process: each participant has a defined responsibility, information moves through agreed steps, and the outcome can be checked rather than assumed.",
+    "examples": [
+      {
+        "title": "A practical software scenario",
+        "description": "When a product price changes, the application can invalidate the product cache or write a new versioned cache entry so users do not continue seeing the old price indefinitely.",
+        "language": "Conceptual example",
+        "code": "Input → validation → controlled operation → observable result",
+        "expectedOutput": "A predictable result that can be checked against the intended behaviour."
+      },
+      {
+        "title": "A failure-aware scenario",
+        "description": "A robust implementation defines what should happen when a dependency is unavailable, data is invalid or an operation is repeated.",
+        "expectedOutput": "The system reports or recovers from the failure without silently corrupting state."
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A production application.",
+        "application": "When a product price changes, the application can invalidate the product cache or write a new versioned cache entry so users do not continue seeing the old price indefinitely.",
+        "outcome": "The concept is applied in a real workflow with measurable behaviour."
+      },
+      {
+        "context": "A development team.",
+        "application": "Documents the design, tests important edge cases and monitors the implementation after release.",
+        "outcome": "The team can maintain the feature and diagnose problems with evidence."
+      }
+    ],
+    "benefits": [
+      "Provides a reusable way to solve a recurring engineering problem.",
+      "Can improve reliability, maintainability or performance when applied appropriately.",
+      "Encourages explicit design decisions and testable behaviour."
+    ],
+    "limitations": [
+      "Multiple cache layers may exist, including application memory, CDN, browser and database caches. A purge at one layer does not necessarily clear the others.",
+      "Its value depends on correct configuration, operational discipline and the surrounding system design."
+    ],
+    "commonMisconceptions": [
+      "The concept is not a guarantee that an entire application is secure, fast or reliable.",
+      "A tool implementing the concept does not remove the need to understand its behaviour.",
+      "A successful demonstration does not prove that production edge cases have been handled."
+    ],
+    "learningNotes": [
+      "Understand the problem the concept is intended to solve before choosing an implementation.",
+      "Study its inputs, outputs, failure modes and security boundaries.",
+      "Test realistic scenarios and measure outcomes instead of relying on assumptions.",
+      "Review standards or vendor documentation when implementing it in production."
+    ],
+    "relatedTerms": [
+      "API",
+      "Security",
+      "Scalability",
+      "Reliability",
+      "Software architecture"
+    ]
   }
 ]
