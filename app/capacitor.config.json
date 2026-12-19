@@ -5,5 +5,14 @@
   "bundledWebRuntime": false,
   "server": {
     "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1800,
+      "launchAutoHide": true,
+      "backgroundColor": "#FEF9F8",
+      "androidScaleType": "CENTER_INSIDE",
+      "showSpinner": false
+    }
   }
 }
