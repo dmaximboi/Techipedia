@@ -66,4 +66,5 @@ jobs:
           if ! gh release view android-latest >/dev/null 2>&1; then
             gh release create android-latest --target "$GITHUB_SHA" --title "Techipedia Android — latest test build" --notes "Automated Android debug APK for testing. This is not a Play Store release."
           fi
-          gh release upload android-latest "$APK#Techipedia.apk" --clobber
+          cp "$APK" Techipedia.apk
+          gh release upload android-latest Techipedia.apk --clobber
