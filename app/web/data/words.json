@@ -1154,5 +1154,2735 @@
     "id": "TEC-000029",
     "partOfSpeech": "noun",
     "pronunciation": ""
+  },
+  {
+    "id": "TEC-000020",
+    "term": "Abstraction",
+    "pronunciation": "ab-STRAK-shun",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A software design principle that hides unnecessary implementation details and exposes only the essential features needed to use a component.",
+    "explanation": "Abstraction reduces cognitive complexity by allowing a person to work with a useful model rather than every internal mechanism. A developer can call a function without knowing how the processor executes each instruction, or use a database interface without managing disk sectors. Good abstraction preserves the operations users need while keeping irrelevant details behind a clear boundary.",
+    "howItWorks": "A system exposes a small, stable interface. The implementation behind that interface may change while callers continue using the same operations. Abstraction is therefore closely related to interfaces, modularity and information hiding.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A payment application calls a payment API instead of implementing card-network communication itself.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Abstraction is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "A payment application calls a payment API instead of implementing card-network communication itself.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Abstraction in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A car driver uses the steering wheel, pedals and dashboard without controlling fuel injection or combustion directly.",
+    "commonMisconceptions": [
+      "Abstraction is not simply removing detail; it is choosing which details matter to a particular user or layer.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000021",
+    "term": "Asynchronous programming",
+    "pronunciation": "ay-SING-kruh-nus PROH-gram-ing",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A programming model in which a task can begin an operation and allow other work to proceed while waiting for that operation to finish.",
+    "explanation": "Asynchronous programming is useful when operations take time but do not need to occupy the main execution flow continuously. Network requests, file access, timers and database queries are common examples. In JavaScript, promises and async/await provide ways to represent eventual results. Asynchronous does not automatically mean parallel: a single event loop can coordinate many waiting operations without executing all of them simultaneously.",
+    "howItWorks": "A program starts an operation, registers how its result should be handled, and continues other eligible work. When the operation completes, its result or error is delivered through a promise, callback or event.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Mobile applications load images and data without freezing the interface.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Asynchronous programming is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Mobile applications load images and data without freezing the interface.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Asynchronous programming in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A website requests profile data from a server while remaining responsive to user interaction.",
+    "commonMisconceptions": [
+      "Asynchronous execution does not guarantee that two CPU-heavy tasks run at the same time.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000022",
+    "term": "Authentication",
+    "pronunciation": "aw-then-ti-KAY-shun",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "The process of verifying that a user, device or service is genuinely the identity it claims to be.",
+    "explanation": "Authentication establishes identity before access is granted. It may use something a person knows, such as a password; something they possess, such as a security key; or a characteristic, such as a fingerprint. Strong systems combine factors, protect credentials, limit repeated attempts and provide secure recovery. Authentication answers who or what is connecting; authorisation determines what that identity may do.",
+    "howItWorks": "A user presents credentials. The system verifies them against a trusted identity record or cryptographic proof, then creates a session or token that can be used for subsequent requests.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Online banking, staff portals, cloud consoles and mobile applications.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Authentication is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Online banking, staff portals, cloud consoles and mobile applications.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Authentication in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A school portal verifies a student's password and one-time code before opening the student dashboard.",
+    "commonMisconceptions": [
+      "Authentication alone does not decide whether a verified user should be allowed to delete records or access another person's account.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000023",
+    "term": "Authorisation",
+    "pronunciation": "aw-thuh-ry-ZAY-shun",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "The process of deciding which resources and actions an authenticated identity is permitted to access.",
+    "explanation": "Authorisation applies permissions after an identity has been established. Rules may depend on roles, ownership, organisational relationships, resource attributes or context. A role-based system might allow a teacher to view class results while reserving grade changes for authorised staff. Correct authorisation must be enforced on the server, not merely by hiding buttons in the interface.",
+    "howItWorks": "The application evaluates the user's identity and relevant policy against the requested action and resource. It either permits the operation or rejects it, ideally recording sensitive decisions for audit.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Multi-user applications, banking systems, school management platforms and administration dashboards.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Authorisation is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Multi-user applications, banking systems, school management platforms and administration dashboards.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Authorisation in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A student may view their own examination result but must not edit another student's result.",
+    "commonMisconceptions": [
+      "A hidden or disabled interface button is not a security boundary; the server must independently check permission.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000024",
+    "term": "Backend",
+    "pronunciation": "BAK-end",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "The server-side part of an application responsible for business logic, data processing, authentication and communication with other services.",
+    "explanation": "The backend receives requests from clients, validates input, applies business rules, reads or changes data and returns responses. It may be a single application, a collection of services or serverless functions. A well-designed backend protects sensitive operations and keeps database credentials away from public client code.",
+    "howItWorks": "A client sends a request over a network. Backend code checks the request, interacts with databases or external services, and returns a structured response such as JSON with an appropriate status code.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "User accounts, payment processing, content management, analytics and application programming interfaces.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Backend is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "User accounts, payment processing, content management, analytics and application programming interfaces.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Backend in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A dictionary app sends a search query to a backend that retrieves matching entries from a database.",
+    "commonMisconceptions": [
+      "A backend is not necessarily one physical server; it can run across managed cloud infrastructure.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000025",
+    "term": "Bandwidth",
+    "pronunciation": "BAND-width",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "The maximum rate at which a communication channel can transfer data over a given period.",
+    "explanation": "Network bandwidth describes the capacity of a connection, commonly measured in bits per second. It is not the same as latency, which describes delay, or throughput, which is the rate actually achieved. A high-bandwidth connection can transfer large files quickly when conditions are favourable, but congestion, protocol overhead, signal quality and server limits may reduce real performance.",
+    "howItWorks": "A communication link has a finite data-carrying capacity. Multiple users and applications share that capacity, so the amount available to one transfer depends on the network and competing traffic.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Video streaming, cloud backups, downloads, video calls and network planning.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Bandwidth is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Video streaming, cloud backups, downloads, video calls and network planning.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Bandwidth in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A 100 Mbit/s connection has a theoretical capacity of 100 million bits per second before practical overhead and other constraints.",
+    "commonMisconceptions": [
+      "A 100 Mbps service does not mean 100 megabytes per second; bytes and bits differ by a factor of eight.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000026",
+    "term": "Cache",
+    "pronunciation": "kash",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A storage layer that keeps copies of frequently or recently used data so future requests can be served faster or with less work.",
+    "explanation": "A cache stores data closer to where it is needed, reducing repeated computation, network transfers or database reads. Caches can exist in a browser, application, operating system, processor or content delivery network. The central engineering challenge is freshness: cached information must be refreshed or invalidated when the original data changes.",
+    "howItWorks": "A request checks the cache first. If a valid entry exists, it is returned immediately. If not, the system retrieves the source data, returns it and may store a copy for later use.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Web performance, database optimisation, CPU memory hierarchy and content delivery networks.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Cache is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Web performance, database optimisation, CPU memory hierarchy and content delivery networks.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Cache in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A browser reuses a previously downloaded stylesheet rather than requesting it again on every page visit.",
+    "commonMisconceptions": [
+      "A cache can improve speed but may serve stale data if its expiry and invalidation rules are poorly designed.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000027",
+    "term": "Cloud storage",
+    "pronunciation": "klowd STOR-ij",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A service that stores digital files on remote infrastructure and makes them accessible over a network.",
+    "explanation": "Cloud storage allows organisations and individuals to store objects or files without operating the physical storage hardware themselves. Providers manage infrastructure, replication and availability according to their service design. Users remain responsible for access control, data classification, retention and understanding provider limits. Cloud storage is not automatically a backup unless independent recovery copies and restore procedures exist.",
+    "howItWorks": "A client uploads data through an authenticated interface. The provider stores it on managed infrastructure and returns an identifier or location that can later be used to retrieve the object.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Document sharing, media hosting, application uploads, archival storage and disaster recovery.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Cloud storage is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Document sharing, media hosting, application uploads, archival storage and disaster recovery.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Cloud storage in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A student stores lecture notes online and opens them from a phone or laptop.",
+    "commonMisconceptions": [
+      "Cloud storage depends on provider availability, network access, pricing and correctly configured permissions.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000028",
+    "term": "Compiler",
+    "pronunciation": "kuhm-PILE-er",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A program that translates source code from one language or representation into another form, often machine code or an intermediate representation.",
+    "explanation": "A compiler analyses source text, checks its structure and meaning, and transforms it into a form that can be executed or further processed. Many compilers use stages such as lexical analysis, parsing, semantic analysis, optimisation and code generation. Some languages compile ahead of time, while others use just-in-time compilation during execution.",
+    "howItWorks": "The compiler converts characters into tokens, builds a structured representation, checks rules, performs transformations and emits target instructions or intermediate code.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Software development, embedded systems, language tooling and performance optimisation.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Compiler is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Software development, embedded systems, language tooling and performance optimisation.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Compiler in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A C compiler translates a source file into machine code that can run on a target operating system and processor.",
+    "commonMisconceptions": [
+      "Compilation does not guarantee that a program is logically correct; it mainly checks and translates according to language rules.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000029",
+    "term": "Cookie",
+    "pronunciation": "KUUK-ee",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A small piece of data that a website asks a browser to store and send back in later requests to that website.",
+    "explanation": "Cookies help websites maintain state across otherwise separate HTTP requests. They can support login sessions, preferences and analytics. Important security attributes include Secure, HttpOnly and SameSite, which influence transport protection, script access and cross-site sending behaviour. Websites should minimise stored personal data and explain relevant uses clearly.",
+    "howItWorks": "A server sends a Set-Cookie response header. The browser stores the permitted cookie and may include it in later requests that match its domain, path, expiry and security rules.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Login sessions, language preferences, shopping baskets and consent choices.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Cookie is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Login sessions, language preferences, shopping baskets and consent choices.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Cookie in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A website stores a session identifier so a signed-in user does not need to log in on every page.",
+    "commonMisconceptions": [
+      "Cookies are not inherently viruses, and sensitive information should not be placed in them without careful protection.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000030",
+    "term": "Cryptography",
+    "pronunciation": "krip-TOG-ruh-fee",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "The science and practice of protecting information using mathematical techniques such as encryption, digital signatures and cryptographic hashing.",
+    "explanation": "Cryptography provides mechanisms for confidentiality, integrity, authentication and non-repudiation. Modern systems use carefully studied algorithms and protocols rather than secret home-made mathematics. Security depends on correct implementation, sound key management, suitable parameters and trustworthy randomness as well as the strength of the algorithm itself.",
+    "howItWorks": "A system applies mathematical operations using keys or other structured inputs. Depending on the mechanism, the result may conceal information, detect modification or prove possession of a private key.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Secure messaging, banking, identity systems, software updates and secure web connections.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Cryptography is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Secure messaging, banking, identity systems, software updates and secure web connections.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Cryptography in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A messaging service encrypts a message so that only the intended recipient can recover its contents.",
+    "commonMisconceptions": [
+      "Encryption alone does not solve every security problem; endpoints, keys and implementation can still be compromised.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000031",
+    "term": "CSS",
+    "pronunciation": "see-ess-ess",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A stylesheet language used to describe the presentation and layout of documents written in HTML or other markup languages.",
+    "explanation": "CSS controls visual properties such as colour, typography, spacing, borders, responsive layout, animation and positioning. Its cascade resolves competing declarations using origin, importance, specificity and source order. Modern CSS includes flexible layout tools such as Flexbox and Grid, media queries and custom properties for reusable design tokens.",
+    "howItWorks": "The browser parses CSS rules, matches selectors to document elements, computes the cascade and layout, then paints the resulting visual presentation.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Web design systems, responsive interfaces, accessibility improvements and interactive visual states.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how CSS is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Web design systems, responsive interfaces, accessibility improvements and interactive visual states.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of CSS in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A developer uses CSS Grid to arrange a dictionary interface into a readable layout that adapts to phone and desktop widths.",
+    "commonMisconceptions": [
+      "CSS controls presentation rather than application data or server-side business logic.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000032",
+    "term": "Data structure",
+    "pronunciation": "DAY-tuh STRUK-chuh",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A defined way of organising and storing data so that operations such as access, insertion, deletion and searching can be performed effectively.",
+    "explanation": "Data structures determine how information is represented in memory and influence the efficiency of algorithms. Arrays, linked lists, stacks, queues, hash tables, trees and graphs each offer different operation costs and characteristics. Choosing a structure requires understanding the workload, data relationships, memory constraints and required ordering.",
+    "howItWorks": "A structure arranges values and relationships according to rules. Algorithms use those rules to locate, update, traverse or remove elements.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Databases, operating systems, search engines, scheduling, graphics and application development.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Data structure is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Databases, operating systems, search engines, scheduling, graphics and application development.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Data structure in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A queue stores customer requests in first-in, first-out order so the earliest request is handled first.",
+    "commonMisconceptions": [
+      "No single data structure is best for every task; efficient choices depend on the operations that matter.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000033",
+    "term": "DNS",
+    "pronunciation": "dee-en-ess",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "The Domain Name System, a distributed naming system that translates human-readable domain names into records such as IP addresses.",
+    "explanation": "DNS lets people use names such as example.com instead of memorising numeric network addresses. It is hierarchical and distributed: resolvers consult cached information and, when needed, follow referrals through DNS infrastructure. DNS also stores records for mail routing, aliases, service discovery and domain verification. DNSSEC can provide authenticity and integrity for DNS data, but it does not encrypt ordinary DNS queries.",
+    "howItWorks": "A device asks a configured resolver for a record. The resolver checks its cache or queries authoritative DNS servers, then returns the result with a time-to-live that controls caching.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Website access, email delivery, service discovery and domain ownership verification.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how DNS is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Website access, email delivery, service discovery and domain ownership verification.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of DNS in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "When a user enters a website name, DNS helps the device discover where the website can be reached.",
+    "commonMisconceptions": [
+      "DNS translates names to records; it does not itself host the website or guarantee that the destination is safe.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000034",
+    "term": "Framework",
+    "pronunciation": "FRAYM-wurk",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A reusable software foundation that provides structure, conventions and common components for building an application.",
+    "explanation": "A framework supplies an organised way to build software, often including routing, lifecycle management, rendering, dependency handling or testing facilities. Unlike a small library that an application calls when needed, a framework often defines the overall flow and calls application code at designated points. Framework conventions can improve consistency but also introduce learning requirements and constraints.",
+    "howItWorks": "Developers implement application-specific components and rules within the framework's structure. The framework coordinates execution and provides shared capabilities.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Web applications, mobile applications, data processing and enterprise software.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Framework is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Web applications, mobile applications, data processing and enterprise software.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Framework in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A web framework routes incoming requests to the correct handler and standardises responses.",
+    "commonMisconceptions": [
+      "A framework does not automatically make an application secure, fast or maintainable; implementation quality still matters.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000035",
+    "term": "Frontend",
+    "pronunciation": "FRUNT-end",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "The part of an application that users interact with directly, including its interface, presentation and client-side behaviour.",
+    "explanation": "The frontend displays information and collects user input. In web applications it commonly uses HTML for structure, CSS for presentation and JavaScript for interaction. It communicates with backend services when it needs accounts, shared data or protected operations. Good frontend engineering considers accessibility, performance, responsive behaviour and clear feedback.",
+    "howItWorks": "The browser or application renders interface components, handles user events, validates appropriate input and communicates with services to retrieve or update information.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Websites, mobile apps, dashboards, learning platforms and online stores.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Frontend is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Websites, mobile apps, dashboards, learning platforms and online stores.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Frontend in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A dictionary search screen accepts a term, displays matching entries and opens a detailed definition when selected.",
+    "commonMisconceptions": [
+      "Client-side validation improves usability but must not replace server-side validation for security-sensitive operations.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000036",
+    "term": "GitHub",
+    "pronunciation": "GIT-hub",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A web-based platform for hosting Git repositories and collaborating on software through features such as pull requests, issues and automated workflows.",
+    "explanation": "GitHub builds collaboration and project-management features around Git, a distributed version-control system. Developers can store source code, review changes, track issues, manage releases and run automated checks. A repository can be public or private, and teams can use branch protection and permissions to control contributions.",
+    "howItWorks": "A developer pushes Git commits to a remote repository. Other contributors can inspect changes, create branches, open pull requests and merge reviewed work.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Open-source projects, private development teams, documentation, release management and CI/CD automation.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how GitHub is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Open-source projects, private development teams, documentation, release management and CI/CD automation.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of GitHub in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A software team reviews a proposed change in a pull request before merging it into the main branch.",
+    "commonMisconceptions": [
+      "GitHub hosts Git repositories but is not itself the Git version-control protocol.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000037",
+    "term": "IDE",
+    "pronunciation": "eye-dee-ee",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "An Integrated Development Environment that combines tools for writing, running, testing and debugging software in one workspace.",
+    "explanation": "An IDE commonly includes a code editor, project navigation, language intelligence, build tools, debugger and terminal integration. Some IDEs also provide version-control interfaces, database tools and extensions. These features reduce context switching and help developers understand code, but they do not replace knowledge of the underlying language and software concepts.",
+    "howItWorks": "The IDE analyses project files and language information, offers editing assistance and coordinates tools such as compilers, interpreters, test runners and debuggers.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Application development, embedded programming, data science and enterprise software.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how IDE is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Application development, embedded programming, data science and enterprise software.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of IDE in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A developer uses an IDE to navigate a project, set a breakpoint and inspect variable values while debugging.",
+    "commonMisconceptions": [
+      "An IDE is not a programming language; it is an environment for working with code and development tools.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000038",
+    "term": "JavaScript",
+    "pronunciation": "JAV-uh-skript",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A programming language widely used to add behaviour to web pages and to build applications on servers and other platforms.",
+    "explanation": "JavaScript is a high-level, dynamically typed language with first-class functions and an event-driven programming model. Browsers provide APIs for interacting with documents, networks and user interfaces, while server runtimes such as Node.js provide APIs for backend development. The language standard is maintained through ECMAScript specifications.",
+    "howItWorks": "A JavaScript engine parses and executes code, often using interpretation and just-in-time compilation techniques. The runtime coordinates tasks, events, timers and asynchronous operations.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Interactive websites, backend services, desktop applications, mobile applications and automation.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how JavaScript is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Interactive websites, backend services, desktop applications, mobile applications and automation.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of JavaScript in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A search field listens for typed text and updates dictionary results without reloading the page.",
+    "commonMisconceptions": [
+      "JavaScript and Java are distinct languages despite their similar names.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000039",
+    "term": "JSON",
+    "pronunciation": "JAY-sun",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "JavaScript Object Notation, a text-based data format for representing structured information using objects, arrays, strings, numbers, booleans and null.",
+    "explanation": "JSON is widely used to exchange data between applications and APIs because it is readable, compact and supported by many programming languages. JSON syntax is deliberately more limited than JavaScript object-literal syntax: property names and strings use double quotes, and comments are not part of standard JSON. A parser should validate incoming data before an application trusts it.",
+    "howItWorks": "A sender serialises structured values into JSON text. A receiver parses the text into data structures and checks that the resulting values match the expected schema.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "API responses, configuration files, application data exchange and content repositories.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how JSON is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "API responses, configuration files, application data exchange and content repositories.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of JSON in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A dictionary API returns a JSON object containing a word, its definition and examples.",
+    "commonMisconceptions": [
+      "JSON is a data format, not a database or programming language.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000040",
+    "term": "Latency",
+    "pronunciation": "LAY-ten-see",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "The time delay between an action and the corresponding response in a system or communication network.",
+    "explanation": "Latency measures how long an operation takes to begin producing a response or complete a round trip, depending on the context. Network latency is affected by distance, routing, congestion, processing and transmission. Interactive applications are sensitive to latency even when bandwidth is high, because a large capacity does not remove propagation or processing delays.",
+    "howItWorks": "A request travels through a system, experiences transmission and processing delays, and a response returns. Measurement must define the start and end points and whether it represents one-way or round-trip time.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Gaming, video calls, financial systems, remote control, databases and cloud applications.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Latency is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Gaming, video calls, financial systems, remote control, databases and cloud applications.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Latency in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A video call can feel delayed when network latency causes a noticeable gap between speaking and hearing a reply.",
+    "commonMisconceptions": [
+      "Low latency does not necessarily mean high bandwidth, and high bandwidth does not guarantee low latency.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000041",
+    "term": "Library (software)",
+    "pronunciation": "LY-bruh-ree",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A collection of reusable code that an application can call to perform common tasks without implementing those tasks from scratch.",
+    "explanation": "A software library packages functions, classes or modules for a particular purpose, such as date handling, image processing or database access. The application generally controls when to call the library. Libraries can reduce duplicated work, but developers must consider maintenance, licensing, security updates and dependency size.",
+    "howItWorks": "A project adds the library as a dependency and imports or links the required functionality. The application calls its public interfaces when it needs those capabilities.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Web development, scientific computing, graphics, networking and machine learning.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Library (software) is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Web development, scientific computing, graphics, networking and machine learning.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Library (software) in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A developer uses a date library to parse and format dates consistently across an application.",
+    "commonMisconceptions": [
+      "A library is not the same as a framework: libraries are generally called by application code, while frameworks often control a larger part of the program flow.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000042",
+    "term": "Machine code",
+    "pronunciation": "muh-SHEEN kohd",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A low-level representation of instructions encoded in a form that a particular processor architecture can execute directly.",
+    "explanation": "Machine code consists of instruction encodings understood by a processor. It is architecture-specific: instructions compiled for one processor family may not run on another without translation or emulation. Machine code operates on registers, memory and processor instructions rather than the higher-level concepts used in most application languages.",
+    "howItWorks": "A processor fetches encoded instructions from memory, decodes them and carries out the operations defined by its instruction set architecture.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Operating systems, embedded devices, compilers, performance-critical software and reverse engineering.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Machine code is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Operating systems, embedded devices, compilers, performance-critical software and reverse engineering.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Machine code in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A compiler translates a program into machine instructions that a compatible processor can execute.",
+    "commonMisconceptions": [
+      "Machine code is not universally portable; compatibility depends on processor architecture and execution environment.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000043",
+    "term": "Open source",
+    "pronunciation": "OH-pun sors",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A software development model in which source code is made available under a licence that grants specified rights to use, inspect, modify and redistribute it.",
+    "explanation": "Open-source software allows people to study and adapt code under the conditions of its licence. Different licences impose different obligations, so users should check the actual licence rather than assume all reuse is unrestricted. Open source can encourage transparency and collaboration, but a project still needs maintenance, security review and responsible governance.",
+    "howItWorks": "A maintainer publishes source code and a licence. Contributors propose changes, report issues and distribute permitted versions according to the project's contribution rules.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Operating systems, developer tools, libraries, research software and public infrastructure.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Open source is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Operating systems, developer tools, libraries, research software and public infrastructure.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Open source in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A developer studies an open-source library, fixes a bug and submits the improvement for review.",
+    "commonMisconceptions": [
+      "Publicly visible source code is not automatically open source if the licence does not grant the required rights.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000044",
+    "term": "Operating system kernel",
+    "pronunciation": "KUR-nul",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "The central privileged component of an operating system that manages hardware resources and provides essential services to other software.",
+    "explanation": "The kernel handles tasks such as process scheduling, memory management, device communication, system calls and access control. It operates with elevated privileges because it must coordinate resources that ordinary applications cannot safely control directly. Kernel design affects reliability, performance and the isolation between applications.",
+    "howItWorks": "Applications request protected services through system calls. The kernel validates requests, schedules work and coordinates memory, devices and processor resources.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Process management, memory protection, drivers, filesystems and system security.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Operating system kernel is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Process management, memory protection, drivers, filesystems and system security.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Operating system kernel in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "When an application reads a file, it asks the operating system to perform the protected storage operation on its behalf.",
+    "commonMisconceptions": [
+      "A kernel is not the entire operating system; user-space services and utilities also form part of the operating environment.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000045",
+    "term": "Packet",
+    "pronunciation": "PAK-it",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A formatted unit of data carried across a packet-switched computer network.",
+    "explanation": "Networks divide information into packets so it can be transmitted, routed and reassembled. A packet commonly contains a payload and protocol headers describing information such as source, destination and handling instructions. Different layers add their own headers, and packets may take different paths or arrive out of order depending on the protocol.",
+    "howItWorks": "A sender divides data into suitable units and adds protocol metadata. Routers forward packets according to network information, and the receiving system processes and reassembles data where the protocol requires it.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Internet communication, local networks, streaming, gaming and cloud services.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Packet is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Internet communication, local networks, streaming, gaming and cloud services.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Packet in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A video call sends audio and video data in network packets between devices.",
+    "commonMisconceptions": [
+      "A packet is not necessarily the same size as every other packet, and packet delivery is not guaranteed by every network protocol.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000046",
+    "term": "Programming language",
+    "pronunciation": "PROH-gram-ing LANG-gwij",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A formal language used to express instructions, computations and data structures that can be processed by a computer.",
+    "explanation": "Programming languages provide syntax and rules for expressing algorithms. They differ in abstraction level, type systems, execution models, memory handling and intended domains. Some are compiled, some interpreted and many use combinations of both approaches. Selecting a language depends on the problem, available tools, performance needs and team expertise.",
+    "howItWorks": "A developer writes source code according to language grammar. A compiler or runtime translates, interprets or otherwise executes the program's instructions.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Web development, scientific computing, automation, embedded systems, mobile apps and artificial intelligence.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Programming language is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Web development, scientific computing, automation, embedded systems, mobile apps and artificial intelligence.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Programming language in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A developer writes Python to analyse a dataset or JavaScript to create an interactive web interface.",
+    "commonMisconceptions": [
+      "A language does not make a solution correct by itself; program design, testing and implementation remain essential.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000047",
+    "term": "Protocol",
+    "pronunciation": "PROH-tuh-kol",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A defined set of rules that governs how systems exchange information and coordinate communication.",
+    "explanation": "Communication protocols specify message formats, sequencing, meaning, error handling and sometimes security requirements. Standards allow independently developed devices and services to interoperate. Protocols operate at different layers, from local link communication to application-level web requests.",
+    "howItWorks": "Two endpoints follow compatible rules to construct, transmit, interpret and respond to messages. Each endpoint must agree on the relevant protocol version and behaviour.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Web browsing, email, networking, file transfer, authentication and real-time communication.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Protocol is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Web browsing, email, networking, file transfer, authentication and real-time communication.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Protocol in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A browser and web server use HTTP rules to exchange requests and responses.",
+    "commonMisconceptions": [
+      "A protocol defines communication behaviour; it does not necessarily specify the complete application built on top of it.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000048",
+    "term": "Python",
+    "pronunciation": "PY-thun",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A high-level, general-purpose programming language known for readable syntax and a broad ecosystem of libraries.",
+    "explanation": "Python supports procedural, object-oriented and functional programming styles. It is commonly used for automation, data analysis, scientific computing, web services and machine learning. The standard implementation, CPython, compiles source into bytecode executed by a virtual machine, while other implementations use different execution strategies.",
+    "howItWorks": "A Python interpreter parses source code, compiles it into an internal representation and executes it within a runtime that manages objects, exceptions and memory.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Scientific research, automation, education, backend services, data engineering and artificial intelligence.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Python is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Scientific research, automation, education, backend services, data engineering and artificial intelligence.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Python in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A chemistry student uses Python to process experimental measurements, calculate averages and plot concentration against absorbance.",
+    "commonMisconceptions": [
+      "Python's ease of use does not remove the need to understand algorithms, data handling, testing and performance constraints.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000049",
+    "term": "Repository",
+    "pronunciation": "ri-POZ-uh-tor-ee",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A managed collection of project files and version history, commonly used to track and collaborate on software development.",
+    "explanation": "A Git repository stores project content and commit history. It allows developers to compare changes, create branches, restore earlier versions and collaborate without relying on manually named copies of files. Repositories may also contain documentation, tests, configuration and release information.",
+    "howItWorks": "Git records snapshots and metadata as commits. Branches provide movable references to development histories, and remotes allow repositories to exchange commits.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Software development, documentation, data projects and collaborative research.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Repository is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Software development, documentation, data projects and collaborative research.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Repository in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A developer keeps the source code for Techipedia in a Git repository and pushes reviewed changes to GitHub.",
+    "commonMisconceptions": [
+      "A repository is not automatically a deployment; code must still be built and released into a running environment.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000050",
+    "term": "Responsive design",
+    "pronunciation": "ri-SPON-siv di-ZYN",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "An approach to interface design in which layouts adapt to different screen sizes, orientations and input methods.",
+    "explanation": "Responsive design uses flexible dimensions, fluid grids, media queries and content-aware layout decisions so an interface remains usable across phones, tablets and desktop screens. It should consider more than width: text scaling, touch targets, orientation, safe areas and keyboard behaviour also affect usability. Good responsive design prioritises content rather than merely shrinking a desktop layout.",
+    "howItWorks": "The browser evaluates available space and style rules. Layout components wrap, resize or rearrange to preserve readable content and usable controls at the current viewport size.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Mobile websites, dashboards, online learning platforms and cross-device applications.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Responsive design is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Mobile websites, dashboards, online learning platforms and cross-device applications.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Responsive design in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A dictionary changes from a two-column desktop layout to a single-column mobile layout with larger touch targets.",
+    "commonMisconceptions": [
+      "Responsive design does not mean every device must show identical layout; it means the experience remains appropriate and functional.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000051",
+    "term": "Server",
+    "pronunciation": "SUR-vuh",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A computer or software process that provides data, resources or services in response to requests from clients.",
+    "explanation": "A server listens for requests and performs operations for connected clients. It may host a website, run an API, store files or manage a database. A server can be physical, virtual, containerised or serverless from the operator's perspective. Reliability depends on capacity, monitoring, security, backups and deployment practices.",
+    "howItWorks": "A client sends a request over a network. The server accepts it, processes the request and returns a response or performs an operation.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Web hosting, databases, messaging, file sharing and enterprise systems.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Server is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Web hosting, databases, messaging, file sharing and enterprise systems.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Server in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A web server returns HTML and other files when a visitor opens a website.",
+    "commonMisconceptions": [
+      "A server is not always a separate physical machine; one computer can run several server processes.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000052",
+    "term": "SQL",
+    "pronunciation": "ess-cue-ell",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "Structured Query Language, a standard language used to define, query and manipulate data in relational database systems.",
+    "explanation": "SQL supports operations such as selecting rows, filtering, joining tables, grouping results and changing stored records. Database systems implement SQL with dialect differences and additional features. Well-written queries use appropriate constraints and indexes, while parameterised queries help prevent injection vulnerabilities when values come from users.",
+    "howItWorks": "A client sends an SQL statement to a database engine. The engine parses and plans the statement, accesses relevant data and returns a result or reports an error.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Reporting, transactional applications, data analysis, inventory and financial systems.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how SQL is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Reporting, transactional applications, data analysis, inventory and financial systems.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of SQL in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A school database uses SELECT to retrieve the names and scores of students in a particular class.",
+    "commonMisconceptions": [
+      "SQL is a language for working with databases; it is not itself a database management system.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000053",
+    "term": "Two-factor authentication",
+    "pronunciation": "TOO-fak-tuh aw-then-ti-KAY-shun",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "An authentication method that requires two distinct categories of evidence to verify a user's identity.",
+    "explanation": "Two-factor authentication combines independent factor types, such as a password and a physical security key. It makes account compromise harder when one factor is stolen. Authenticator apps and hardware security keys generally provide stronger protection than SMS codes against certain attacks, although no method removes every risk. Recovery processes must be secured as carefully as normal login.",
+    "howItWorks": "The user proves possession or knowledge of one factor and then supplies a second factor from a different category. The service verifies both before granting the session.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Email accounts, banking, cloud administration, business systems and personal accounts.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Two-factor authentication is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Email accounts, banking, cloud administration, business systems and personal accounts.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Two-factor authentication in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A staff member enters a password and confirms login with a hardware security key.",
+    "commonMisconceptions": [
+      "Two passwords are two pieces of evidence but still belong to the same factor category, so they are not true two-factor authentication.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000054",
+    "term": "URL",
+    "pronunciation": "you-are-ell",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A Uniform Resource Locator, an address that identifies a resource and indicates how it can be located or accessed.",
+    "explanation": "A URL commonly contains a scheme, host, optional port, path, query and fragment. For example, HTTPS identifies a secure HTTP scheme, while the hostname identifies the server name. URLs are widely used in browsers and APIs, but a URL alone does not prove that a resource is trustworthy.",
+    "howItWorks": "A client parses the URL, resolves the host where necessary and uses the scheme-specific protocol to request or access the identified resource.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Web navigation, APIs, file access, redirects and resource linking.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how URL is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Web navigation, APIs, file access, redirects and resource linking.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of URL in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A link directs a user to a particular dictionary entry on a website.",
+    "commonMisconceptions": [
+      "A URL can point to a malicious or misleading destination; inspect the actual hostname before trusting a link.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000055",
+    "term": "Virtual machine",
+    "pronunciation": "VUR-choo-ul muh-SHEEN",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A software-based computing environment that behaves like an independent computer and runs an operating system or workload using virtualised resources.",
+    "explanation": "A virtual machine presents virtual processors, memory, storage and devices to a guest operating system. A hypervisor manages the underlying physical resources and isolates virtual machines. VMs support consolidation, testing and flexible infrastructure, although they consume resources and require careful security and capacity management.",
+    "howItWorks": "A hypervisor allocates virtual hardware to a guest. The guest operating system runs as though it has its own machine while the hypervisor coordinates access to the host resources.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Cloud infrastructure, server consolidation, software testing, legacy systems and training labs.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Virtual machine is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Cloud infrastructure, server consolidation, software testing, legacy systems and training labs.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Virtual machine in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A developer runs a Linux virtual machine on a Windows laptop to test software in a separate environment.",
+    "commonMisconceptions": [
+      "A virtual machine is not simply a folder or an application window; it runs a guest operating system with virtualised hardware.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000056",
+    "term": "Web application",
+    "pronunciation": "web ap-li-KAY-shun",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "An application delivered through web technologies and accessed using a browser or embedded web view.",
+    "explanation": "A web application combines a user interface with application logic and often backend services. It may use browser storage, network APIs, authentication and server-side data. Progressive web applications can add installation and offline capabilities, but their behaviour depends on browser support and implementation choices.",
+    "howItWorks": "The browser loads the application shell, executes client code, displays interface components and communicates with backend endpoints as the user performs tasks.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Education, commerce, collaboration, banking, productivity and content management.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Web application is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Education, commerce, collaboration, banking, productivity and content management.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Web application in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A student logs into a browser-based learning platform to complete lessons and view assessment results.",
+    "commonMisconceptions": [
+      "A web application is not necessarily just a collection of static pages; many provide complex interactive and data-driven behaviour.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000057",
+    "term": "WebSocket",
+    "pronunciation": "WEB-sok-it",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A communication protocol that provides a persistent, bidirectional connection between a client and server over a single TCP connection.",
+    "explanation": "WebSocket is useful when both sides need to send messages without repeatedly creating ordinary HTTP requests. After an HTTP-based opening handshake, the connection switches to WebSocket framing. Applications must still handle authentication, reconnects, message validation, scaling and connection lifecycle.",
+    "howItWorks": "A client requests a protocol upgrade. If accepted, the connection remains open and either endpoint can send frames until the connection is closed or interrupted.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Chat, live dashboards, multiplayer games, collaborative editing and real-time notifications.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how WebSocket is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Chat, live dashboards, multiplayer games, collaborative editing and real-time notifications.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of WebSocket in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A classroom dashboard receives live updates when a teacher publishes new results.",
+    "commonMisconceptions": [
+      "WebSocket provides a communication channel, not automatic encryption or application-level access control; secure deployments use WSS and appropriate authentication.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
+  },
+  {
+    "id": "TEC-000058",
+    "term": "Version control",
+    "pronunciation": "VUR-zhun kun-TROHL",
+    "partOfSpeech": "noun",
+    "category": "technology-foundations",
+    "level": "beginner-to-intermediate",
+    "definition": "A system for recording and managing changes to files over time so earlier states can be inspected and work can be coordinated.",
+    "explanation": "Version control helps developers understand who changed a project, what changed and why. Distributed systems such as Git allow contributors to work locally and exchange changes later. Branching supports parallel development, while commits provide traceable checkpoints. Useful practices include meaningful messages, small changes and regular review.",
+    "howItWorks": "The system records a revision or snapshot and links it to project history. Developers compare revisions, merge compatible work and resolve conflicts when changes overlap.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Software engineering, documentation, configuration management and collaborative research.",
+        "language": "Conceptual example",
+        "code": "",
+        "expectedOutput": "A clear understanding of how Version control is used in a real application.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "Application development",
+        "application": "Software engineering, documentation, configuration management and collaborative research.",
+        "outcome": "The concept is applied to solve a defined technical problem.",
+        "illustrative": true
+      },
+      {
+        "context": "Learning and troubleshooting",
+        "application": "Identify the role of Version control in the wider system and examine its inputs, outputs and dependencies.",
+        "outcome": "A clearer understanding of system behaviour and design trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a reusable concept or mechanism for solving common technical problems.",
+      "Helps developers communicate design decisions using precise terminology.",
+      "Can improve reliability and maintainability when applied with appropriate engineering practices."
+    ],
+    "limitations": [
+      "The result depends on implementation quality, configuration and the surrounding system.",
+      "Using the concept without understanding its constraints can introduce complexity or security risks."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "MDN Web Docs",
+        "url": "https://developer.mozilla.org/",
+        "publisher": "Mozilla"
+      },
+      {
+        "title": "NIST Computer Security Resource Center",
+        "url": "https://csrc.nist.gov/glossary",
+        "publisher": "National Institute of Standards and Technology"
+      }
+    ],
+    "status": "draft",
+    "analogy": "A developer restores a working version of an application after a recent change introduced a bug.",
+    "commonMisconceptions": [
+      "Version control is not a substitute for backups, and it does not automatically prevent incorrect changes from being committed.",
+      "A familiar name or tool does not guarantee that the concept has been implemented correctly.",
+      "The best technical choice depends on the problem, constraints and operating environment."
+    ],
+    "learningNotes": [
+      "Define the problem the concept is intended to solve.",
+      "Understand the main mechanism and the assumptions it relies on.",
+      "Compare benefits with limitations before selecting an implementation.",
+      "Test the result in the environment where it will actually be used."
+    ]
   }
 ]
