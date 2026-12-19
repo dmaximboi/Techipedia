@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fef9f8"><script>try{const t=localStorage.getItem('techipedia-theme')||'light';document.documentElement.dataset.theme=t==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t}catch(e){}</script>
-<title>Techipedia — Technology, simply explained</title><link rel="icon" href="./assets/techipedia-logo.svg"><link rel="manifest" href="./manifest.json"><link rel="stylesheet" href="./styles.css">
+<title>Techipedia — Technology, simply explained</title><link rel="icon" href="./assets/techipedia-mark.svg"><link rel="manifest" href="./manifest.json"><link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-<div class="boot" id="boot"><img src="./assets/techipedia-logo.svg" alt="Techipedia"><span></span></div>
-<header class="topbar"><button class="icon-button menu-button" id="menuButton" aria-label="Open menu"></button><a class="brand" href="./"><img src="./assets/techipedia-logo.svg" alt=""><span>Techipedia</span></a><button class="icon-button theme-button" id="themeButton" aria-label="Switch colour theme">◐</button></header>
+<div class="boot" id="boot"><img src="./assets/techipedia-mark.svg" alt="Techipedia"><span></span></div>
+<header class="topbar"><button class="icon-button menu-button" id="menuButton" aria-label="Open menu"></button><a class="brand" href="./"><img src="./assets/techipedia-mark.svg" alt=""><span>Techipedia</span></a><button class="icon-button theme-button" id="themeButton" aria-label="Switch colour theme">◐</button></header>
 <main class="shell">
 <section class="daily-card" aria-labelledby="dailyHeading"><div class="daily-top"><div><p class="eyebrow">TODAY'S DISCOVERY</p><h1 id="dailyHeading">Word of the day</h1></div><button class="bookmark-small" id="dailyBookmark" aria-label="Bookmark word of the day">☆</button></div><p class="daily-date" id="dailyDate"></p><button class="daily-word" id="dailyWord">Loading…</button><p id="dailyDefinition" class="daily-definition"></p><button class="daily-open" id="dailyOpen">Read definition</button></section>
 <section class="search-section"><label class="searchbox"><span class="search-symbol" aria-hidden="true">⌕</span><input id="searchInput" type="search" autocomplete="off" placeholder="Search any technology word…" aria-label="Search the dictionary"><button id="clearSearch" class="clear-search" aria-label="Clear search" hidden>×</button></label><p class="search-hint">Search terms, abbreviations and concepts.</p></section>
@@ -16,7 +16,7 @@
 <section id="browseSection" class="browse-section"><p class="quiet">Find a word whenever you need it. Your saved words and recently viewed entries are available from the menu.</p></section>
 </main>
 <footer><span>TECHIPEDIA</span><span>Technology, simply explained.</span><a href="https://www.buymeacoffee.com/" target="_blank" rel="noopener noreferrer">Buy me a coffee</a></footer>
-<dialog id="menuDialog" class="menu-dialog"><div class="menu-head"><div class="menu-brand"><img src="./assets/techipedia-logo.svg" alt=""><strong>Techipedia</strong></div><button class="dialog-close" id="menuClose" aria-label="Close menu">×</button></div><nav class="menu-list">
+<dialog id="menuDialog" class="menu-dialog"><div class="menu-head"><div class="menu-brand"><img src="./assets/techipedia-mark.svg" alt=""><strong>Techipedia</strong></div><button class="dialog-close" id="menuClose" aria-label="Close menu">×</button></div><nav class="menu-list">
 <button data-action="daily"><span class="menu-icon menu-icon-daily"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2.5"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17M8 13h3M8 16.5h7"/></svg></span>Word of the day</button>
 <button data-action="history"><span class="menu-icon menu-icon-history"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11a8.5 8.5 0 1 1 2.1 5.7"/><path d="M3.5 5.5V11H9M12 7v5l3.5 2"/></svg></span>History</button>
 <button data-action="bookmarks"><span class="menu-icon menu-icon-bookmarks"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-fill" d="m12 2.8 2.8 5.7 6.3.9-4.55 4.45 1.08 6.28L12 17.15l-5.63 2.98 1.08-6.28L2.9 9.4l6.3-.9z"/></svg></span>Bookmarks</button>
