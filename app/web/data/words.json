@@ -1226,7 +1226,7 @@
     ]
   },
   {
-    "id": "TEC-000021",
+    "id": "TEC-000140",
     "term": "Asynchronous programming",
     "pronunciation": "ay-SING-kruh-nus PROH-gram-ing",
     "partOfSpeech": "noun",
@@ -1366,7 +1366,7 @@
     ]
   },
   {
-    "id": "TEC-000023",
+    "id": "TEC-000141",
     "term": "Authorisation",
     "pronunciation": "aw-thuh-ry-ZAY-shun",
     "partOfSpeech": "noun",
@@ -1506,7 +1506,7 @@
     ]
   },
   {
-    "id": "TEC-000025",
+    "id": "TEC-000142",
     "term": "Bandwidth",
     "pronunciation": "BAND-width",
     "partOfSpeech": "noun",
@@ -1646,7 +1646,7 @@
     ]
   },
   {
-    "id": "TEC-000027",
+    "id": "TEC-000143",
     "term": "Cloud storage",
     "pronunciation": "klowd STOR-ij",
     "partOfSpeech": "noun",
@@ -1786,7 +1786,7 @@
     ]
   },
   {
-    "id": "TEC-000029",
+    "id": "TEC-000144",
     "term": "Cookie",
     "pronunciation": "KUUK-ee",
     "partOfSpeech": "noun",
