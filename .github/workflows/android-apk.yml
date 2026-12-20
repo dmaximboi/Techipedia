@@ -38,6 +38,13 @@ jobs:
       - name: Install Capacitor dependencies
         working-directory: app
         run: npm install
+ 
+      - name: Validate app JavaScript
+        working-directory: app
+        run: |
+          node --check web/app.js
+          node --check web/sw.js
+          node --check scripts/set-android-version.mjs
 
       - name: Add Android platform
         working-directory: app
