@@ -68,3 +68,9 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 .update-actions button{min-height:38px;padding:0 13px;border-radius:9px;font-size:11px;font-weight:700}
 .update-primary{border:1px solid var(--ink);background:var(--ink);color:var(--paper)}
 .update-secondary{border:1px solid var(--line);background:transparent;color:var(--ink)}
+
+.update-dialog{width:min(420px,calc(100vw - 32px));max-width:420px;margin:auto;padding:0;border:1px solid var(--line);border-radius:17px;background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.update-dialog[open]{animation:updatePop .18s ease-out}
+.update-dialog::backdrop{background:rgba(10,13,19,.58);backdrop-filter:blur(3px)}
+.update-dialog .update-notice{margin:0;padding:20px;border:0;background:var(--surface)}
+@keyframes updatePop{from{transform:translateY(8px) scale(.98);opacity:.6}to{transform:none;opacity:1}}
