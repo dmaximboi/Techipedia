@@ -50,6 +50,10 @@ jobs:
         run: |
           python -m pip install --disable-pip-version-check Pillow CairoSVG
           python scripts/generate-android-icons.py
+ 
+      - name: Synchronise Android app version
+        working-directory: app
+        run: node scripts/set-android-version.mjs
 
       - name: Build debug APK
         working-directory: app/android
