@@ -55,3 +55,16 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 .menu-list button{gap:16px;min-height:58px;padding:9px 7px;font-size:15px;font-weight:650}
 .menu-list button:hover .menu-icon,.menu-list button:focus-visible .menu-icon{background:#3020d8;transform:scale(1.05)}
 @media(max-width:600px){.menu-icon{width:40px;height:40px;min-width:40px;flex-basis:40px}.menu-icon svg{width:24px;height:24px}.menu-list button{min-height:56px;font-size:15px}}
+
+/* Native app refinements: safe-area menu alignment and compact update prompt. */
+@media(max-width:600px){
+  .menu-button{transform:translateY(3px)}
+  .menu-dialog{padding-top:calc(24px + env(safe-area-inset-top))}
+}
+.update-notice{margin-top:13px;padding:13px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;background:var(--surface2)}
+.update-notice strong{display:block;font-size:12px}
+.update-notice p{margin:5px 0 11px;color:var(--muted);font-size:11px;line-height:1.5}
+.update-actions{display:flex;gap:8px}
+.update-actions button{min-height:38px;padding:0 13px;border-radius:9px;font-size:11px;font-weight:700}
+.update-primary{border:1px solid var(--ink);background:var(--ink);color:var(--paper)}
+.update-secondary{border:1px solid var(--line);background:transparent;color:var(--ink)}
