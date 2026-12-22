@@ -1,18 +1,8 @@
-// Public checkout URL only. Never put a Bachs secret API key in this file.
-// Create a Bachs payment link or hosted checkout, then paste its public URL below.
-window.TECHIPEDIA_SUPPORT_URL = "";
-
+// Keep the Bachs checkout destination on the server.
+// The public page only links to /api/support; it does not contain the checkout URL.
 (() => {
-  const raw = window.TECHIPEDIA_SUPPORT_URL;
-  if (!raw) return;
-  try {
-    const url = new URL(raw);
-    if (url.protocol !== "https:") return;
-    document.querySelectorAll("[data-support-link]").forEach((link) => {
-      link.href = url.href;
-      link.hidden = false;
-    });
-  } catch {
-    // Keep the support link hidden until a valid HTTPS checkout URL is configured.
-  }
+  document.querySelectorAll("[data-support-link]").forEach((link) => {
+    link.href = "/api/support";
+    link.hidden = false;
+  });
 })();

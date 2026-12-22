@@ -55,7 +55,7 @@ Techipedia is intended to cover, among other areas:
 - `scripts/`: validation and word-count utilities.
 - `app/`: future offline-first HTML, CSS and JavaScript application.
 
-The app dictionary currently contains **250 technology terms**, including 50 newly added advanced entries. The new entries are marked as drafts for editorial review. The dictionary data is kept separate from the app so it can later power Android, web, desktop and API experiences.
+The dictionary currently contains **300 technology terms**, including 50 new entries added in this update. The new entries are marked as drafts for editorial review. Both `app/data/words.json` and `app/web/data/words.json` contain the same 300-entry dataset. The web application reads the `app/web/data/words.json` copy; Capacitor packages the `app/web/` directory when Android assets are synchronised.
 
 ## Entry status
 
@@ -87,4 +87,4 @@ Accuracy over volume. Clear explanations over jargon. Practical examples over em
 
 ## Application
 
-The first offline-first HTML/CSS/JavaScript application is in [`app/`](app/). It includes local dictionary search, category browsing, word details, IndexedDB bookmarks, a daily word, a monochrome interface and service-worker caching. See [`app/README.md`](app/README.md) for local and Android packaging instructions. The current dataset is a small starter set; the 100,000+ word target remains a long-term editorial goal, not a current count.
+The first offline-first HTML/CSS/JavaScript application is in [`app/`](app/). It includes local dictionary search, category browsing, word details, IndexedDB bookmarks, a daily word, a monochrome interface and service-worker caching. See [`app/README.md`](app/README.md) for local and Android packaging instructions. The current dataset contains 300 entries; the 100,000+ word target remains a long-term editorial goal, not a current count.
