@@ -16267,9 +16267,7 @@
       "Identify the problem Agentic workflow is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000252",
@@ -16322,9 +16320,7 @@
       "Identify the problem Tool calling is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000253",
@@ -16377,9 +16373,7 @@
       "Identify the problem Model context window is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000254",
@@ -16432,9 +16426,7 @@
       "Identify the problem Inference is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000255",
@@ -16487,9 +16479,7 @@
       "Identify the problem Software bill of materials (SBOM) is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000256",
@@ -16542,9 +16532,7 @@
       "Identify the problem Zero trust architecture is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000257",
@@ -16597,9 +16585,7 @@
       "Identify the problem Kubernetes operator is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000258",
@@ -16652,9 +16638,7 @@
       "Identify the problem GitOps is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000259",
@@ -16707,9 +16691,7 @@
       "Identify the problem Progressive web app (PWA) is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000260",
@@ -16762,9 +16744,7 @@
       "Identify the problem IndexedDB is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000261",
@@ -16817,9 +16797,7 @@
       "Identify the problem WebAssembly (Wasm) is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000262",
@@ -16872,9 +16850,7 @@
       "Identify the problem Static analysis is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000263",
@@ -16927,9 +16903,7 @@
       "Identify the problem Mutation testing is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000264",
@@ -16982,9 +16956,7 @@
       "Identify the problem Property-based testing is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000265",
@@ -17037,9 +17009,7 @@
       "Identify the problem Canary release is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000266",
@@ -17092,9 +17062,7 @@
       "Identify the problem Data lineage is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000267",
@@ -17147,9 +17115,7 @@
       "Identify the problem Data lakehouse is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000268",
@@ -17202,9 +17168,7 @@
       "Identify the problem Homomorphic encryption is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000269",
@@ -17257,9 +17221,7 @@
       "Identify the problem Confidential computing is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000270",
@@ -17312,9 +17274,7 @@
       "Identify the problem Software-defined networking (SDN) is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000271",
@@ -17367,9 +17327,7 @@
       "Identify the problem Network function virtualisation (NFV) is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000272",
@@ -17422,9 +17380,7 @@
       "Identify the problem System-on-chip (SoC) is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000273",
@@ -17477,9 +17433,7 @@
       "Identify the problem Chiplet is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000274",
@@ -17532,9 +17486,7 @@
       "Identify the problem Battery management system (BMS) is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000275",
@@ -17587,9 +17539,7 @@
       "Identify the problem Digital twin is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000276",
@@ -17642,9 +17592,7 @@
       "Identify the problem Time-sensitive networking (TSN) is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000277",
@@ -17697,9 +17645,7 @@
       "Identify the problem Wi-Fi 7 is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000278",
@@ -17752,9 +17698,7 @@
       "Identify the problem Ultra-wideband (UWB) is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000279",
@@ -17807,9 +17751,7 @@
       "Identify the problem Field-programmable gate array (FPGA) is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000280",
@@ -17862,9 +17804,7 @@
       "Identify the problem Application-specific integrated circuit (ASIC) is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000281",
@@ -17917,9 +17857,7 @@
       "Identify the problem Secure boot is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000282",
@@ -17972,9 +17910,7 @@
       "Identify the problem Memory-safe language is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000283",
@@ -18027,9 +17963,7 @@
       "Identify the problem Dependency injection is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000284",
@@ -18082,9 +18016,7 @@
       "Identify the problem Conflict-free replicated data type (CRDT) is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000285",
@@ -18137,9 +18069,7 @@
       "Identify the problem OpenTelemetry is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000286",
@@ -18192,9 +18122,7 @@
       "Identify the problem Service-level objective (SLO) is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000287",
@@ -18247,9 +18175,7 @@
       "Identify the problem Error budget is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000288",
@@ -18302,9 +18228,7 @@
       "Identify the problem Chaos engineering is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000289",
@@ -18357,9 +18281,7 @@
       "Identify the problem Service mesh is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000290",
@@ -18412,9 +18334,7 @@
       "Identify the problem Mutual TLS (mTLS) is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000291",
@@ -18467,9 +18387,7 @@
       "Identify the problem Progressive delivery is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000292",
@@ -18522,9 +18440,7 @@
       "Identify the problem Software supply chain security is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000293",
@@ -18577,9 +18493,7 @@
       "Identify the problem Build provenance is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000294",
@@ -18632,9 +18546,7 @@
       "Identify the problem Reproducible build is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000295",
@@ -18687,9 +18599,7 @@
       "Identify the problem Dependency pinning is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000296",
@@ -18742,9 +18652,7 @@
       "Identify the problem API versioning is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000297",
@@ -18797,9 +18705,7 @@
       "Identify the problem OpenAPI specification is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000298",
@@ -18852,9 +18758,7 @@
       "Identify the problem gRPC is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000299",
@@ -18907,9 +18811,7 @@
       "Identify the problem Protocol Buffers is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   },
   {
     "id": "TEC-000300",
@@ -18962,8 +18864,6 @@
       "Identify the problem Columnar storage is intended to address and the context in which it is used.",
       "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
       "Check current technical documentation and test it under representative conditions."
-    ],
-    "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    ]
   }
 ]
