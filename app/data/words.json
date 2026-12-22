@@ -16248,10 +16248,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16260,7 +16256,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Agentic workflow as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Agentic workflow is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Agentic workflow does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Agentic workflow is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000252",
@@ -16294,10 +16303,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16306,7 +16311,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Tool calling as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Tool calling is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Tool calling does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Tool calling is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000253",
@@ -16340,10 +16358,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16352,7 +16366,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Model context window as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Model context window is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Model context window does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Model context window is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000254",
@@ -16386,10 +16413,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16398,7 +16421,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Inference as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Inference is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Inference does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Inference is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000255",
@@ -16432,10 +16468,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16444,7 +16476,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Software bill of materials (SBOM) as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Software bill of materials (SBOM) is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Software bill of materials (SBOM) does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Software bill of materials (SBOM) is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000256",
@@ -16478,10 +16523,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16490,7 +16531,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Zero trust architecture as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Zero trust architecture is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Zero trust architecture does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Zero trust architecture is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000257",
@@ -16524,10 +16578,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16536,7 +16586,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Kubernetes operator as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Kubernetes operator is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Kubernetes operator does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Kubernetes operator is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000258",
@@ -16570,10 +16633,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16582,7 +16641,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of GitOps as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "GitOps is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using GitOps does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem GitOps is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000259",
@@ -16616,10 +16688,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16628,7 +16696,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Progressive web app (PWA) as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Progressive web app (PWA) is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Progressive web app (PWA) does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Progressive web app (PWA) is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000260",
@@ -16662,10 +16743,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16674,7 +16751,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of IndexedDB as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "IndexedDB is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using IndexedDB does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem IndexedDB is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000261",
@@ -16708,10 +16798,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16720,7 +16806,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of WebAssembly (Wasm) as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "WebAssembly (Wasm) is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using WebAssembly (Wasm) does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem WebAssembly (Wasm) is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000262",
@@ -16754,10 +16853,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16766,7 +16861,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Static analysis as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Static analysis is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Static analysis does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Static analysis is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000263",
@@ -16800,10 +16908,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16812,7 +16916,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Mutation testing as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Mutation testing is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Mutation testing does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Mutation testing is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000264",
@@ -16846,10 +16963,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16858,7 +16971,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Property-based testing as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Property-based testing is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Property-based testing does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Property-based testing is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000265",
@@ -16892,10 +17018,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16904,7 +17026,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Canary release as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Canary release is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Canary release does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Canary release is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000266",
@@ -16938,10 +17073,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16950,7 +17081,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Data lineage as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Data lineage is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Data lineage does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Data lineage is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000267",
@@ -16984,10 +17128,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -16996,7 +17136,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Data lakehouse as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Data lakehouse is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Data lakehouse does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Data lakehouse is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000268",
@@ -17030,10 +17183,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17042,7 +17191,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Homomorphic encryption as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Homomorphic encryption is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Homomorphic encryption does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Homomorphic encryption is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000269",
@@ -17076,10 +17238,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17088,7 +17246,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Confidential computing as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Confidential computing is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Confidential computing does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Confidential computing is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000270",
@@ -17122,10 +17293,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17134,7 +17301,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Software-defined networking (SDN) as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Software-defined networking (SDN) is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Software-defined networking (SDN) does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Software-defined networking (SDN) is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000271",
@@ -17168,10 +17348,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17180,7 +17356,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Network function virtualisation (NFV) as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Network function virtualisation (NFV) is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Network function virtualisation (NFV) does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Network function virtualisation (NFV) is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000272",
@@ -17214,10 +17403,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17226,7 +17411,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of System-on-chip (SoC) as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "System-on-chip (SoC) is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using System-on-chip (SoC) does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem System-on-chip (SoC) is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000273",
@@ -17260,10 +17458,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17272,7 +17466,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Chiplet as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Chiplet is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Chiplet does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Chiplet is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000274",
@@ -17306,10 +17513,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17318,7 +17521,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Battery management system (BMS) as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Battery management system (BMS) is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Battery management system (BMS) does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Battery management system (BMS) is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000275",
@@ -17352,10 +17568,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17364,7 +17576,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Digital twin as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Digital twin is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Digital twin does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Digital twin is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000276",
@@ -17398,10 +17623,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17410,7 +17631,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Time-sensitive networking (TSN) as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Time-sensitive networking (TSN) is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Time-sensitive networking (TSN) does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Time-sensitive networking (TSN) is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000277",
@@ -17444,10 +17678,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17456,7 +17686,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Wi-Fi 7 as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Wi-Fi 7 is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Wi-Fi 7 does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Wi-Fi 7 is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000278",
@@ -17490,10 +17733,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17502,7 +17741,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Ultra-wideband (UWB) as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Ultra-wideband (UWB) is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Ultra-wideband (UWB) does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Ultra-wideband (UWB) is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000279",
@@ -17536,10 +17788,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17548,7 +17796,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Field-programmable gate array (FPGA) as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Field-programmable gate array (FPGA) is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Field-programmable gate array (FPGA) does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Field-programmable gate array (FPGA) is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000280",
@@ -17582,10 +17843,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17594,7 +17851,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Application-specific integrated circuit (ASIC) as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Application-specific integrated circuit (ASIC) is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Application-specific integrated circuit (ASIC) does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Application-specific integrated circuit (ASIC) is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000281",
@@ -17628,10 +17898,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17640,7 +17906,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Secure boot as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Secure boot is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Secure boot does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Secure boot is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000282",
@@ -17674,10 +17953,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17686,7 +17961,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Memory-safe language as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Memory-safe language is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Memory-safe language does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Memory-safe language is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000283",
@@ -17720,10 +18008,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17732,7 +18016,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Dependency injection as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Dependency injection is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Dependency injection does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Dependency injection is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000284",
@@ -17766,10 +18063,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17778,7 +18071,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Conflict-free replicated data type (CRDT) as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Conflict-free replicated data type (CRDT) is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Conflict-free replicated data type (CRDT) does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Conflict-free replicated data type (CRDT) is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000285",
@@ -17812,10 +18118,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17824,7 +18126,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of OpenTelemetry as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "OpenTelemetry is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using OpenTelemetry does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem OpenTelemetry is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000286",
@@ -17858,10 +18173,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17870,7 +18181,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Service-level objective (SLO) as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Service-level objective (SLO) is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Service-level objective (SLO) does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Service-level objective (SLO) is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000287",
@@ -17904,10 +18228,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17916,7 +18236,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Error budget as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Error budget is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Error budget does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Error budget is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000288",
@@ -17950,10 +18283,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -17962,7 +18291,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Chaos engineering as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Chaos engineering is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Chaos engineering does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Chaos engineering is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000289",
@@ -17996,10 +18338,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -18008,7 +18346,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Service mesh as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Service mesh is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Service mesh does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Service mesh is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000290",
@@ -18042,10 +18393,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -18054,7 +18401,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Mutual TLS (mTLS) as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Mutual TLS (mTLS) is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Mutual TLS (mTLS) does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Mutual TLS (mTLS) is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000291",
@@ -18088,10 +18448,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -18100,7 +18456,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Progressive delivery as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Progressive delivery is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Progressive delivery does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Progressive delivery is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000292",
@@ -18134,10 +18503,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -18146,7 +18511,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Software supply chain security as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Software supply chain security is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Software supply chain security does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Software supply chain security is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000293",
@@ -18180,10 +18558,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -18192,7 +18566,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Build provenance as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Build provenance is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Build provenance does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Build provenance is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000294",
@@ -18226,10 +18613,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -18238,7 +18621,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Reproducible build as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Reproducible build is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Reproducible build does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Reproducible build is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000295",
@@ -18272,10 +18668,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -18284,7 +18676,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Dependency pinning as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Dependency pinning is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Dependency pinning does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Dependency pinning is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000296",
@@ -18318,10 +18723,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -18330,7 +18731,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of API versioning as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "API versioning is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using API versioning does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem API versioning is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000297",
@@ -18364,10 +18778,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -18376,7 +18786,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of OpenAPI specification as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "OpenAPI specification is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using OpenAPI specification does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem OpenAPI specification is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000298",
@@ -18410,10 +18833,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -18422,7 +18841,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of gRPC as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "gRPC is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using gRPC does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem gRPC is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000299",
@@ -18456,10 +18888,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -18468,7 +18896,20 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Protocol Buffers as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Protocol Buffers is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Protocol Buffers does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Protocol Buffers is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   },
   {
     "id": "TEC-000300",
@@ -18502,10 +18943,6 @@
       "Results depend on implementation, operating conditions and the quality of input data.",
       "It does not remove the need for testing, monitoring or suitable security controls."
     ],
-    "securityNotes": [
-      "Validate inputs and outputs at trust boundaries.",
-      "Apply least privilege and protect sensitive information where relevant."
-    ],
     "relatedTerms": [],
     "references": [
       {
@@ -18514,6 +18951,19 @@
         "publisher": "Relevant technical standards and documentation"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "pronunciation": "",
+    "analogy": "Think of Columnar storage as a specialised part of a larger technical system: it has a defined purpose and works with other components to achieve a result.",
+    "commonMisconceptions": [
+      "Columnar storage is not a complete solution by itself; its value depends on the surrounding system and implementation.",
+      "Using Columnar storage does not remove the need for appropriate testing, monitoring and security controls."
+    ],
+    "learningNotes": [
+      "Identify the problem Columnar storage is intended to address and the context in which it is used.",
+      "Understand its main mechanism, dependencies and limitations before selecting or implementing it.",
+      "Check current technical documentation and test it under representative conditions."
+    ],
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   }
 ]
