@@ -55,7 +55,7 @@ Techipedia is intended to cover, among other areas:
 - `scripts/`: validation and word-count utilities.
 - `app/`: future offline-first HTML, CSS and JavaScript application.
 
-The dictionary data is kept separate from the app so it can later power Android, web, desktop and API experiences.
+The app dictionary currently contains **250 technology terms**, including 50 newly added advanced entries. The new entries are marked as drafts for editorial review. The dictionary data is kept separate from the app so it can later power Android, web, desktop and API experiences.
 
 ## Entry status
 
