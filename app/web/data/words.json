@@ -16215,5 +16215,2305 @@
     "status": "draft",
     "createdAt": "2026-12-22",
     "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000251",
+    "term": "Agentic workflow",
+    "partOfSpeech": "noun",
+    "category": "artificial-intelligence",
+    "level": "intermediate",
+    "definition": "A workflow in which an AI system selects and performs multiple steps towards a goal using defined tools or actions.",
+    "explanation": "Agentic workflows can plan, call tools, inspect results and continue through several stages. Their autonomy should be bounded by permissions, budgets, validation and approval requirements for consequential actions.",
+    "howItWorks": "A controller receives a goal, selects an allowed action, observes its result and decides whether to continue, retry or stop.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Agentic workflows can plan, call tools, inspect results and continue through several stages. Their autonomy should be bounded by permissions, budgets, validation and approval requirements for consequential actions.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Agentic workflow.",
+        "application": "A controller receives a goal, selects an allowed action, observes its result and decides whether to continue, retry or stop.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000252",
+    "term": "Tool calling",
+    "partOfSpeech": "noun",
+    "category": "artificial-intelligence",
+    "level": "intermediate",
+    "definition": "A model capability that produces a structured request for an application to invoke a specified function or external tool.",
+    "explanation": "Tool calling lets a model request operations such as searching records or calculating values. The host application, not the model alone, must validate arguments, check permissions and execute the operation.",
+    "howItWorks": "The model selects a tool and returns structured arguments. The application validates and runs the tool, then supplies its result to the model.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Tool calling lets a model request operations such as searching records or calculating values. The host application, not the model alone, must validate arguments, check permissions and execute the operation.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Tool calling.",
+        "application": "The model selects a tool and returns structured arguments. The application validates and runs the tool, then supplies its result to the model.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000253",
+    "term": "Model context window",
+    "partOfSpeech": "noun",
+    "category": "artificial-intelligence",
+    "level": "intermediate",
+    "definition": "The maximum amount of tokenised input and generated content a model can process in one context.",
+    "explanation": "A context window includes instructions, conversation history, retrieved information and output. A larger window does not guarantee that every detail will be used correctly; selection and organisation of context remain important.",
+    "howItWorks": "A tokenizer converts content into tokens. The application must fit the prompt and planned output within the model's context limit.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "A context window includes instructions, conversation history, retrieved information and output. A larger window does not guarantee that every detail will be used correctly; selection and organisation of context remain important.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Model context window.",
+        "application": "A tokenizer converts content into tokens. The application must fit the prompt and planned output within the model's context limit.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000254",
+    "term": "Inference",
+    "partOfSpeech": "noun",
+    "category": "artificial-intelligence",
+    "level": "intermediate",
+    "definition": "The process of using a trained machine-learning model to produce predictions or generated outputs for new inputs.",
+    "explanation": "Inference is the deployment-time use of a model rather than the process of fitting its parameters. Latency and throughput depend on model size, hardware, batching, precision and serving design.",
+    "howItWorks": "Input data is prepared and passed through the model's learned computation, which produces a prediction, score or generated sequence.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Inference is the deployment-time use of a model rather than the process of fitting its parameters. Latency and throughput depend on model size, hardware, batching, precision and serving design.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Inference.",
+        "application": "Input data is prepared and passed through the model's learned computation, which produces a prediction, score or generated sequence.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000255",
+    "term": "Software bill of materials (SBOM)",
+    "partOfSpeech": "noun",
+    "category": "cybersecurity",
+    "level": "intermediate",
+    "definition": "A machine-readable inventory of software components and their relationships within a product.",
+    "explanation": "An SBOM helps organisations identify included dependencies when investigating vulnerabilities or supply-chain risks. Its value depends on accuracy, freshness and coverage of the released build.",
+    "howItWorks": "Build tooling analyses manifests and artefacts, then produces a structured component inventory in a format such as SPDX or CycloneDX.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "An SBOM helps organisations identify included dependencies when investigating vulnerabilities or supply-chain risks. Its value depends on accuracy, freshness and coverage of the released build.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Software bill of materials (SBOM).",
+        "application": "Build tooling analyses manifests and artefacts, then produces a structured component inventory in a format such as SPDX or CycloneDX.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://owasp.org/www-project-top-ten/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000256",
+    "term": "Zero trust architecture",
+    "partOfSpeech": "noun",
+    "category": "cybersecurity",
+    "level": "intermediate",
+    "definition": "A security approach that requires explicit verification and policy-based access instead of trusting users or devices because of network location.",
+    "explanation": "Zero trust applies identity, device and contextual checks to access requests. It is an architecture and operating model, not a single product or a claim that trust can be eliminated entirely.",
+    "howItWorks": "A policy engine evaluates identity and contextual signals, while enforcement points allow, deny or restrict access to a particular resource.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Zero trust applies identity, device and contextual checks to access requests. It is an architecture and operating model, not a single product or a claim that trust can be eliminated entirely.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Zero trust architecture.",
+        "application": "A policy engine evaluates identity and contextual signals, while enforcement points allow, deny or restrict access to a particular resource.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://owasp.org/www-project-top-ten/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000257",
+    "term": "Kubernetes operator",
+    "partOfSpeech": "noun",
+    "category": "cloud-computing",
+    "level": "intermediate",
+    "definition": "A controller that automates operational tasks for an application by extending Kubernetes with domain-specific knowledge.",
+    "explanation": "Operators commonly combine custom resources and controllers to automate tasks such as installation, upgrades and recovery. Their reconciliation logic must be tested to avoid unsafe or disruptive changes.",
+    "howItWorks": "A user declares a desired resource state. A controller observes the cluster and performs actions until actual state matches the declaration or an error is reported.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Operators commonly combine custom resources and controllers to automate tasks such as installation, upgrades and recovery. Their reconciliation logic must be tested to avoid unsafe or disruptive changes.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Kubernetes operator.",
+        "application": "A user declares a desired resource state. A controller observes the cluster and performs actions until actual state matches the declaration or an error is reported.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/publications/nist-definition-cloud-computing",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000258",
+    "term": "GitOps",
+    "partOfSpeech": "noun",
+    "category": "cloud-computing",
+    "level": "intermediate",
+    "definition": "An operating model in which version-controlled declarations of desired system state drive automated deployment and reconciliation.",
+    "explanation": "GitOps makes changes reviewable and traceable by using a repository as a source of truth. Repository permissions, secret handling and controller security remain important.",
+    "howItWorks": "A change is committed to Git. A controller detects the new desired state and applies it to the target environment.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "GitOps makes changes reviewable and traceable by using a repository as a source of truth. Repository permissions, secret handling and controller security remain important.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with GitOps.",
+        "application": "A change is committed to Git. A controller detects the new desired state and applies it to the target environment.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/publications/nist-definition-cloud-computing",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000259",
+    "term": "Progressive web app (PWA)",
+    "partOfSpeech": "noun",
+    "category": "web-development",
+    "level": "intermediate",
+    "definition": "A web application that uses browser capabilities to provide an installable, app-like experience across supported devices.",
+    "explanation": "A PWA can combine a web app manifest and service worker for installation and offline caching. Browser capabilities differ, so a PWA is not automatically equivalent to a native application.",
+    "howItWorks": "The browser loads the web app and registers a service worker that can intercept eligible requests and apply caching strategies.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "A PWA can combine a web app manifest and service worker for installation and offline caching. Browser capabilities differ, so a PWA is not automatically equivalent to a native application.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Progressive web app (PWA).",
+        "application": "The browser loads the web app and registers a service worker that can intercept eligible requests and apply caching strategies.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://developer.mozilla.org/en-US/docs/Web",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000260",
+    "term": "IndexedDB",
+    "partOfSpeech": "noun",
+    "category": "web-development",
+    "level": "intermediate",
+    "definition": "A browser database API for storing structured data, including substantial amounts of data, on a user's device.",
+    "explanation": "IndexedDB supports object stores, indexes and transactions and is useful for offline application data. Browser storage quotas and eviction policies vary, so important data may need export or synchronisation.",
+    "howItWorks": "An application opens a database, creates object stores during version upgrades and performs reads and writes inside transactions.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "IndexedDB supports object stores, indexes and transactions and is useful for offline application data. Browser storage quotas and eviction policies vary, so important data may need export or synchronisation.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with IndexedDB.",
+        "application": "An application opens a database, creates object stores during version upgrades and performs reads and writes inside transactions.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://developer.mozilla.org/en-US/docs/Web",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000261",
+    "term": "WebAssembly (Wasm)",
+    "partOfSpeech": "noun",
+    "category": "web-development",
+    "level": "intermediate",
+    "definition": "A portable binary instruction format designed to execute code efficiently in browsers and other supported environments.",
+    "explanation": "WebAssembly allows languages such as C, C++ and Rust to compile to a sandboxed target. It can complement JavaScript for compute-intensive tasks but does not automatically make every application faster.",
+    "howItWorks": "A compiler produces a Wasm module. A runtime validates and instantiates it, then executes instructions in a controlled environment.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "WebAssembly allows languages such as C, C++ and Rust to compile to a sandboxed target. It can complement JavaScript for compute-intensive tasks but does not automatically make every application faster.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with WebAssembly (Wasm).",
+        "application": "A compiler produces a Wasm module. A runtime validates and instantiates it, then executes instructions in a controlled environment.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://developer.mozilla.org/en-US/docs/Web",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000262",
+    "term": "Static analysis",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "The examination of source code or compiled artefacts without executing the program to identify potential defects or policy violations.",
+    "explanation": "Static analysis includes linting, type checking, data-flow analysis and security scanning. Findings need context, and tools cannot prove the absence of every defect in a complex program.",
+    "howItWorks": "A tool parses code or intermediate representations, applies rules or analyses and reports suspicious patterns or potential weaknesses.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Static analysis includes linting, type checking, data-flow analysis and security scanning. Findings need context, and tools cannot prove the absence of every defect in a complex program.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Static analysis.",
+        "application": "A tool parses code or intermediate representations, applies rules or analyses and reports suspicious patterns or potential weaknesses.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000263",
+    "term": "Mutation testing",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "A testing technique that deliberately introduces small code changes to assess whether a test suite detects them.",
+    "explanation": "Mutation testing evaluates whether tests catch behavioural changes. Surviving mutants can reveal weak assertions, although equivalent mutants and tool limitations affect the score.",
+    "howItWorks": "A tool creates altered versions of the program, runs the test suite and records whether each altered version is detected.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Mutation testing evaluates whether tests catch behavioural changes. Surviving mutants can reveal weak assertions, although equivalent mutants and tool limitations affect the score.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Mutation testing.",
+        "application": "A tool creates altered versions of the program, runs the test suite and records whether each altered version is detected.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000264",
+    "term": "Property-based testing",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "A testing approach that checks general properties of software across many automatically generated inputs.",
+    "explanation": "Property-based testing can reveal edge cases that hand-written examples miss. The properties and input generators must reflect valid and invalid domains for the software.",
+    "howItWorks": "A developer defines a property and generator. The framework creates many cases, evaluates the property and may simplify failing examples.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Property-based testing can reveal edge cases that hand-written examples miss. The properties and input generators must reflect valid and invalid domains for the software.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Property-based testing.",
+        "application": "A developer defines a property and generator. The framework creates many cases, evaluates the property and may simplify failing examples.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000265",
+    "term": "Canary release",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "A deployment strategy that exposes a new software version to a small portion of users or traffic before wider rollout.",
+    "explanation": "A canary release limits the impact of a faulty change and provides real-world signals before full deployment. Traffic selection, representative monitoring and rollback thresholds are important.",
+    "howItWorks": "A controlled share of traffic is routed to the new version, and health indicators are compared before exposure is increased.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "A canary release limits the impact of a faulty change and provides real-world signals before full deployment. Traffic selection, representative monitoring and rollback thresholds are important.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Canary release.",
+        "application": "A controlled share of traffic is routed to the new version, and health indicators are compared before exposure is increased.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000266",
+    "term": "Data lineage",
+    "partOfSpeech": "noun",
+    "category": "data-engineering",
+    "level": "intermediate",
+    "definition": "A record of where data originated and how it moved or changed through systems and processing steps.",
+    "explanation": "Data lineage helps teams understand dependencies, assess change impact and investigate data-quality issues. Incomplete instrumentation can leave gaps in the recorded history.",
+    "howItWorks": "Systems capture relationships between source datasets, transformations and outputs, then store them as linked metadata.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Data lineage helps teams understand dependencies, assess change impact and investigate data-quality issues. Incomplete instrumentation can leave gaps in the recorded history.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Data lineage.",
+        "application": "Systems capture relationships between source datasets, transformations and outputs, then store them as linked metadata.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000267",
+    "term": "Data lakehouse",
+    "partOfSpeech": "noun",
+    "category": "data-engineering",
+    "level": "intermediate",
+    "definition": "A data architecture that combines flexible data-lake storage with management features associated with data warehouses.",
+    "explanation": "A lakehouse uses object storage with table formats, transaction support and schema controls. Practical guarantees depend on the table format, catalogue and processing engines used.",
+    "howItWorks": "Data files are organised as tables with metadata and transaction logs. Query engines use those records to read consistent table versions.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "A lakehouse uses object storage with table formats, transaction support and schema controls. Practical guarantees depend on the table format, catalogue and processing engines used.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Data lakehouse.",
+        "application": "Data files are organised as tables with metadata and transaction logs. Query engines use those records to read consistent table versions.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000268",
+    "term": "Homomorphic encryption",
+    "partOfSpeech": "noun",
+    "category": "cybersecurity",
+    "level": "intermediate",
+    "definition": "Encryption that permits selected computations to be performed directly on ciphertext without first decrypting the data.",
+    "explanation": "Homomorphic encryption can enable computation on protected data, but fully homomorphic schemes may be computationally expensive. It does not remove the need to secure keys and validate the computation design.",
+    "howItWorks": "A client encrypts data. A server evaluates supported operations on ciphertext, and an authorised party decrypts the resulting ciphertext.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Homomorphic encryption can enable computation on protected data, but fully homomorphic schemes may be computationally expensive. It does not remove the need to secure keys and validate the computation design.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Homomorphic encryption.",
+        "application": "A client encrypts data. A server evaluates supported operations on ciphertext, and an authorised party decrypts the resulting ciphertext.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://owasp.org/www-project-top-ten/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000269",
+    "term": "Confidential computing",
+    "partOfSpeech": "noun",
+    "category": "cybersecurity",
+    "level": "intermediate",
+    "definition": "A computing approach that uses hardware-based trusted execution environments to protect data while it is being processed.",
+    "explanation": "Confidential computing aims to reduce exposure of data in use, complementing encryption at rest and in transit. Guarantees depend on hardware, firmware, attestation and the threat model.",
+    "howItWorks": "A workload executes inside a protected hardware region. Attestation evidence can help a relying party check the environment before releasing secrets.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Confidential computing aims to reduce exposure of data in use, complementing encryption at rest and in transit. Guarantees depend on hardware, firmware, attestation and the threat model.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Confidential computing.",
+        "application": "A workload executes inside a protected hardware region. Attestation evidence can help a relying party check the environment before releasing secrets.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://owasp.org/www-project-top-ten/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000270",
+    "term": "Software-defined networking (SDN)",
+    "partOfSpeech": "noun",
+    "category": "networking",
+    "level": "intermediate",
+    "definition": "A networking architecture that separates network control decisions from packet-forwarding functions and makes control programmable.",
+    "explanation": "SDN can simplify network management by coordinating policy through software. Controllers become critical infrastructure and must be secured and made resilient.",
+    "howItWorks": "A controller computes forwarding policies and communicates them to network devices, which apply the rules to packets.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "SDN can simplify network management by coordinating policy through software. Controllers become critical infrastructure and must be secured and made resilient.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Software-defined networking (SDN).",
+        "application": "A controller computes forwarding policies and communicates them to network devices, which apply the rules to packets.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.rfc-editor.org/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000271",
+    "term": "Network function virtualisation (NFV)",
+    "partOfSpeech": "noun",
+    "category": "networking",
+    "level": "intermediate",
+    "definition": "An approach that implements network functions as software workloads on general-purpose computing infrastructure.",
+    "explanation": "NFV can make network services more flexible to deploy and scale. Virtualised functions still need performance engineering, orchestration, security and resilient connectivity.",
+    "howItWorks": "A network function runs as a virtual machine or container and is connected to other functions through managed service paths.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "NFV can make network services more flexible to deploy and scale. Virtualised functions still need performance engineering, orchestration, security and resilient connectivity.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Network function virtualisation (NFV).",
+        "application": "A network function runs as a virtual machine or container and is connected to other functions through managed service paths.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.rfc-editor.org/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000272",
+    "term": "System-on-chip (SoC)",
+    "partOfSpeech": "noun",
+    "category": "hardware",
+    "level": "intermediate",
+    "definition": "An integrated circuit that combines multiple computing and electronic components into a single chip.",
+    "explanation": "An SoC may include CPU cores, graphics, memory controllers, connectivity and specialised accelerators. Integration can reduce board space and power use, while shared resources and thermal limits influence performance.",
+    "howItWorks": "Functional blocks are integrated on one die or package and communicate through an on-chip interconnect.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "An SoC may include CPU cores, graphics, memory controllers, connectivity and specialised accelerators. Integration can reduce board space and power use, while shared resources and thermal limits influence performance.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with System-on-chip (SoC).",
+        "application": "Functional blocks are integrated on one die or package and communicate through an on-chip interconnect.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000273",
+    "term": "Chiplet",
+    "partOfSpeech": "noun",
+    "category": "hardware",
+    "level": "intermediate",
+    "definition": "A small functional die designed to be combined with other dies in a package to form a larger integrated circuit.",
+    "explanation": "Chiplets let manufacturers combine specialised dies and reuse proven designs. Packaging, interconnect bandwidth, thermal management and testing add complexity.",
+    "howItWorks": "Separate dies are fabricated and connected inside an advanced package using high-density interconnects.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Chiplets let manufacturers combine specialised dies and reuse proven designs. Packaging, interconnect bandwidth, thermal management and testing add complexity.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Chiplet.",
+        "application": "Separate dies are fabricated and connected inside an advanced package using high-density interconnects.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000274",
+    "term": "Battery management system (BMS)",
+    "partOfSpeech": "noun",
+    "category": "hardware",
+    "level": "intermediate",
+    "definition": "An electronic system that monitors and controls a rechargeable battery pack to support safe and effective operation.",
+    "explanation": "A BMS measures cell voltage, current and temperature, estimates state of charge and health, and may balance cells or disconnect unsafe packs. Accuracy depends on sensors, algorithms and operating conditions.",
+    "howItWorks": "The controller samples battery measurements, estimates internal state and commands balancing or charging controls when required.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "A BMS measures cell voltage, current and temperature, estimates state of charge and health, and may balance cells or disconnect unsafe packs. Accuracy depends on sensors, algorithms and operating conditions.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Battery management system (BMS).",
+        "application": "The controller samples battery measurements, estimates internal state and commands balancing or charging controls when required.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000275",
+    "term": "Digital twin",
+    "partOfSpeech": "noun",
+    "category": "internet-of-things",
+    "level": "intermediate",
+    "definition": "A digital representation of a physical asset, process or system that is updated using data from its real-world counterpart.",
+    "explanation": "A digital twin can combine sensor data, engineering models and operational history for monitoring, simulation and maintenance. A static 3D model is not necessarily a digital twin; a meaningful connection to the physical system is required.",
+    "howItWorks": "Sensors and operational systems provide data to a digital model, which updates its state and may run simulations or analytics.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "A digital twin can combine sensor data, engineering models and operational history for monitoring, simulation and maintenance. A static 3D model is not necessarily a digital twin; a meaningful connection to the physical system is required.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Digital twin.",
+        "application": "Sensors and operational systems provide data to a digital model, which updates its state and may run simulations or analytics.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/programs-projects/internet-things",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000276",
+    "term": "Time-sensitive networking (TSN)",
+    "partOfSpeech": "noun",
+    "category": "networking",
+    "level": "intermediate",
+    "definition": "A family of Ethernet standards and mechanisms designed to provide more predictable delivery for time-critical traffic.",
+    "explanation": "TSN supports applications that need bounded latency and coordinated timing, including industrial control. Network-wide configuration is necessary to achieve its intended guarantees.",
+    "howItWorks": "Network devices use synchronised clocks, traffic scheduling and shaping to reserve predictable transmission opportunities for selected traffic.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "TSN supports applications that need bounded latency and coordinated timing, including industrial control. Network-wide configuration is necessary to achieve its intended guarantees.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Time-sensitive networking (TSN).",
+        "application": "Network devices use synchronised clocks, traffic scheduling and shaping to reserve predictable transmission opportunities for selected traffic.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.rfc-editor.org/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000277",
+    "term": "Wi-Fi 7",
+    "partOfSpeech": "noun",
+    "category": "networking",
+    "level": "intermediate",
+    "definition": "The IEEE 802.11be generation of Wi-Fi technology, designed to increase throughput and improve responsiveness in supported networks.",
+    "explanation": "Wi-Fi 7 includes capabilities such as wider channels and multi-link operation. Actual performance depends on compatible devices, spectrum, signal quality and local regulations.",
+    "howItWorks": "Compatible devices negotiate supported bands and features, then use available channel widths and links according to radio conditions.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Wi-Fi 7 includes capabilities such as wider channels and multi-link operation. Actual performance depends on compatible devices, spectrum, signal quality and local regulations.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Wi-Fi 7.",
+        "application": "Compatible devices negotiate supported bands and features, then use available channel widths and links according to radio conditions.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.rfc-editor.org/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000278",
+    "term": "Ultra-wideband (UWB)",
+    "partOfSpeech": "noun",
+    "category": "networking",
+    "level": "intermediate",
+    "definition": "A short-range radio technology that can support precise distance measurement and location-aware communication.",
+    "explanation": "UWB uses very wide-bandwidth radio signals and can estimate distance using precise timing. Accuracy depends on hardware, environment, calibration and security controls.",
+    "howItWorks": "Compatible devices exchange timestamped radio messages and estimate signal travel time to infer distance.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "UWB uses very wide-bandwidth radio signals and can estimate distance using precise timing. Accuracy depends on hardware, environment, calibration and security controls.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Ultra-wideband (UWB).",
+        "application": "Compatible devices exchange timestamped radio messages and estimate signal travel time to infer distance.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.rfc-editor.org/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000279",
+    "term": "Field-programmable gate array (FPGA)",
+    "partOfSpeech": "noun",
+    "category": "hardware",
+    "level": "intermediate",
+    "definition": "A reconfigurable integrated circuit whose logic and interconnections can be programmed after manufacturing.",
+    "explanation": "FPGAs enable hardware-level parallelism and custom digital interfaces without fabricating a new chip. Development requires hardware description, timing analysis and resource planning.",
+    "howItWorks": "A configuration bitstream programs logic, routing and memory resources to implement a digital circuit.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "FPGAs enable hardware-level parallelism and custom digital interfaces without fabricating a new chip. Development requires hardware description, timing analysis and resource planning.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Field-programmable gate array (FPGA).",
+        "application": "A configuration bitstream programs logic, routing and memory resources to implement a digital circuit.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000280",
+    "term": "Application-specific integrated circuit (ASIC)",
+    "partOfSpeech": "noun",
+    "category": "hardware",
+    "level": "intermediate",
+    "definition": "An integrated circuit designed and manufactured for a particular application or narrowly defined set of functions.",
+    "explanation": "ASICs can deliver high performance and energy efficiency for a target workload, but design and fabrication are expensive and post-manufacture changes are difficult.",
+    "howItWorks": "Engineers design and verify a circuit, create a physical layout and manufacture it through a semiconductor fabrication process.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "ASICs can deliver high performance and energy efficiency for a target workload, but design and fabrication are expensive and post-manufacture changes are difficult.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Application-specific integrated circuit (ASIC).",
+        "application": "Engineers design and verify a circuit, create a physical layout and manufacture it through a semiconductor fabrication process.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000281",
+    "term": "Secure boot",
+    "partOfSpeech": "noun",
+    "category": "cybersecurity",
+    "level": "intermediate",
+    "definition": "A platform security process that verifies the authenticity or integrity of boot components before allowing them to execute.",
+    "explanation": "Secure boot helps prevent unauthorised bootloaders or operating-system components from running. It relies on trusted keys and secure update and recovery procedures.",
+    "howItWorks": "Firmware verifies the signature or hash of the next boot component against trusted keys, continuing the chain of trust.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Secure boot helps prevent unauthorised bootloaders or operating-system components from running. It relies on trusted keys and secure update and recovery procedures.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Secure boot.",
+        "application": "Firmware verifies the signature or hash of the next boot component against trusted keys, continuing the chain of trust.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://owasp.org/www-project-top-ten/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000282",
+    "term": "Memory-safe language",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "A programming language that provides mechanisms to prevent or constrain common memory errors such as use-after-free and out-of-bounds access.",
+    "explanation": "Memory-safe languages reduce classes of vulnerabilities through language rules or runtime checks. They do not automatically prevent logic flaws, insecure authorisation or every unsafe operation.",
+    "howItWorks": "The compiler or runtime enforces rules about memory access, object lifetime and references, rejecting or detecting invalid operations.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Memory-safe languages reduce classes of vulnerabilities through language rules or runtime checks. They do not automatically prevent logic flaws, insecure authorisation or every unsafe operation.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Memory-safe language.",
+        "application": "The compiler or runtime enforces rules about memory access, object lifetime and references, rejecting or detecting invalid operations.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000283",
+    "term": "Dependency injection",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "A design technique in which a component receives the services or objects it depends on from an external provider.",
+    "explanation": "Dependency injection separates object creation from business logic and can make components easier to test or replace. It does not automatically make an application modular or secure.",
+    "howItWorks": "A composition root or container creates required dependencies and passes them to a component through its constructor or another defined interface.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Dependency injection separates object creation from business logic and can make components easier to test or replace. It does not automatically make an application modular or secure.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Dependency injection.",
+        "application": "A composition root or container creates required dependencies and passes them to a component through its constructor or another defined interface.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000284",
+    "term": "Conflict-free replicated data type (CRDT)",
+    "partOfSpeech": "noun",
+    "category": "data-engineering",
+    "level": "intermediate",
+    "definition": "A data structure designed so replicas can merge updates and converge under defined conditions.",
+    "explanation": "CRDTs support collaboration and offline updates by defining merge operations with convergence properties. They do not eliminate every application-level conflict or business-rule decision.",
+    "howItWorks": "Replicas apply local updates and exchange state or operations. Defined merge rules ensure they converge after updates are propagated.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "CRDTs support collaboration and offline updates by defining merge operations with convergence properties. They do not eliminate every application-level conflict or business-rule decision.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Conflict-free replicated data type (CRDT).",
+        "application": "Replicas apply local updates and exchange state or operations. Defined merge rules ensure they converge after updates are propagated.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000285",
+    "term": "OpenTelemetry",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "An open-source observability framework and set of standards for generating, collecting and exporting traces, metrics and logs.",
+    "explanation": "OpenTelemetry provides vendor-neutral instrumentation and telemetry pipelines. It does not itself provide a complete storage or visualisation backend.",
+    "howItWorks": "Applications generate telemetry through APIs and SDKs. Collectors receive, process and export signals to configured observability backends.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "OpenTelemetry provides vendor-neutral instrumentation and telemetry pipelines. It does not itself provide a complete storage or visualisation backend.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with OpenTelemetry.",
+        "application": "Applications generate telemetry through APIs and SDKs. Collectors receive, process and export signals to configured observability backends.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000286",
+    "term": "Service-level objective (SLO)",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "A measurable target for the reliability or performance of a service over a defined period.",
+    "explanation": "An SLO translates user expectations into an operational target using an indicator such as successful request rate or latency. It helps teams balance reliability work with feature delivery.",
+    "howItWorks": "A team defines an indicator, measurement window and target, then monitors performance against the objective.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "An SLO translates user expectations into an operational target using an indicator such as successful request rate or latency. It helps teams balance reliability work with feature delivery.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Service-level objective (SLO).",
+        "application": "A team defines an indicator, measurement window and target, then monitors performance against the objective.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000287",
+    "term": "Error budget",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "The amount of unreliability a service can experience while still meeting its service-level objective.",
+    "explanation": "An error budget turns an SLO into an operational allowance for failures or poor performance. When the budget is exhausted, teams may slow risky releases and prioritise reliability.",
+    "howItWorks": "A team calculates the permitted failure proportion from its SLO and tracks how much of that allowance has been consumed.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "An error budget turns an SLO into an operational allowance for failures or poor performance. When the budget is exhausted, teams may slow risky releases and prioritise reliability.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Error budget.",
+        "application": "A team calculates the permitted failure proportion from its SLO and tracks how much of that allowance has been consumed.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000288",
+    "term": "Chaos engineering",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "A controlled practice of introducing failures into a system to test resilience and expose weaknesses before real incidents occur.",
+    "explanation": "Chaos experiments test assumptions about redundancy and recovery. They need hypotheses, controlled scope, monitoring and abort conditions; uncontrolled disruption is not responsible chaos engineering.",
+    "howItWorks": "A team selects a steady-state measure, introduces a bounded fault and observes whether the system behaves as expected.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Chaos experiments test assumptions about redundancy and recovery. They need hypotheses, controlled scope, monitoring and abort conditions; uncontrolled disruption is not responsible chaos engineering.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Chaos engineering.",
+        "application": "A team selects a steady-state measure, introduces a bounded fault and observes whether the system behaves as expected.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000289",
+    "term": "Service mesh",
+    "partOfSpeech": "noun",
+    "category": "cloud-computing",
+    "level": "intermediate",
+    "definition": "An infrastructure layer that manages service-to-service communication in a distributed application.",
+    "explanation": "A service mesh can provide traffic routing, mutual TLS, retries and telemetry through proxies or other data-plane components. It adds operational complexity and should be adopted when benefits justify it.",
+    "howItWorks": "A control plane distributes policy to data-plane proxies, which intercept service traffic and enforce routing, security and observability rules.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "A service mesh can provide traffic routing, mutual TLS, retries and telemetry through proxies or other data-plane components. It adds operational complexity and should be adopted when benefits justify it.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Service mesh.",
+        "application": "A control plane distributes policy to data-plane proxies, which intercept service traffic and enforce routing, security and observability rules.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/publications/nist-definition-cloud-computing",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000290",
+    "term": "Mutual TLS (mTLS)",
+    "partOfSpeech": "noun",
+    "category": "cybersecurity",
+    "level": "intermediate",
+    "definition": "A TLS configuration in which both communicating parties authenticate using certificates.",
+    "explanation": "mTLS can provide service-to-service identity and encrypted transport. Certificate issuance, rotation and authorisation mapping must be managed carefully.",
+    "howItWorks": "During the TLS handshake, both parties present and validate certificates before establishing encrypted session keys.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "mTLS can provide service-to-service identity and encrypted transport. Certificate issuance, rotation and authorisation mapping must be managed carefully.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Mutual TLS (mTLS).",
+        "application": "During the TLS handshake, both parties present and validate certificates before establishing encrypted session keys.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://owasp.org/www-project-top-ten/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000291",
+    "term": "Progressive delivery",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "A release approach that gradually exposes changes through controlled rollout, automated analysis and policy-based promotion.",
+    "explanation": "Progressive delivery combines feature flags, canary releases and staged rollouts to reduce release risk. It requires clear success criteria and a reliable way to halt or reverse changes.",
+    "howItWorks": "A release is exposed to a limited audience, evaluated against metrics and expanded in stages when the evidence supports wider exposure.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Progressive delivery combines feature flags, canary releases and staged rollouts to reduce release risk. It requires clear success criteria and a reliable way to halt or reverse changes.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Progressive delivery.",
+        "application": "A release is exposed to a limited audience, evaluated against metrics and expanded in stages when the evidence supports wider exposure.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000292",
+    "term": "Software supply chain security",
+    "partOfSpeech": "noun",
+    "category": "cybersecurity",
+    "level": "intermediate",
+    "definition": "The practice of protecting the code, dependencies, build systems and distribution processes used to create software.",
+    "explanation": "Supply-chain security addresses compromised dependencies, build credentials and tampered artefacts. Useful controls include dependency review, provenance, signed releases and least-privilege automation.",
+    "howItWorks": "A project inventories components and build inputs, scans for vulnerabilities and verifies artefact provenance before distribution.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Supply-chain security addresses compromised dependencies, build credentials and tampered artefacts. Useful controls include dependency review, provenance, signed releases and least-privilege automation.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Software supply chain security.",
+        "application": "A project inventories components and build inputs, scans for vulnerabilities and verifies artefact provenance before distribution.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://owasp.org/www-project-top-ten/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000293",
+    "term": "Build provenance",
+    "partOfSpeech": "noun",
+    "category": "cybersecurity",
+    "level": "intermediate",
+    "definition": "Evidence describing the source, process and environment used to produce a software artefact.",
+    "explanation": "Build provenance helps connect a binary to its source and build process. It must be generated by a trustworthy builder and checked against release policy.",
+    "howItWorks": "A build system records source revision, dependencies, builder identity and execution details in a provenance statement associated with the artefact.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Build provenance helps connect a binary to its source and build process. It must be generated by a trustworthy builder and checked against release policy.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Build provenance.",
+        "application": "A build system records source revision, dependencies, builder identity and execution details in a provenance statement associated with the artefact.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://owasp.org/www-project-top-ten/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000294",
+    "term": "Reproducible build",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "A build process in which the same source and declared inputs produce bit-for-bit identical output artefacts under specified conditions.",
+    "explanation": "Reproducible builds help verify that a distributed binary corresponds to reviewed source code. Timestamps, dependency resolution and environment differences can prevent reproducibility.",
+    "howItWorks": "A build uses pinned source, dependencies and toolchains in a controlled environment; independent builders compare output hashes.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Reproducible builds help verify that a distributed binary corresponds to reviewed source code. Timestamps, dependency resolution and environment differences can prevent reproducibility.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Reproducible build.",
+        "application": "A build uses pinned source, dependencies and toolchains in a controlled environment; independent builders compare output hashes.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000295",
+    "term": "Dependency pinning",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "The practice of specifying exact or constrained versions of external libraries and tools used by a project.",
+    "explanation": "Dependency pinning improves repeatability and limits unexpected changes during installation. It must be combined with timely updates because a pinned vulnerable version remains vulnerable.",
+    "howItWorks": "A project records dependency versions in manifests and lockfiles, and package managers install against those declared versions.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Dependency pinning improves repeatability and limits unexpected changes during installation. It must be combined with timely updates because a pinned vulnerable version remains vulnerable.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Dependency pinning.",
+        "application": "A project records dependency versions in manifests and lockfiles, and package managers install against those declared versions.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000296",
+    "term": "API versioning",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "A strategy for managing changes to an API so clients can adopt new behaviour without unexpected breakage.",
+    "explanation": "Versioning can use URL paths, headers or other mechanisms. It does not remove the need for compatibility, deprecation communication and security fixes across supported versions.",
+    "howItWorks": "A service exposes versioned contracts and routes requests to the corresponding implementation or compatibility layer.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Versioning can use URL paths, headers or other mechanisms. It does not remove the need for compatibility, deprecation communication and security fixes across supported versions.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with API versioning.",
+        "application": "A service exposes versioned contracts and routes requests to the corresponding implementation or compatibility layer.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000297",
+    "term": "OpenAPI specification",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "A machine-readable description of HTTP APIs, including endpoints, operations, parameters, schemas and responses.",
+    "explanation": "OpenAPI helps teams document APIs, generate clients and validate contracts. The specification must remain aligned with actual behaviour and avoid exposing sensitive implementation details.",
+    "howItWorks": "An API is described in structured YAML or JSON, which tooling can render as documentation or use for client generation and contract checks.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "OpenAPI helps teams document APIs, generate clients and validate contracts. The specification must remain aligned with actual behaviour and avoid exposing sensitive implementation details.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with OpenAPI specification.",
+        "application": "An API is described in structured YAML or JSON, which tooling can render as documentation or use for client generation and contract checks.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000298",
+    "term": "gRPC",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "A remote procedure call framework that commonly uses Protocol Buffers and HTTP/2 for service communication.",
+    "explanation": "gRPC supports strongly typed service contracts and streaming. Browser support and debugging may require additional tooling, while authentication and deadlines must be explicit.",
+    "howItWorks": "A service defines methods and message types in a schema. Generated client and server stubs exchange encoded messages over HTTP/2.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "gRPC supports strongly typed service contracts and streaming. Browser support and debugging may require additional tooling, while authentication and deadlines must be explicit.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with gRPC.",
+        "application": "A service defines methods and message types in a schema. Generated client and server stubs exchange encoded messages over HTTP/2.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000299",
+    "term": "Protocol Buffers",
+    "partOfSpeech": "noun",
+    "category": "software-engineering",
+    "level": "intermediate",
+    "definition": "A language-neutral mechanism for serialising structured data using compact binary messages and schemas.",
+    "explanation": "Protocol Buffers support efficient data exchange across languages. Schema evolution requires preserving field numbers and following compatibility rules.",
+    "howItWorks": "A schema defines message fields and types. Generated code serialises values into a binary wire format and parses them back.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Protocol Buffers support efficient data exchange across languages. Schema evolution requires preserving field numbers and following compatibility rules.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Protocol Buffers.",
+        "application": "A schema defines message fields and types. Generated code serialises values into a binary wire format and parses them back.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://martinfowler.com/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "TEC-000300",
+    "term": "Columnar storage",
+    "partOfSpeech": "noun",
+    "category": "data-engineering",
+    "level": "intermediate",
+    "definition": "A data storage layout that keeps values from the same column together rather than storing each row contiguously.",
+    "explanation": "Columnar formats are efficient for analytical queries that read selected columns across many rows. Row-oriented storage may be better for frequent small record updates.",
+    "howItWorks": "A writer organises values by column and may compress similar values together. A query engine reads only required columns.",
+    "examples": [
+      {
+        "title": "Practical context",
+        "description": "Columnar formats are efficient for analytical queries that read selected columns across many rows. Row-oriented storage may be better for frequent small record updates.",
+        "language": "text",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A system or team working with Columnar storage.",
+        "application": "A writer organises values by column and may compress similar values together. A query engine reads only required columns.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Provides a defined approach or capability for the stated task.",
+      "Can improve consistency, efficiency or control when implemented appropriately."
+    ],
+    "limitations": [
+      "Results depend on implementation, operating conditions and the quality of input data.",
+      "It does not remove the need for testing, monitoring or suitable security controls."
+    ],
+    "securityNotes": [
+      "Validate inputs and outputs at trust boundaries.",
+      "Apply least privilege and protect sensitive information where relevant."
+    ],
+    "relatedTerms": [],
+    "references": [
+      {
+        "title": "Technical background and standards",
+        "url": "https://www.nist.gov/",
+        "publisher": "Relevant technical standards and documentation"
+      }
+    ],
+    "status": "draft"
   }
 ]
