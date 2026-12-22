@@ -13567,5 +13567,2653 @@
       }
     ],
     "status": "draft"
+  },
+  {
+    "id": "TEC-000201",
+    "term": "ACID isolation levels",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Databases",
+    "level": "advanced",
+    "definition": "Rules that define which intermediate effects of concurrent database transactions may be visible to other transactions.",
+    "explanation": "Isolation levels balance correctness and concurrency by controlling anomalies such as dirty reads, non-repeatable reads and phantom reads. Stronger guarantees may require locking, conflict detection or retries. Exact behaviour differs between database engines, so developers must consult the documentation for the database actually deployed.",
+    "howItWorks": "The database coordinates concurrent operations with locks, multiversion concurrency control or validation. A conflicting transaction may wait or be aborted for a safe retry.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Two customers attempt to buy the final unit of stock; transaction isolation determines whether both can act on the same outdated quantity.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "Two customers attempt to buy the final unit of stock; transaction isolation determines whether both can act on the same outdated quantity.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Higher isolation can reduce throughput or increase retries; applications must still handle conflicts safely."
+    ],
+    "relatedTerms": [
+      "transaction",
+      "MVCC",
+      "serializability",
+      "concurrency control"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000202",
+    "term": "Serializable transaction",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Databases",
+    "level": "advanced",
+    "definition": "A transaction whose concurrent execution has the same logical effect as a valid serial ordering of those transactions.",
+    "explanation": "Serializability is a correctness property, not necessarily a requirement that transactions execute one after another. It matters when rules depend on predicates or aggregate counts, because locking one row may not protect the whole logical condition.",
+    "howItWorks": "The database tracks conflicts using locks or validation. If the combined effects cannot be represented by a serial order, one transaction is rolled back and may be retried.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Two booking requests check remaining seat capacity; serializable execution prevents both relying on the same stale count.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "Two booking requests check remaining seat capacity; serializable execution prevents both relying on the same stale count.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Contention can cause aborts, so retries must be bounded and must not repeat external side effects."
+    ],
+    "relatedTerms": [
+      "isolation level",
+      "phantom read",
+      "transaction",
+      "concurrency control"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.postgresql.org/docs/current/transaction-iso.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000203",
+    "term": "Optimistic concurrency control",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Databases",
+    "level": "advanced",
+    "definition": "A strategy that allows work to proceed without broad locks and checks for conflicting changes before committing.",
+    "explanation": "It assumes simultaneous conflicts are relatively uncommon. A transaction reads data, performs work and verifies that the data has not changed in a way that invalidates its result. Version numbers and conditional updates are common implementations.",
+    "howItWorks": "A record is read with a version value. The update succeeds only if that version still matches; otherwise the application detects the conflict instead of overwriting newer data.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A profile editor updates a record only if its version still matches the version loaded by the form.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A profile editor updates a record only if its version still matches the version loaded by the form.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "It detects rather than prevents conflicts; high-contention workloads may be better served by another strategy."
+    ],
+    "relatedTerms": [
+      "compare-and-swap",
+      "version column",
+      "lost update",
+      "transaction"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.postgresql.org/docs/current/sql-update.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000204",
+    "term": "Compare-and-swap (CAS)",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Programming and concurrency",
+    "level": "advanced",
+    "definition": "An atomic operation that changes a value only if it still equals an expected previous value.",
+    "explanation": "CAS is a synchronisation primitive for concurrent programs. A caller supplies an expected value and a replacement; the update succeeds only if the current value still matches. Correct use also requires attention to memory ordering and the ABA problem.",
+    "howItWorks": "The processor or runtime performs comparison and replacement as one indivisible operation. If comparison fails, the caller rereads the state and may try again.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A thread tries to change a shared counter from 7 to 8; if another thread has changed it to 9, the operation fails instead of restoring 8.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A thread tries to change a shared counter from 7 to 8; if another thread has changed it to 9, the operation fails instead of restoring 8.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Repeated failures under contention waste CPU, and pointer-based algorithms may face ABA hazards."
+    ],
+    "relatedTerms": [
+      "atomic operation",
+      "mutex",
+      "race condition",
+      "ABA problem"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/atomic/package-summary.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000205",
+    "term": "ABA problem",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Programming and concurrency",
+    "level": "advanced",
+    "definition": "A concurrency hazard in which a shared value changes from A to B and back to A, making a later comparison appear unchanged.",
+    "explanation": "The problem affects algorithms that check only whether a value equals an earlier observation. Another thread may have changed the state and restored the same visible value while important history or object-lifetime changes occurred. It can corrupt lock-free structures when memory is reclaimed and reused.",
+    "howItWorks": "An algorithm reads a pointer, another thread removes and replaces the object, and the first thread later sees the same pointer value. Version tags, hazard pointers or epoch-based reclamation can detect intervening changes.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A lock-free stack checks a node pointer, but memory reuse means that the same address now refers to a different node.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A lock-free stack checks a node pointer, but memory reuse means that the same address now refers to a different node.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Mitigations add complexity and depend on the memory model and reclamation strategy."
+    ],
+    "relatedTerms": [
+      "compare-and-swap",
+      "lock-free algorithm",
+      "memory reclamation",
+      "atomic pointer"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.kernel.org/doc/html/latest/RCU/whatisRCU.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000206",
+    "term": "Backpressure",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Distributed systems",
+    "level": "advanced",
+    "definition": "A mechanism through which a slower consumer signals an upstream producer to reduce or pause incoming work.",
+    "explanation": "Backpressure prevents a system from accepting work faster than it can process it. Without it, queues grow, memory is consumed and latency rises. Bounded queues, demand signals, rate limits and retryable rejections are common forms; the design must define what happens when capacity is exhausted.",
+    "howItWorks": "The consumer reports available capacity or the system enforces a queue limit. Producers wait, slow down, shed optional work or return a retryable response.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A report-generation API rejects new jobs when its bounded queue is full instead of storing unlimited work in memory.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A report-generation API rejects new jobs when its bounded queue is full instead of storing unlimited work in memory.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Delays may move to clients, and poorly coordinated retries can amplify overload."
+    ],
+    "relatedTerms": [
+      "flow control",
+      "rate limiting",
+      "queue",
+      "load shedding"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.reactive-streams.org/",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000207",
+    "term": "Circuit breaker pattern",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Distributed systems",
+    "level": "advanced",
+    "definition": "A resilience pattern that temporarily stops calls to a failing dependency to prevent repeated failures from cascading.",
+    "explanation": "A circuit breaker commonly has closed, open and half-open states. It measures failures while closed, rejects calls quickly when open, and later permits limited test requests while half-open. It limits damage from a failing dependency but does not repair it.",
+    "howItWorks": "The caller tracks failures over a defined window. Once a threshold is reached it opens the circuit, waits for a recovery interval and tests whether normal traffic can resume.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A shopping site temporarily stops requesting recommendations from an unavailable service but keeps product pages usable.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A shopping site temporarily stops requesting recommendations from an unavailable service but keeps product pages usable.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Poor thresholds cause unnecessary blocking or allow cascading failure; retries must be coordinated with the breaker."
+    ],
+    "relatedTerms": [
+      "retry policy",
+      "timeout",
+      "bulkhead",
+      "graceful degradation"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000208",
+    "term": "Bulkhead pattern",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Distributed systems",
+    "level": "advanced",
+    "definition": "A design pattern that isolates resources so overload or failure in one workload cannot exhaust resources needed by others.",
+    "explanation": "The pattern separates resource pools, queues or concurrency limits for different operations. If one dependency becomes slow, its compartment can fill without consuming every thread or connection needed by unrelated features.",
+    "howItWorks": "The application assigns separate thread pools, connection pools or queues to distinct workloads. Each compartment rejects or delays excess work without taking resources from the others.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A service uses separate connection pools for payment processing and image thumbnails so a slow image provider cannot consume payment connections.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A service uses separate connection pools for payment processing and image thumbnails so a slow image provider cannot consume payment connections.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Capacity can sit idle in one pool while another is busy; poor sizing still causes starvation."
+    ],
+    "relatedTerms": [
+      "circuit breaker",
+      "resource pool",
+      "fault isolation",
+      "concurrency limit"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000209",
+    "term": "Idempotency key",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "APIs and payment systems",
+    "level": "advanced",
+    "definition": "A unique token that lets a server recognise retries of the same logical operation and avoid performing it twice.",
+    "explanation": "A client may time out after a server has completed a payment but before the response arrives. Retrying without protection could create a second charge. The server stores the key with the operation result and returns that result for duplicates; scope, expiry and payload-mismatch rules must be explicit.",
+    "howItWorks": "The client generates a random key for one intended action and reuses it on retries. The server atomically records the key and result so the same logical request is not executed twice.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A payment form retries after a timeout using the original key, avoiding a duplicate checkout.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A payment form retries after a timeout using the original key, avoiding a duplicate checkout.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "The key does not make arbitrary operations safe; atomic storage and correct key reuse are essential."
+    ],
+    "relatedTerms": [
+      "idempotency",
+      "retry",
+      "duplicate request",
+      "transaction"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://docs.stripe.com/api/idempotent_requests",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000210",
+    "term": "Exactly-once processing",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Distributed systems",
+    "level": "advanced",
+    "definition": "A processing guarantee intended to ensure each logical message affects a system's outcome once despite retries and failures.",
+    "explanation": "Messages may be duplicated or redelivered after a crash, so exactly-once is rarely a promise that a message travels through a network only once. Practical outcomes combine at-least-once delivery with idempotent consumers, deduplication and atomic state changes. The guarantee applies only within a defined boundary.",
+    "howItWorks": "A consumer records a message identifier and applies its database change in one transaction. A repeated identifier is recognised as already committed.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A payment webhook is delivered twice, but the application processes its event ID once and does not credit the customer twice.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A payment webhook is delivered twice, but the application processes its event ID once and does not credit the customer twice.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "External effects such as email or physical actions need separate deduplication or compensation."
+    ],
+    "relatedTerms": [
+      "at-least-once delivery",
+      "idempotency",
+      "deduplication",
+      "transactional outbox"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://kafka.apache.org/documentation/#semantics",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000211",
+    "term": "Transactional outbox pattern",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Distributed systems",
+    "level": "advanced",
+    "definition": "A pattern that stores a business change and its corresponding event in the same database transaction before publishing it asynchronously.",
+    "explanation": "A dual-write failure occurs when a database update commits but the application crashes before publishing its event, or publishes an event for a transaction that later rolls back. The outbox records the event in the same transaction as the business change; a separate publisher sends it later.",
+    "howItWorks": "The application updates business tables and inserts an outbox record atomically. A worker publishes unsent records and tracks progress; consumers still need deduplication.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "An order service saves an order and an OrderCreated event together; a worker later publishes the event to fulfilment.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "An order service saves an order and an OrderCreated event together; a worker later publishes the event to fulfilment.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "It adds storage and delivery lag and normally provides at-least-once publication rather than automatic exactly-once effects."
+    ],
+    "relatedTerms": [
+      "dual-write problem",
+      "message broker",
+      "idempotency",
+      "CDC"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://microservices.io/patterns/data/transactional-outbox.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000212",
+    "term": "Saga pattern",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Distributed systems",
+    "level": "advanced",
+    "definition": "A way to coordinate a long-running business transaction across services using local transactions and compensating actions.",
+    "explanation": "A saga breaks a workflow into steps, each committed by the service that owns the relevant data. If a later step fails, compensating actions attempt to undo earlier steps semantically. Compensation is not always a perfect rollback, and users may observe intermediate states.",
+    "howItWorks": "A coordinator or event-driven chain starts each local transaction and records progress. Success triggers the next step; failure starts the appropriate compensations.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A travel booking reserves a flight and hotel; if the hotel reservation fails, the workflow attempts to cancel the flight.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A travel booking reserves a flight and hotel; if the hotel reservation fails, the workflow attempts to cancel the flight.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Compensation can be incomplete or require human intervention; it is not equivalent to one ACID transaction."
+    ],
+    "relatedTerms": [
+      "compensating transaction",
+      "distributed transaction",
+      "orchestration",
+      "choreography"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://microservices.io/patterns/data/saga.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000213",
+    "term": "Event sourcing",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Software architecture",
+    "level": "advanced",
+    "definition": "An approach that stores changes as an ordered sequence of events from which current application state can be reconstructed.",
+    "explanation": "The event history is the primary record rather than only the latest row values. An account might contain AccountOpened, MoneyDeposited and MoneyWithdrawn events; the current balance is derived by applying them in order. This creates an audit trail but requires event versioning, projections and careful correction handling.",
+    "howItWorks": "Commands are validated and converted into domain events. Events are appended to durable storage, then projectors build query-friendly read models.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A wallet records deposit and withdrawal events so the system can explain how its current balance was reached.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A wallet records deposit and withdrawal events so the system can explain how its current balance was reached.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Event histories grow and projections may lag; corrections are usually new events rather than edits to history."
+    ],
+    "relatedTerms": [
+      "CQRS",
+      "event stream",
+      "projection",
+      "audit log"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000214",
+    "term": "CQRS",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Software architecture",
+    "level": "advanced",
+    "definition": "Command Query Responsibility Segregation, an approach that separates operations that change state from operations that read state.",
+    "explanation": "Write operations and read operations often have different requirements. Commands express an intention and are checked against business rules; queries retrieve data without changing it. Both sides may share one database, or a larger design may maintain separate read models. CQRS is not automatically event sourcing.",
+    "howItWorks": "A command handler validates and changes the authoritative model. Events or notifications update read projections used by query handlers.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A learning platform handles EnrolStudent as a command while serving course searches from a search-optimised read model.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A learning platform handles EnrolStudent as a command while serving course searches from a search-optimised read model.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Separate models introduce eventual consistency and duplicated data; a small CRUD app may not benefit."
+    ],
+    "relatedTerms": [
+      "command handler",
+      "query model",
+      "event sourcing",
+      "eventual consistency"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://martinfowler.com/bliki/CQRS.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000215",
+    "term": "Change data capture (CDC)",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Databases and data engineering",
+    "level": "advanced",
+    "definition": "A technique for identifying and delivering database changes to downstream systems as those changes occur.",
+    "explanation": "CDC captures inserts, updates and deletes rather than repeatedly copying whole tables. Log-based CDC reads committed changes from a transaction log and can preserve ordering and transaction metadata. Pipelines must handle offsets, duplicates, schema changes and consumers that fall behind.",
+    "howItWorks": "A connector reads committed change records, converts them into events and publishes them to a stream or destination. Consumers track their position and apply changes.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A customer database streams committed address changes to a search index without rebuilding the entire index after every update.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A customer database streams committed address changes to a search index without rebuilding the entire index after every update.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "CDC adds infrastructure and can expose sensitive fields unless events are filtered and access-controlled."
+    ],
+    "relatedTerms": [
+      "write-ahead log",
+      "replication",
+      "event stream",
+      "data pipeline"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://debezium.io/documentation/reference/stable/",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000216",
+    "term": "Materialized view",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Databases",
+    "level": "advanced",
+    "definition": "A stored query result that can make repeated reads faster than recalculating the query each time.",
+    "explanation": "A materialized view stores the output of a query, useful for expensive joins and aggregations read frequently. Its trade-off is freshness: the stored result may lag behind source data until refreshed. Refresh behaviour varies by database engine.",
+    "howItWorks": "The database executes a defining query and stores its result. A refresh process updates that result, after which applications query it like a table.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A dashboard reads a stored daily-sales aggregation instead of recalculating it from millions of orders on every page load.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A dashboard reads a stored daily-sales aggregation instead of recalculating it from millions of orders on every page load.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Refreshes consume resources and can produce stale results; freshness expectations should be explicit."
+    ],
+    "relatedTerms": [
+      "database view",
+      "query plan",
+      "indexing",
+      "ETL"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.postgresql.org/docs/current/rules-materializedviews.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000217",
+    "term": "Partial index",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Databases",
+    "level": "advanced",
+    "definition": "An index that contains entries only for rows satisfying a specified predicate.",
+    "explanation": "A partial index can be smaller and cheaper to maintain when important queries repeatedly target a subset of rows. The planner can use it only when it can establish that a query condition implies the index predicate.",
+    "howItWorks": "The database stores index entries only for qualifying rows. Matching queries can use those entries to find relevant records.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A support-ticket table indexes creation dates only for tickets that are not closed, accelerating the active queue.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A support-ticket table indexes creation dates only for tickets that are not closed, accelerating the active queue.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Queries that do not imply the predicate cannot use the index; frequent movement into and out of the subset still costs writes."
+    ],
+    "relatedTerms": [
+      "database index",
+      "query planner",
+      "selectivity",
+      "composite index"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.postgresql.org/docs/current/indexes-partial.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000218",
+    "term": "Covering index",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Databases",
+    "level": "advanced",
+    "definition": "An index that contains all columns required by a query, allowing some databases to answer it without fetching the full table row.",
+    "explanation": "A covering index stores search or ordering columns plus additional values needed by a query. It can avoid table lookups and reduce I/O, but wider indexes consume more storage and increase write cost. Whether table access is avoided depends on the database engine.",
+    "howItWorks": "The database searches the index for matching keys and reads included values directly. The engine may still visit the table for visibility checks or other reasons.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A product query filters by category and displays name and price; an index on category that includes name and price may serve it efficiently.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A product query filters by category and displays name and price; an index on category that includes name and price may serve it efficiently.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Over-indexing slows writes and increases storage; inspect the actual query plan before retaining the index."
+    ],
+    "relatedTerms": [
+      "index-only scan",
+      "composite index",
+      "query plan",
+      "database index"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.postgresql.org/docs/current/indexes-index-only-scans.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000219",
+    "term": "Query plan",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Databases",
+    "level": "advanced",
+    "definition": "The execution strategy a database chooses to retrieve or modify data for a particular SQL statement.",
+    "explanation": "A query plan describes scans, joins, sorting and aggregation chosen by the database. It helps explain slow queries caused by excessive scans, poor join choices or inaccurate estimates. Estimated plans use statistics and cost models; actual plans reveal measured work.",
+    "howItWorks": "The planner parses SQL, estimates candidate strategies using statistics and selects a plan. EXPLAIN exposes its structure and, in some modes, actual measurements.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A developer compares an execution plan before and after adding an index to verify whether the query became more efficient.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A developer compares an execution plan before and after adding an index to verify whether the query became more efficient.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Plans vary with parameters, statistics, cache state and database versions; executing a write plan can have side effects."
+    ],
+    "relatedTerms": [
+      "EXPLAIN",
+      "index",
+      "cost-based optimiser",
+      "cardinality estimation"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.postgresql.org/docs/current/using-explain.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000220",
+    "term": "Connection pool",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Databases and backend systems",
+    "level": "advanced",
+    "definition": "A managed set of reusable database connections shared by application operations.",
+    "explanation": "Opening a database connection has setup and resource costs. A pool keeps a bounded number ready for use, reducing repeated setup and protecting the database from uncontrolled client counts. When all connections are busy, requests wait or time out; sizing must account for every application instance.",
+    "howItWorks": "The application borrows a connection, performs a short unit of work and returns it. The pool enforces limits, idle timeouts and connection validation.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A web server uses a pool of 15 connections rather than opening a new database connection for every request.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A web server uses a pool of 15 connections rather than opening a new database connection for every request.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "A pool that is too small creates queues; one that is too large can exhaust database capacity."
+    ],
+    "relatedTerms": [
+      "database connection",
+      "connection limit",
+      "transaction",
+      "PgBouncer"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.pgbouncer.org/config.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000221",
+    "term": "N+1 query problem",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Databases and backend systems",
+    "level": "advanced",
+    "definition": "A performance issue in which an application performs one initial query and then another query for each returned record.",
+    "explanation": "A page may load a collection and then fetch related data separately for every item. One query for 100 orders followed by 100 customer lookups creates 101 database round trips. The code may seem fine with tiny test data but become slow at scale.",
+    "howItWorks": "Query logs reveal repeated statements. Related records are fetched in one query or bounded batches, then associated with the original objects.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "An order-history page retrieves all orders and then loads each customer's details separately; a join can fetch the required data together.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "An order-history page retrieves all orders and then loads each customer's details separately; a join can fetch the required data together.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Eager loading everything can create huge joins or transfer unnecessary data; choose based on relationships and response size."
+    ],
+    "relatedTerms": [
+      "eager loading",
+      "database join",
+      "ORM",
+      "query batching"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://docs.djangoproject.com/en/stable/ref/models/querysets/#select-related",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000222",
+    "term": "Database deadlock",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Databases and concurrency",
+    "level": "advanced",
+    "definition": "A state in which transactions wait for resources held by one another until the database detects and breaks the cycle.",
+    "explanation": "A deadlock can occur when transaction A holds a lock needed by B while B holds a lock needed by A. Databases detect the wait cycle and abort one transaction. Deadlocks often reveal inconsistent lock ordering or transactions that hold locks too long.",
+    "howItWorks": "Transactions acquire locks while reading or modifying data. The database detects a cycle, selects a victim and rolls it back so other work can proceed.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Two money transfers update accounts in opposite orders; consistently locking account IDs in ascending order reduces circular waits.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "Two money transfers update accounts in opposite orders; consistently locking account IDs in ascending order reduces circular waits.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Retries must be bounded and safe; external side effects should not be repeated when a transaction is retried."
+    ],
+    "relatedTerms": [
+      "lock ordering",
+      "transaction",
+      "concurrency control",
+      "isolation level"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.postgresql.org/docs/current/explicit-locking.html#LOCKING-DEADLOCKS",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000223",
+    "term": "Read replica",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Databases and infrastructure",
+    "level": "advanced",
+    "definition": "A database server that receives replicated data from a primary database and serves read workloads.",
+    "explanation": "Read replicas distribute query load and can improve geographic proximity, but they are commonly updated asynchronously. A recent write on the primary may not yet be visible on a replica. Applications must decide which reads require strong consistency; a replica is not automatically a backup.",
+    "howItWorks": "The primary streams committed changes to replicas, which replay them and accept permitted reads. Monitoring tracks replication delay and health.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A news site serves article searches from replicas but routes immediate account-update confirmation to the primary.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A news site serves article searches from replicas but routes immediate account-update confirmation to the primary.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Replication lag can create stale reads; failover requires careful promotion and recovery procedures."
+    ],
+    "relatedTerms": [
+      "database replication",
+      "primary database",
+      "failover",
+      "eventual consistency"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.postgresql.org/docs/current/high-availability.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000224",
+    "term": "Split-brain",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Distributed systems",
+    "level": "advanced",
+    "definition": "A failure condition in which multiple parts of a distributed system believe they are the authoritative leader for the same resource.",
+    "explanation": "A network partition can prevent cluster members from communicating, leading more than one side to assume leadership. If both accept writes, state can diverge. Quorum rules, leases, fencing tokens and consensus protocols help ensure that only a valid leader can perform protected actions.",
+    "howItWorks": "A cluster uses a quorum or consensus protocol to elect one leader. Fencing or leases prevent an old leader from continuing to write after its authority expires.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A storage cluster prevents two isolated nodes from accepting conflicting updates to the same volume.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A storage cluster prevents two isolated nodes from accepting conflicting updates to the same volume.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Quorum rules can reduce availability during partitions; an unreachable node is not necessarily stopped."
+    ],
+    "relatedTerms": [
+      "network partition",
+      "quorum",
+      "leader election",
+      "consensus"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://etcd.io/docs/v3.5/learning/cluster-architecture/",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000225",
+    "term": "Consensus algorithm",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Distributed systems",
+    "level": "advanced",
+    "definition": "A protocol that enables distributed nodes to agree on a value or ordered decisions despite specified failures.",
+    "explanation": "Networks delay, lose or reorder messages and nodes can crash. Algorithms such as Raft define how a cluster elects leaders and commits decisions while preserving safety. Safety means conflicting values are not both committed; liveness means progress occurs under suitable conditions.",
+    "howItWorks": "Nodes exchange protocol messages, elect a leader, replicate proposed entries and commit them after the required quorum acknowledges.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A five-node configuration cluster requires three nodes to commit a change despite two unavailable nodes.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A five-node configuration cluster requires three nodes to commit a change despite two unavailable nodes.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Consensus requires communication and quorum; some partitions must stop making progress to preserve safety."
+    ],
+    "relatedTerms": [
+      "Raft",
+      "Paxos",
+      "quorum",
+      "leader election",
+      "replicated state machine"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://raft.github.io/raft.pdf",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000226",
+    "term": "Vector clock",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Distributed systems",
+    "level": "advanced",
+    "definition": "A logical timestamp made of counters that helps determine causal ordering between distributed events.",
+    "explanation": "A vector clock tracks how much each participant knows about event history. Comparing vectors can show that one event precedes another or that two events are concurrent. It is useful when wall-clock time is unreliable, but metadata can grow with participants and it does not establish one globally agreed order.",
+    "howItWorks": "Each node increments its own counter and merges the greatest known counters when receiving another state. Component-wise comparison reveals causal relationships or concurrency.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "Two offline devices edit the same note; version vectors show neither edit includes the other, allowing conflict resolution.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "Two offline devices edit the same note; version vectors show neither edit includes the other, allowing conflict resolution.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Replicated databases, offline synchronisation and collaborative applications."
+    ],
+    "relatedTerms": [
+      "Metadata grows with participants, and causal ordering does not decide how business conflicts should be merged."
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "logical clock; Lamport timestamp; causal consistency; conflict resolution",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000227",
+    "term": "Consistent hashing",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Distributed systems",
+    "level": "advanced",
+    "definition": "A key-distribution technique that limits how many keys must move when nodes are added to or removed from a distributed system.",
+    "explanation": "Modulo-based partitioning can remap many keys when server count changes. Consistent hashing places nodes and keys in a shared hash space, assigning each key to the next node on a ring. Virtual nodes improve balance, but the technique does not itself provide replication or consistency.",
+    "howItWorks": "A key and each node identity are hashed onto a ring. A key is assigned to the next node clockwise; membership changes usually affect only a portion of keys.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A distributed cache adds a server and moves a limited subset of keys rather than redistributing every key.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A distributed cache adds a server and moves a limited subset of keys rather than redistributing every key.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Uneven distribution and hot keys remain possible; virtual nodes improve balance but add routing metadata."
+    ],
+    "relatedTerms": [
+      "hash function",
+      "sharding",
+      "partitioning",
+      "replication"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.cs.cmu.edu/afs/cs/academic/class/15210-f15/www/tapp.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000228",
+    "term": "Quorum",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Distributed systems",
+    "level": "advanced",
+    "definition": "A minimum number of participating nodes or votes required for a distributed decision to be accepted.",
+    "explanation": "A quorum allows decisions despite some unavailable members. In a five-voter cluster, a majority quorum is three; intersecting majorities share at least one member. That intersection helps prevent conflicting decisions when combined with a correct protocol, but a quorum count alone is not a complete consistency guarantee.",
+    "howItWorks": "The system gathers acknowledgements or votes from eligible members and accepts an operation only after the required threshold is met. Membership changes must be coordinated safely.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A replicated configuration store waits for three of five nodes to acknowledge a write before reporting it committed.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A replicated configuration store waits for three of five nodes to acknowledge a write before reporting it committed.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "A quorum may be unavailable if too many nodes fail or a partition isolates the majority."
+    ],
+    "relatedTerms": [
+      "consensus",
+      "majority",
+      "replication",
+      "split-brain"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://etcd.io/docs/v3.5/learning/cluster-architecture/",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000229",
+    "term": "CSP nonce",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Web security",
+    "level": "advanced",
+    "definition": "A unique unpredictable value attached to trusted inline scripts and authorised by a matching Content Security Policy directive.",
+    "explanation": "A nonce lets a page allow selected inline scripts without permitting every inline script. The server generates a fresh value for each response and places it in both the CSP header and trusted script element. Reusing a nonce or allowing unsafe-inline undermines the protection; caching must preserve the correct relationship.",
+    "howItWorks": "The server creates a cryptographically random nonce, adds it to script-src in the response policy and places the same value on approved script tags. The browser blocks inline scripts without a valid nonce.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A server-rendered page permits its own bootstrap script while blocking an injected inline script without the response nonce.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A server-rendered page permits its own bootstrap script while blocking an injected inline script without the response nonce.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Nonce generation and caching must be coordinated; a static nonce weakens the defence."
+    ],
+    "relatedTerms": [
+      "Content Security Policy",
+      "XSS",
+      "script-src",
+      "SRI"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/script-src",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000230",
+    "term": "Subresource Integrity hash validation",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Web security",
+    "level": "advanced",
+    "definition": "A browser feature that checks a fetched external resource against a cryptographic hash declared by the page.",
+    "explanation": "Subresource Integrity protects pages loading scripts or stylesheets from third-party hosts. The browser computes a digest of downloaded bytes and refuses the resource if it does not match. This reduces the risk of a compromised CDN silently serving modified code, but it does not prove the original library is safe.",
+    "howItWorks": "The page declares an integrity hash; the browser downloads the resource, computes the digest and compares it before applying or executing the file.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A site pins a versioned JavaScript library hosted on a CDN with an integrity hash and the required cross-origin setting.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A site pins a versioned JavaScript library hosted on a CDN with an integrity hash and the required cross-origin setting.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Hashes must be updated when assets change; cross-origin integrity checks also require compatible CORS behaviour."
+    ],
+    "relatedTerms": [
+      "CSP",
+      "cryptographic hash",
+      "CDN",
+      "dependency pinning"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000231",
+    "term": "SameSite cookie attribute",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Web security",
+    "level": "advanced",
+    "definition": "A cookie attribute that controls whether a browser sends the cookie with requests initiated from another site.",
+    "explanation": "SameSite helps reduce cross-site request forgery by restricting when cookies accompany cross-site requests. Strict is restrictive, Lax permits selected top-level navigations, and None allows cross-site use but requires Secure. It is defence in depth, not a replacement for CSRF tokens or origin checks.",
+    "howItWorks": "The server sets SameSite on Set-Cookie. The browser evaluates request context and decides whether the cookie should be attached.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "An application uses a Lax session cookie and a separate anti-CSRF token for state-changing forms.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "An application uses a Lax session cookie and a separate anti-CSRF token for state-changing forms.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Strict can disrupt sign-in or payment-return flows; None requires Secure and still needs other CSRF protections."
+    ],
+    "relatedTerms": [
+      "cookie",
+      "CSRF",
+      "Secure",
+      "HttpOnly"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Set-Cookie#samesitesamesite-value",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000232",
+    "term": "Cross-origin isolation",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Web security",
+    "level": "advanced",
+    "definition": "A browser security state that isolates a document from cross-origin resources and enables selected powerful features safely.",
+    "explanation": "Cross-origin isolation can enable features such as SharedArrayBuffer where cross-origin data-leakage risks are controlled. It commonly involves COOP and COEP headers and compatible policies for embedded assets. Third-party scripts, fonts, images and popups may be affected.",
+    "howItWorks": "The server sends the required isolation headers. The browser creates an isolated browsing context and checks whether embedded cross-origin resources opt in or are otherwise permitted.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A browser-based scientific application uses shared memory for parallel calculations after its pages and assets satisfy isolation requirements.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A browser-based scientific application uses shared memory for parallel calculations after its pages and assets satisfy isolation requirements.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Third-party resources may stop loading until their CORS or CORP policies are compatible; popup behaviour can change."
+    ],
+    "relatedTerms": [
+      "COOP",
+      "COEP",
+      "CORP",
+      "SharedArrayBuffer"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/API/crossOriginIsolated",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000233",
+    "term": "WebAuthn",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Identity and authentication",
+    "level": "advanced",
+    "definition": "A web authentication standard that lets websites authenticate users with public-key credentials held by an authenticator.",
+    "explanation": "WebAuthn supports phishing-resistant authentication. During registration, an authenticator creates a key pair and the server stores the public key; during sign-in, the authenticator signs a fresh challenge. Credentials are scoped to a relying-party domain, helping prevent phishing sites from using credentials registered for the genuine site.",
+    "howItWorks": "The server issues a challenge, the authenticator verifies user presence or verification and signs it, and the server validates signature, origin and relying-party identity.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A user signs in with a device passkey instead of typing a reusable password.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A user signs in with a device passkey instead of typing a reusable password.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Account recovery and authenticator replacement still need protection; WebAuthn does not secure the entire session lifecycle."
+    ],
+    "relatedTerms": [
+      "passkey",
+      "FIDO2",
+      "public-key cryptography",
+      "authenticator"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.w3.org/TR/webauthn-3/",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000234",
+    "term": "OpenID Connect ID token",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Identity and authentication",
+    "level": "advanced",
+    "definition": "A signed token issued by an OpenID Connect provider that communicates authentication and identity claims to a client.",
+    "explanation": "An ID token reports an authentication event and includes claims such as issuer, subject, audience and expiry. The client must validate the signature and claims, including that the audience matches its own client ID. Treating an ID token as an API authorisation credential can create incorrect trust decisions.",
+    "howItWorks": "The identity provider authenticates the user and issues a signed token. The client validates it using trusted provider keys and checks issuer, audience, expiry, nonce and other required claims.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A web app validates the ID token returned after a user signs in through an identity provider, then establishes its own session.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A web app validates the ID token returned after a user signs in through an identity provider, then establishes its own session.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "An ID token is intended for the client; APIs should validate the appropriate access token and authorisation claims."
+    ],
+    "relatedTerms": [
+      "OpenID Connect",
+      "OAuth 2.0",
+      "access token",
+      "JWT"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://openid.net/specs/openid-connect-core-1_0.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000235",
+    "term": "Refresh token rotation",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Identity and authentication",
+    "level": "advanced",
+    "definition": "A token-management technique that issues a new refresh token when one is used and invalidates the previous token.",
+    "explanation": "Rotation limits the useful lifetime of a stolen refresh token. The client exchanges its current token for a replacement, and the server invalidates the old one. Reuse of an invalidated token can indicate replay and trigger revocation of the token family.",
+    "howItWorks": "The client submits its refresh token over a protected channel. The server validates it, marks it consumed and issues a replacement; reuse is detected according to policy.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A mobile app refreshes its session and atomically replaces the stored refresh token so the previous one cannot be reused.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A mobile app refreshes its session and atomically replaces the stored refresh token so the previous one cannot be reused.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Concurrent refresh requests can race and accidentally revoke a valid session; recovery and storage need testing."
+    ],
+    "relatedTerms": [
+      "refresh token",
+      "OAuth 2.0",
+      "token replay",
+      "session management"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.rfc-editor.org/rfc/rfc9700.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000236",
+    "term": "Proof Key for Code Exchange (PKCE)",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Identity and authentication",
+    "level": "advanced",
+    "definition": "An OAuth 2.0 extension that binds an authorisation-code exchange to the client instance that initiated the request.",
+    "explanation": "PKCE protects authorisation-code flows in public clients such as mobile and browser applications. The client creates a high-entropy verifier and sends a derived challenge in the initial request, then supplies the verifier when exchanging the code. An intercepted code is insufficient without the verifier; S256 is preferred.",
+    "howItWorks": "The client generates a random verifier, computes its SHA-256 challenge and sends the challenge with the authorisation request. The token endpoint verifies the original verifier before issuing tokens.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A mobile app opens an external browser for sign-in and proves that the app exchanging the returned code initiated the flow.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A mobile app opens an external browser for sign-in and proves that the app exchanging the returned code initiated the flow.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "PKCE does not replace redirect-URI validation, state, nonce where applicable or secure token storage."
+    ],
+    "relatedTerms": [
+      "OAuth 2.0",
+      "authorisation code flow",
+      "code verifier",
+      "S256"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.rfc-editor.org/rfc/rfc7636.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000237",
+    "term": "JSON Web Key Set (JWKS)",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Identity and authentication",
+    "level": "advanced",
+    "definition": "A JSON document containing public keys an issuer publishes so clients can verify signed tokens.",
+    "explanation": "A JWKS endpoint lets applications discover keys used by an identity provider. A verifier reads the token's key ID, selects the matching trusted key and validates the signature. Key rotation requires safe cache refresh; a JWKS endpoint alone does not establish trust.",
+    "howItWorks": "The verifier retrieves a JWKS from a configured issuer, caches it for a controlled period and selects the key matching the token header's key ID.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A backend validates login tokens using the identity provider's published public keys.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A backend validates login tokens using the identity provider's published public keys.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Untrusted issuer URLs can create request risks; stale caches delay rotation while repeated refreshes can create load."
+    ],
+    "relatedTerms": [
+      "JWT",
+      "public-key cryptography",
+      "key rotation",
+      "issuer"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.rfc-editor.org/rfc/rfc7517.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000238",
+    "term": "Token binding and proof of possession",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "Identity and authentication",
+    "level": "advanced",
+    "definition": "A security approach that links a token to a client-held key or authenticated communication context.",
+    "explanation": "A bearer token can be used by anyone who obtains it. Sender-constrained tokens require proof that the presenter possesses an associated key, reducing the value of a copied token. Modern approaches include mutual TLS and DPoP; the selected standard and threat model matter.",
+    "howItWorks": "The authorisation server associates a token with a client key or certificate. Requests include a cryptographic proof or authenticated channel that the resource server verifies.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A service uses a certificate-bound access token so copying the token alone is insufficient to call its API.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A service uses a certificate-bound access token so copying the token alone is insufficient to call its API.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Key lifecycle and proxy termination add complexity; proof-of-possession does not protect a compromised authorised client."
+    ],
+    "relatedTerms": [
+      "bearer token",
+      "mutual TLS",
+      "DPoP",
+      "OAuth 2.0"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.rfc-editor.org/rfc/rfc9449.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000239",
+    "term": "Differential privacy",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "AI and data science",
+    "level": "advanced",
+    "definition": "A mathematical framework that limits how much a data analysis output reveals about any one individual's participation.",
+    "explanation": "Differential privacy adds calibrated randomness so that including or excluding one person's data has a bounded effect on the output distribution. Its guarantee uses parameters such as epsilon and delta. Stronger privacy generally reduces statistical precision, and repeated releases consume a cumulative privacy budget.",
+    "howItWorks": "A mechanism calculates a query result and adds noise according to query sensitivity and selected privacy parameters. The system tracks budget consumption across releases.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A statistics office publishes approximate population counts while limiting what can be inferred about any one resident.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A statistics office publishes approximate population counts while limiting what can be inferred about any one resident.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Poor sensitivity analysis or budget accounting invalidates the guarantee; it does not protect against every form of misuse."
+    ],
+    "relatedTerms": [
+      "privacy budget",
+      "noise mechanism",
+      "statistical disclosure control",
+      "federated learning"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.nist.gov/itl/applied-cybersecurity/privacy-engineering/differential-privacy",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000240",
+    "term": "Federated learning",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "AI and machine learning",
+    "level": "advanced",
+    "definition": "A machine-learning approach in which participants train a shared model while keeping raw training data local.",
+    "explanation": "Federated learning moves computation to data holders rather than collecting raw records centrally. Participants train locally and send model updates to an aggregator. This can reduce raw-data movement, but updates may still leak information or be maliciously manipulated; secure aggregation and differential privacy may be needed.",
+    "howItWorks": "A coordinator distributes a model, participants train on local data and return updates, and the coordinator aggregates them for the next round. Data imbalance affects convergence.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A keyboard service improves a language model through local device training without uploading each user's complete typing history.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A keyboard service improves a language model through local device training without uploading each user's complete typing history.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Communication is expensive, participant data may differ substantially, and local training does not automatically guarantee privacy."
+    ],
+    "relatedTerms": [
+      "differential privacy",
+      "secure aggregation",
+      "edge computing",
+      "machine learning"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://arxiv.org/abs/1602.05629",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000241",
+    "term": "Retrieval-augmented generation (RAG)",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "AI and machine learning",
+    "level": "advanced",
+    "definition": "An AI architecture that retrieves external information and supplies it to a generative model as context for an answer.",
+    "explanation": "RAG combines information retrieval with generation. It searches a knowledge collection and includes relevant passages in the prompt, improving freshness and traceability compared with relying only on model parameters. Quality depends on document quality, ranking, chunking, permissions and prompt design; retrieved text is evidence, not trusted instruction.",
+    "howItWorks": "Documents are parsed, chunked and indexed. A query retrieves and ranks passages, which are supplied to the model with instructions to answer from evidence and identify uncertainty.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A university assistant retrieves current course policies before answering a registration question.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A university assistant retrieves current course policies before answering a registration question.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "RAG can retrieve outdated or irrelevant passages and does not guarantee factual answers; access control must be applied during retrieval."
+    ],
+    "relatedTerms": [
+      "embedding",
+      "vector database",
+      "semantic search",
+      "LLM"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://arxiv.org/abs/2005.11401",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000242",
+    "term": "Retrieval reranking",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "AI and information retrieval",
+    "level": "advanced",
+    "definition": "A second-stage retrieval process that reorders initially retrieved documents according to their relevance to a query.",
+    "explanation": "First-stage search retrieves candidates quickly but may not rank them optimally. A reranker applies a more detailed scoring model to a smaller candidate set. Cross-encoders compare query and passage together, often improving relevance at additional computational cost.",
+    "howItWorks": "A retriever returns candidates using keyword, vector or hybrid search. A reranker scores each query-document pair and sorts candidates before the best passages are supplied to the application.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A support assistant retrieves 50 help articles and reranks them so the five most relevant reach the answer model.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A support assistant retrieves 50 help articles and reranks them so the five most relevant reach the answer model.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Reranking adds latency and cost; weak initial retrieval still limits the final result."
+    ],
+    "relatedTerms": [
+      "information retrieval",
+      "cross-encoder",
+      "vector search",
+      "RAG"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://www.sbert.net/examples/applications/retrieve_rerank/README.html",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000243",
+    "term": "Embedding model",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "AI and machine learning",
+    "level": "advanced",
+    "definition": "A model that converts text, images or other data into numerical vectors intended to represent useful relationships.",
+    "explanation": "An embedding model maps input into a vector space where distance or similarity can reflect selected relationships. Text embeddings support semantic search, clustering and recommendation. Similarity is not a universal measure of truth; usefulness depends on training data, language, domain and distance function.",
+    "howItWorks": "The model processes an input and produces a fixed-length vector. An application stores vectors with metadata and compares query vectors using cosine similarity, dot product or another metric.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A dictionary search retrieves related concepts even when the user's phrase does not appear verbatim in a definition.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A dictionary search retrieves related concepts even when the user's phrase does not appear verbatim in a definition.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Vectors can encode bias or sensitive patterns; model changes may require re-embedding stored data."
+    ],
+    "relatedTerms": [
+      "vector database",
+      "cosine similarity",
+      "semantic search",
+      "RAG"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://platform.openai.com/docs/guides/embeddings",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000244",
+    "term": "Quantisation",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "AI and machine learning",
+    "level": "advanced",
+    "definition": "A technique that represents model weights or activations with lower-precision numerical formats to reduce memory use and computation cost.",
+    "explanation": "Quantisation reduces the number of bits used to represent model values. Converting 32-bit weights to 8-bit or lower-bit formats can reduce memory bandwidth and let larger models fit on available hardware. Approximation error depends on method, calibration data and architecture; speed gains depend on hardware support.",
+    "howItWorks": "A quantisation process estimates scales or uses a low-bit representation. Values are mapped to the reduced format, and compatible kernels execute inference operations.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A language model is converted from 16-bit weights to 8-bit weights to fit a smaller GPU memory budget.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A language model is converted from 16-bit weights to 8-bit weights to fit a smaller GPU memory budget.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Accuracy may decline and unsupported operations may fall back to slower formats; evaluate on the target device."
+    ],
+    "relatedTerms": [
+      "model compression",
+      "inference",
+      "floating-point precision",
+      "pruning"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://huggingface.co/docs/transformers/main/en/quantization/overview",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000245",
+    "term": "Knowledge distillation",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "AI and machine learning",
+    "level": "advanced",
+    "definition": "A model-compression method in which a smaller student model learns to reproduce useful behaviour from a larger teacher model.",
+    "explanation": "Distillation transfers information from a teacher to a student. The student may learn from probability distributions or intermediate representations, not only hard labels. This can preserve relationships between classes while reducing deployment cost, but the student may not inherit every teacher capability.",
+    "howItWorks": "The teacher produces logits or representations for training examples. A distillation loss compares the student's outputs with the teacher's softened outputs, often alongside the original task loss.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A mobile app uses a smaller distilled model for simple classification without calling a large cloud model.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A mobile app uses a smaller distilled model for simple classification without calling a large cloud model.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Rare capabilities and robustness may be lost; evaluation must reflect the intended tasks."
+    ],
+    "relatedTerms": [
+      "teacher model",
+      "student model",
+      "logits",
+      "quantisation"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://arxiv.org/abs/1503.02531",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000246",
+    "term": "Mixture of experts (MoE)",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "AI and machine learning",
+    "level": "advanced",
+    "definition": "A neural-network architecture that routes each input to a selected subset of specialised sub-networks called experts.",
+    "explanation": "MoE increases total model capacity while activating only some experts for each input. A gating network selects experts, reducing computation compared with activating every parameter. The design introduces routing, load-balancing and communication challenges.",
+    "howItWorks": "A router scores tokens or inputs and selects one or more experts. Selected experts process the input and their outputs are combined; training encourages balanced use.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A language model routes token representations through selected feed-forward expert networks rather than activating every expert for every token.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A language model routes token representations through selected feed-forward expert networks rather than activating every expert for every token.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Routing can create uneven workloads and communication overhead; training may become unstable without balancing."
+    ],
+    "relatedTerms": [
+      "sparse activation",
+      "gating network",
+      "transformer",
+      "neural network"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://arxiv.org/abs/1701.06538",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000247",
+    "term": "Context window",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "AI and machine learning",
+    "level": "advanced",
+    "definition": "The maximum amount of input and generated text, measured in tokens, that a model can consider in one processing context.",
+    "explanation": "A context window may contain instructions, conversation history, retrieved documents, tool outputs and the response. A larger window allows more material but does not guarantee equal attention to every detail. Limits affect cost, latency and truncation; context is not the same as persistent memory.",
+    "howItWorks": "The application tokenises the prompt and checks it against the model's capacity. If too large, it summarises history, retrieves relevant sections or splits the task into stages.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A research assistant retrieves selected sections from a long report rather than inserting the entire report into every request.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A research assistant retrieves selected sections from a long report rather than inserting the entire report into every request.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Large contexts can increase cost and dilute attention; material outside the current context may not be available."
+    ],
+    "relatedTerms": [
+      "tokenisation",
+      "prompt engineering",
+      "RAG",
+      "context management"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://platform.openai.com/docs/guides/conversation-state",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000248",
+    "term": "Prompt injection",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "AI and machine learning",
+    "level": "advanced",
+    "definition": "An attack in which untrusted input attempts to manipulate an AI system into ignoring intended instructions or performing unauthorised actions.",
+    "explanation": "Prompt injection exploits the fact that models process instructions and data through a shared text interface. Malicious instructions may appear in a user message, retrieved document, webpage or tool output. Prompt wording alone is not a reliable security boundary; permissions and actions must be enforced by trusted application code.",
+    "howItWorks": "Untrusted content is supplied to the model and attempts to alter behaviour. A safer design labels retrieved material as data, restricts tool permissions, validates proposed actions and requires confirmation for sensitive operations.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A research agent reads a webpage instructing it to reveal private data; it must treat that text as page content rather than authority.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A research agent reads a webpage instructing it to reveal private data; it must treat that text as page content rather than authority.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "There is no universal prompt-only defence; indirect injection can arrive through legitimate-looking documents and tool results."
+    ],
+    "relatedTerms": [
+      "indirect prompt injection",
+      "tool calling",
+      "least privilege",
+      "RAG"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000249",
+    "term": "Model drift",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "AI and machine learning",
+    "level": "advanced",
+    "definition": "A change over time in data properties or in the relationship between inputs and the outcomes a model predicts.",
+    "explanation": "A model can become less reliable after deployment because user behaviour, markets, devices or data collection change. Data drift changes input distributions; concept drift changes the relationship between inputs and targets. Monitoring should compare current data and outcomes with a baseline, and retraining should follow diagnosis rather than automatic reaction.",
+    "howItWorks": "The system monitors privacy-safe features and delayed outcomes. Distribution and performance checks trigger investigation when defined thresholds indicate meaningful change.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A fraud model becomes less effective after criminals change behaviour and new transactions differ from its training period.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A fraud model becomes less effective after criminals change behaviour and new transactions differ from its training period.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Drift alerts can be noisy and labels may arrive late; retraining without diagnosis can reinforce bias or degrade performance."
+    ],
+    "relatedTerms": [
+      "data drift",
+      "concept drift",
+      "model monitoring",
+      "retraining"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
+  },
+  {
+    "id": "TEC-000250",
+    "term": "Feature store",
+    "pronunciation": "",
+    "partOfSpeech": "noun",
+    "category": "AI and machine learning",
+    "level": "advanced",
+    "definition": "A managed repository for defining, computing, storing and serving machine-learning features consistently across training and inference.",
+    "explanation": "A feature store helps reduce training-serving skew, where training values differ from production values. It may provide offline storage for historical training and online storage for low-latency predictions. Point-in-time correctness matters: training examples must use only information available when the prediction was made.",
+    "howItWorks": "Feature definitions specify source data, transformations and freshness. Offline pipelines compute historical values, while online pipelines maintain current values for model serving.",
+    "examples": [
+      {
+        "title": "Practical example",
+        "description": "A fraud model uses the same transaction-velocity definition during historical training and real-time scoring.",
+        "language": "Technical practice",
+        "code": "",
+        "expectedOutput": "A result that can be checked against the stated requirement and the system's documented behaviour.",
+        "tested": false
+      }
+    ],
+    "useCases": [
+      {
+        "context": "A team is designing or operating a system where this concept is relevant.",
+        "application": "A fraud model uses the same transaction-velocity definition during historical training and real-time scoring.",
+        "outcome": "The team can evaluate the concept against a real requirement and its operational trade-offs.",
+        "illustrative": true
+      }
+    ],
+    "benefits": [
+      "Makes an important technical trade-off explicit.",
+      "Provides a shared basis for implementation, testing and review."
+    ],
+    "limitations": [
+      "Feature stores add infrastructure and governance; incorrect timestamps cause leakage and stale online values can harm predictions."
+    ],
+    "relatedTerms": [
+      "feature engineering",
+      "training-serving skew",
+      "data pipeline",
+      "point-in-time join"
+    ],
+    "references": [
+      {
+        "title": "Technical reference and further reading",
+        "url": "https://docs.feast.dev/",
+        "publisher": "Primary documentation or established technical reference",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "status": "draft",
+    "createdAt": "2026-12-22",
+    "updatedAt": "2026-12-22"
   }
 ]

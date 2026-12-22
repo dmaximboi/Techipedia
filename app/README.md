@@ -30,7 +30,7 @@ The notification toggle requests browser notification permission and displays th
 
 ## Support link
 
-Replace the generic Buy Me a Coffee URL in index.html with your actual creator page before publishing.
+Set `window.TECHIPEDIA_SUPPORT_URL` in `web/support-config.js` to the public Bachs checkout or payment-link URL. The same configuration is used by the website and the Capacitor web bundle. The support link stays hidden until a valid HTTPS payment URL is configured.
 
 ## Dictionary content
 

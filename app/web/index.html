@@ -15,7 +15,7 @@
 <section id="resultsSection" class="results-section" hidden><div class="section-head"><h2 id="resultsHeading">Search results</h2><span id="resultCount" class="result-count"></span></div><div id="termList" class="term-list"></div></section>
 <section id="browseSection" class="browse-section"><p class="quiet">Find a word whenever you need it. Your saved words and recently viewed entries are available from the menu.</p></section>
 </main>
-<footer><span>TECHIPEDIA</span><span>Technology, simply explained.</span><a href="https://www.buymeacoffee.com/" target="_blank" rel="noopener noreferrer">Buy me a coffee</a></footer>
+<footer><span>TECHIPEDIA</span><span>Technology, simply explained.</span><a data-support-link href="#" target="_blank" rel="noopener noreferrer" hidden>Support Techipedia</a></footer>
 <dialog id="menuDialog" class="menu-dialog"><div class="menu-head"><div class="menu-brand"><img src="./assets/techipedia-logo.svg" alt=""><strong>Techipedia</strong></div><button class="dialog-close" id="menuClose" aria-label="Close menu">×</button></div><nav class="menu-list">
 <button data-action="daily"><span class="menu-icon menu-icon-daily"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2.5"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17M8 13h3M8 16.5h7"/></svg></span>Word of the day</button>
 <button data-action="history"><span class="menu-icon menu-icon-history"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11a8.5 8.5 0 1 1 2.1 5.7"/><path d="M3.5 5.5V11H9M12 7v5l3.5 2"/></svg></span>History</button>
@@ -27,5 +27,6 @@
 <dialog id="updateDialog" class="update-dialog"><section class="update-notice"><strong>New update available</strong><p id="updateDialogVersion"></p><div class="update-actions"><button id="updateDialogNow" class="update-primary">Update now</button><button id="updateDialogLater" class="update-secondary">Later</button></div></section></dialog>
 <dialog id="termDialog" class="term-dialog"><button class="dialog-close" id="dialogClose" aria-label="Close definition">×</button><div id="termContent"></div></dialog>
 <dialog id="pageDialog" class="page-dialog"><div class="page-head"><h2 id="pageTitle">History</h2><button class="dialog-close" id="pageClose" aria-label="Close">×</button></div><div id="pageContent"></div></dialog>
+<script src="./support-config.js"></script>
 <script src="./app.js" defer></script>
 </body></html>
