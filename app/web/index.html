@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="app-version" content="1.0.5"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta charset="utf-8"><meta name="app-version" content="1.0.6"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fef9f8"><script>try{const t=localStorage.getItem('techipedia-theme')||'light';document.documentElement.dataset.theme=t==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):t}catch(e){}</script>
 <title>Techipedia — Technology, simply explained</title><link rel="icon" href="./assets/techipedia-logo.svg"><link rel="manifest" href="./manifest.json"><link rel="stylesheet" href="./styles.css">
 </head>
@@ -21,7 +21,7 @@
 <button data-action="history"><span class="menu-icon menu-icon-history"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11a8.5 8.5 0 1 1 2.1 5.7"/><path d="M3.5 5.5V11H9M12 7v5l3.5 2"/></svg></span>History</button>
 <button data-action="bookmarks"><span class="menu-icon menu-icon-bookmarks"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="icon-fill" d="m12 2.8 2.8 5.7 6.3.9-4.55 4.45 1.08 6.28L12 17.15l-5.63 2.98 1.08-6.28L2.9 9.4l6.3-.9z"/></svg></span>Bookmarks</button>
 <button data-action="help"><span class="menu-icon menu-icon-help"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.6 1.35c-.7 1.05-2.2 1.4-2.2 3.15M12 17.3v.1"/></svg></span>Help</button>
-<button data-action="index"><span class="menu-icon menu-icon-index"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 7.5 6 12 18M4.5 14h6M15 6h6l-6 12h6"/></svg></span>Index of words</button>
+<button data-action="index"><span class="menu-icon menu-icon-index" aria-hidden="true"><span class="az-mark">A–Z</span></span>Index of words</button>
 <button data-action="random"><span class="menu-icon menu-icon-random"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5M4 20 21 3M16 16h5v5M4 4l5 5M14 14l7 7"/></svg></span>Random word</button>
 </nav><div class="menu-bottom"><button id="menuTheme" class="menu-theme">Switch appearance</button><button id="checkUpdatesButton" class="menu-theme">Check for updates</button><a class="menu-theme" href="https://github.com/dmaximboi/Techipedia/releases/download/android-latest/Techipedia.apk" download>Download Android app</a><p id="updateCheckStatus" class="quiet" aria-live="polite"></p><label class="notification-row"><span><strong>Daily word notification</strong><small>Get a daily word reminder when supported.</small></span><input id="notificationToggle" type="checkbox"></label><p id="notificationStatus" class="quiet">Notifications are off.</p><section id="updateNotice" class="update-notice" hidden aria-live="polite"><div><strong>New update available</strong><p id="updateVersion"></p></div><div class="update-actions"><button id="updateNow" class="update-primary">Update now</button><button id="updateLater" class="update-secondary">Later</button></div></section></div></dialog>
 <dialog id="updateDialog" class="update-dialog"><section class="update-notice"><strong>New update available</strong><p id="updateDialogVersion"></p><div class="update-actions"><button id="updateDialogNow" class="update-primary">Update now</button><button id="updateDialogLater" class="update-secondary">Later</button></div></section></dialog>
