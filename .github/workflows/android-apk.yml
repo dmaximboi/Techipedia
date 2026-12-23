@@ -123,4 +123,5 @@ jobs:
           else
             gh release edit android-latest --target "$GITHUB_SHA" --title "Techipedia Android $VERSION — APK and AAB" --notes "$NOTES"
           fi
+          gh release delete-asset android-latest app-debug.apk --yes || true
           gh release upload android-latest Techipedia.apk Techipedia.aab SHA256SUMS.txt --clobber
