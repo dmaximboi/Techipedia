@@ -94,7 +94,7 @@ jobs:
           APKSIGNER="$(find "$ANDROID_HOME/build-tools" -type f -name apksigner | sort -V | tail -n 1)"
           test -x "$APKSIGNER"
           "$APKSIGNER" verify --verbose "$APK"
-          APK_CERT="$("$APKSIGNER" verify --print-certs "$APK" | awk -F': ' '/Signer #1 certificate SHA-256 digest:/ {print tolower($2); exit}' | tr -d ':')"
+          APK_CERT="$(keytool -printcert -jarfile "$APK" | awk -F': ' '/SHA256:/ {print tolower($2); exit}' | tr -d ':')"
           jarsigner -verify "$AAB" >/dev/null
           AAB_CERT="$(keytool -printcert -jarfile "$AAB" | awk -F': ' '/SHA256:/ {print tolower($2); exit}' | tr -d ':')"
           if [ -z "$APK_CERT" ] || [ -z "$AAB_CERT" ] || [ "$APK_CERT" != "$AAB_CERT" ]; then
