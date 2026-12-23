@@ -22,13 +22,31 @@ const storePassword = process.env.ANDROID_KEYSTORE_PASSWORD;
 const keyAlias = process.env.ANDROID_KEY_ALIAS;
 const keyPassword = process.env.ANDROID_KEY_PASSWORD;
 if (storeFile && storePassword && keyAlias && keyPassword) {
-  if (!gradle.includes('signingConfigs {')) {
-    gradle = gradle.replace(/android\s*\{/, match => match + '\n    signingConfigs {\n        release {\n            storeFile file(System.getenv("ANDROID_KEYSTORE_PATH"))\n            storePassword System.getenv("ANDROID_KEYSTORE_PASSWORD")\n            keyAlias System.getenv("ANDROID_KEY_ALIAS")\n            keyPassword System.getenv("ANDROID_KEY_PASSWORD")\n        }\n    }');
-  }
-  gradle = gradle.replace(/(buildTypes\s*\{\s*release\s*\{)/, '$1\n            signingConfig signingConfigs.release');
+  // Configure the release signing entry even when Capacitor has already
+  // generated a signingConfigs block containing only its debug config.
+  // maybeCreate makes this safe if the script is run more than once.
+  gradle += `
+
+// Techipedia persistent release signing (injected by set-android-version.mjs).
+android {
+    signingConfigs {
+        maybeCreate("release").with {
+            storeFile = file(System.getenv("ANDROID_KEYSTORE_PATH"))
+            storePassword = System.getenv("ANDROID_KEYSTORE_PASSWORD")
+            keyAlias = System.getenv("ANDROID_KEY_ALIAS")
+            keyPassword = System.getenv("ANDROID_KEY_PASSWORD")
+        }
+    }
+    buildTypes {
+        release {
+            signingConfig signingConfigs.getByName("release")
+        }
+    }
+}
+`;
   console.log('Persistent Android release signing configured.');
 } else {
-  console.log('Persistent signing secrets not configured; debug build will be used.');
+  throw new Error('Release signing requires ANDROID_KEYSTORE_PATH, ANDROID_KEYSTORE_PASSWORD, ANDROID_KEY_ALIAS and ANDROID_KEY_PASSWORD. Refusing to create an unsigned/debug release.');
 }
 await writeFile(gradlePath, gradle);
 console.log('Android version set to ' + pkg.version + ' (versionCode ' + versionCode + ').');
