@@ -66,7 +66,6 @@ jobs:
       - name: Synchronise Android app version
         working-directory: app
         env:
-          ANDROID_KEYSTORE_PATH: ${{ env.ANDROID_KEYSTORE_PATH }}
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
@@ -105,7 +104,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           VERSION="$(node -p "require('./app/package.json').version")"
-          NOTES="$(printf 'Techipedia Android version: %s\\nBuild signing: %s\\nBuilt from commit %s.\\n' "$VERSION" "$BUILD_KIND" "$GITHUB_SHA")"
+          NOTES="$(printf 'Techipedia Android version: %s\nBuild signing: %s\nBuilt from commit %s.\n' "$VERSION" "$BUILD_KIND" "$GITHUB_SHA")"
           if ! gh release view android-latest >/dev/null 2>&1; then
             gh release create android-latest --target "$GITHUB_SHA" --title "Techipedia Android $VERSION — APK and AAB" --notes "$NOTES"
           else
