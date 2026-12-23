@@ -79,3 +79,20 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 .brand img,.menu-brand img{width:28px;height:28px}.boot img{width:76px;height:76px}
 
 /* Build trigger: final 1.0.5 launcher and download refinements */
+
+/* Accessible, fully styled update control and clear A–Z index mark. */
+.menu-bottom #checkUpdatesButton{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:44px;margin:8px 0 5px;padding:0 14px;border:1px solid var(--line);border-radius:11px;background:var(--surface2);color:var(--ink);font-size:12px;font-weight:700;letter-spacing:.1px;transition:background .16s ease,border-color .16s ease,transform .16s ease}
+.menu-bottom #checkUpdatesButton:before{content:"↻";font-size:17px;line-height:1;color:var(--accent)}
+.menu-bottom #checkUpdatesButton:hover{background:var(--accentSoft);border-color:var(--accent)}
+.menu-bottom #checkUpdatesButton:active{transform:scale(.985)}
+.menu-bottom #checkUpdatesButton:disabled{opacity:.65;cursor:wait}
+.menu-bottom #checkUpdatesButton[aria-busy="true"]:before{content:"";width:13px;height:13px;border:2px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:updateSpin .7s linear infinite}
+#updateCheckStatus{min-height:0;margin:5px 1px 10px;font-size:11px;line-height:1.55}
+#updateCheckStatus:empty{display:none}
+#updateCheckStatus[data-state="success"]{color:#16834a}
+#updateCheckStatus[data-state="error"]{color:#c04444}
+#updateCheckStatus[data-state="available"]{color:var(--accent);font-weight:700}
+.az-mark{display:block;font-size:12px;font-weight:900;letter-spacing:-.8px;line-height:1;color:currentColor}
+.menu-icon-index{font-family:var(--sans)}
+@keyframes updateSpin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.menu-bottom #checkUpdatesButton[aria-busy="true"]:before{animation:none}}
