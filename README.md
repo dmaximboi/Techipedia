@@ -55,7 +55,7 @@ Techipedia is intended to cover, among other areas:
 - `scripts/`: validation and word-count utilities.
 - `app/`: future offline-first HTML, CSS and JavaScript application.
 
-The dictionary currently contains **300 technology terms**, including 50 new entries added in this update. The new entries are marked as drafts for editorial review. Both `app/data/words.json` and `app/web/data/words.json` contain the same 300-entry dataset. The web application reads the `app/web/data/words.json` copy; Capacitor packages the `app/web/` directory when Android assets are synchronised.
+The dictionary currently contains **600 technology terms**, including 200 new entries added in the latest update. The new entries are marked as drafts for editorial review. Both `app/data/words.json` and `app/web/data/words.json` contain the same 600-entry dataset. The web application reads the `app/web/data/words.json` copy; Capacitor packages the `app/web/` directory when Android assets are synchronised.
 
 ## Entry status
 
