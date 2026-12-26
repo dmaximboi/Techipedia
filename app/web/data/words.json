@@ -354,7 +354,8 @@
       "The CPU executes machine instructions through repeated processing cycles.",
       "Core count, architecture, cache, clock behaviour and workload all affect performance.",
       "The operating system schedules processes and threads to share processor time."
-    ]
+    ],
+    "acronymExpansion": "Central Processing Unit"
   },
   {
     "id": "TEC-000007",
@@ -407,7 +408,8 @@
       "RAM provides fast, directly accessible working storage for active tasks.",
       "Its contents are generally lost when power is removed.",
       "Capacity, speed, latency and memory configuration can all influence performance."
-    ]
+    ],
+    "acronymExpansion": "Random Access Memory"
   },
   {
     "id": "TEC-000008",
@@ -468,7 +470,8 @@
       "Use elements according to their meaning and purpose.",
       "Keep document structure logical, with headings in a sensible hierarchy.",
       "Use labels, alternative text and native controls to improve accessibility."
-    ]
+    ],
+    "acronymExpansion": "HyperText Markup Language"
   },
   {
     "term": "Database",
@@ -782,7 +785,8 @@
     "status": "published",
     "id": "TEC-000017",
     "partOfSpeech": "noun",
-    "pronunciation": ""
+    "pronunciation": "",
+    "acronymExpansion": "Hypertext Transfer Protocol"
   },
   {
     "term": "HTTPS",
@@ -844,7 +848,8 @@
     "status": "published",
     "id": "TEC-000019",
     "partOfSpeech": "noun",
-    "pronunciation": ""
+    "pronunciation": "",
+    "acronymExpansion": "Hypertext Transfer Protocol Secure"
   },
   {
     "term": "Encryption",
@@ -2008,7 +2013,8 @@
       "Understand the main mechanism and the assumptions it relies on.",
       "Compare benefits with limitations before selecting an implementation.",
       "Test the result in the environment where it will actually be used."
-    ]
+    ],
+    "acronymExpansion": "Cascading Style Sheets"
   },
   {
     "id": "TEC-000032",
@@ -2148,7 +2154,8 @@
       "Understand the main mechanism and the assumptions it relies on.",
       "Compare benefits with limitations before selecting an implementation.",
       "Test the result in the environment where it will actually be used."
-    ]
+    ],
+    "acronymExpansion": "Domain Name System"
   },
   {
     "id": "TEC-000034",
@@ -2428,7 +2435,8 @@
       "Understand the main mechanism and the assumptions it relies on.",
       "Compare benefits with limitations before selecting an implementation.",
       "Test the result in the environment where it will actually be used."
-    ]
+    ],
+    "acronymExpansion": "Integrated Development Environment"
   },
   {
     "id": "TEC-000038",
@@ -2582,7 +2590,8 @@
       "Understand the main mechanism and the assumptions it relies on.",
       "Compare benefits with limitations before selecting an implementation.",
       "Test the result in the environment where it will actually be used."
-    ]
+    ],
+    "acronymExpansion": "JavaScript Object Notation"
   },
   {
     "id": "TEC-000040",
@@ -3507,7 +3516,8 @@
       "Understand the main mechanism and the assumptions it relies on.",
       "Compare benefits with limitations before selecting an implementation.",
       "Test the result in the environment where it will actually be used."
-    ]
+    ],
+    "acronymExpansion": "Structured Query Language"
   },
   {
     "id": "TEC-000053",
@@ -3647,7 +3657,8 @@
       "Understand the main mechanism and the assumptions it relies on.",
       "Compare benefits with limitations before selecting an implementation.",
       "Test the result in the environment where it will actually be used."
-    ]
+    ],
+    "acronymExpansion": "Uniform Resource Locator"
   },
   {
     "id": "TEC-000055",
@@ -6396,7 +6407,8 @@
       "Software architecture",
       "Security",
       "Reliability"
-    ]
+    ],
+    "acronymExpansion": "Transport Layer Security"
   },
   {
     "id": "TEC-000501",
@@ -6460,7 +6472,8 @@
       "Software architecture",
       "Security",
       "Reliability"
-    ]
+    ],
+    "acronymExpansion": "JSON Web Token"
   },
   {
     "id": "TEC-000502",
@@ -6713,7 +6726,8 @@
       "Software architecture",
       "Security",
       "Reliability"
-    ]
+    ],
+    "acronymExpansion": "Public Key Infrastructure"
   },
   {
     "id": "TEC-000506",
@@ -7028,7 +7042,8 @@
       "Security",
       "Reliability"
     ],
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-26",
+    "acronymExpansion": "Continuous Integration and Continuous Delivery or Continuous Deployment"
   },
   {
     "id": "TEC-000511",
@@ -7344,7 +7359,8 @@
       "Software architecture",
       "Security",
       "Reliability"
-    ]
+    ],
+    "acronymExpansion": "Object-Relational Mapping"
   },
   {
     "id": "TEC-000516",
@@ -7975,7 +7991,8 @@
       "Software architecture",
       "Security",
       "Reliability"
-    ]
+    ],
+    "acronymExpansion": "Progressive Web App"
   },
   {
     "id": "TEC-000526",
@@ -8417,7 +8434,8 @@
       "Software architecture",
       "Security",
       "Reliability"
-    ]
+    ],
+    "acronymExpansion": "Extract, Transform, Load"
   },
   {
     "id": "TEC-000533",
@@ -8544,7 +8562,8 @@
       "Software architecture",
       "Security",
       "Reliability"
-    ]
+    ],
+    "acronymExpansion": "Large Language Model"
   },
   {
     "id": "TEC-000535",
@@ -8608,7 +8627,8 @@
       "Software architecture",
       "Security",
       "Reliability"
-    ]
+    ],
+    "acronymExpansion": "Retrieval-Augmented Generation"
   },
   {
     "id": "TEC-000536",
@@ -9743,7 +9763,8 @@
       "Software architecture",
       "Security",
       "Reliability"
-    ]
+    ],
+    "acronymExpansion": "Domain Name System Security Extensions"
   },
   {
     "id": "TEC-000554",
@@ -12434,7 +12455,8 @@
         "publisher": "NIST"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "acronymExpansion": "Multi-Version Concurrency Control"
   },
   {
     "id": "TEC-000185",
@@ -13054,7 +13076,8 @@
       }
     ],
     "status": "draft",
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-26",
+    "acronymExpansion": "Hypertext Transfer Protocol version 3"
   },
   {
     "id": "TEC-000193",
@@ -13131,7 +13154,8 @@
         "publisher": "NIST"
       }
     ],
-    "status": "draft"
+    "status": "draft",
+    "acronymExpansion": "Quick UDP Internet Connections"
   },
   {
     "id": "TEC-000194",
@@ -14412,7 +14436,8 @@
     ],
     "status": "draft",
     "createdAt": "2026-12-22",
-    "updatedAt": "2026-12-22"
+    "updatedAt": "2026-12-22",
+    "acronymExpansion": "Command Query Responsibility Segregation"
   },
   {
     "id": "TEC-000215",
@@ -20701,7 +20726,8 @@
     "updatedAt": "2026-12-23T05:20:00.000Z",
     "contributors": [
       "Techipedia Editorial"
-    ]
+    ],
+    "acronymExpansion": "Hypertext Transfer Protocol version 2"
   },
   {
     "id": "TEC-000334",
@@ -24756,7 +24782,8 @@
       "HTML element"
     ],
     "status": "draft",
-    "createdAt": "2026-12-24"
+    "createdAt": "2026-12-24",
+    "acronymExpansion": "HyperText Markup Language version 5"
   },
   {
     "id": "TEC-000615",
@@ -24987,9 +25014,7 @@
       "Document Object Model (DOM)",
       "CSS selector"
     ],
-    "aliases": [
-      "data-* attribute"
-    ],
+    "aliases": [],
     "status": "draft",
     "createdAt": "2026-12-24"
   },
@@ -27596,9 +27621,7 @@
       "Try/catch",
       "Fetch API"
     ],
-    "aliases": [
-      "async await"
-    ],
+    "aliases": [],
     "status": "draft",
     "createdAt": "2026-12-24",
     "updatedAt": "2026-12-26"
@@ -28391,9 +28414,7 @@
       "Async/await",
       "Debugging"
     ],
-    "aliases": [
-      "try...catch"
-    ],
+    "aliases": [],
     "status": "draft",
     "createdAt": "2026-12-24",
     "updatedAt": "2026-12-26"

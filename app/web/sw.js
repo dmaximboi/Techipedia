@@ -1,4 +1,4 @@
-const CACHE='techipedia-v18';
+const CACHE='techipedia-v19';
 const FILES=['./','./index.html','./styles.css','./app.js','./manifest.json','./assets/techipedia-logo.svg','./assets/techipedia-mark.svg','./assets/techipedia-technology.svg','./data/words.json','./support-config.js'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 // When replacing an older cache, reload open pages so they stop showing stale files.
