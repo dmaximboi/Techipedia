@@ -1,0 +1,998 @@
+[
+  {
+    "term": "Application programming interface (API)",
+    "acronymExpansion": "Application programming interface"
+  },
+  {
+    "term": "CPU",
+    "acronymExpansion": "Central Processing Unit"
+  },
+  {
+    "term": "RAM",
+    "acronymExpansion": "Random Access Memory"
+  },
+  {
+    "term": "HTML",
+    "acronymExpansion": "HyperText Markup Language"
+  },
+  {
+    "term": "IP address",
+    "acronymExpansion": "Internet Protocol"
+  },
+  {
+    "term": "Domain Name System (DNS)",
+    "acronymExpansion": "Domain Name System"
+  },
+  {
+    "term": "HTTP",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "HTTPS",
+    "acronymExpansion": "Hypertext Transfer Protocol Secure"
+  },
+  {
+    "term": "CSS",
+    "acronymExpansion": "Cascading Style Sheets"
+  },
+  {
+    "term": "DNS",
+    "acronymExpansion": "Domain Name System"
+  },
+  {
+    "term": "IDE",
+    "acronymExpansion": "Integrated Development Environment"
+  },
+  {
+    "term": "JSON",
+    "acronymExpansion": "JavaScript Object Notation"
+  },
+  {
+    "term": "Library (software)",
+    "acronymExpansion": "Library"
+  },
+  {
+    "term": "SQL",
+    "acronymExpansion": "Structured Query Language"
+  },
+  {
+    "term": "URL",
+    "acronymExpansion": "Uniform Resource Locator"
+  },
+  {
+    "term": "API gateway",
+    "acronymExpansion": "Application Programming Interface"
+  },
+  {
+    "term": "GraphQL",
+    "acronymExpansion": "Graph Query Language"
+  },
+  {
+    "term": "ACID properties",
+    "acronymExpansion": "Atomicity, Consistency, Isolation and Durability"
+  },
+  {
+    "term": "Command-line interface (CLI)",
+    "acronymExpansion": "Command-Line Interface"
+  },
+  {
+    "term": "Cross-origin resource sharing (CORS)",
+    "acronymExpansion": "Cross-Origin Resource Sharing"
+  },
+  {
+    "term": "Cross-site request forgery (CSRF)",
+    "acronymExpansion": "Cross-Site Request Forgery"
+  },
+  {
+    "term": "Infrastructure as code (IaC)",
+    "acronymExpansion": "Infrastructure as Code"
+  },
+  {
+    "term": "Virtual private network (VPN)",
+    "acronymExpansion": "Virtual Private Network"
+  },
+  {
+    "term": "Software development kit (SDK)",
+    "acronymExpansion": "Software Development Kit"
+  },
+  {
+    "term": "Cross-site scripting (XSS)",
+    "acronymExpansion": "Cross-Site Scripting"
+  },
+  {
+    "term": "Multi-factor authentication (MFA)",
+    "acronymExpansion": "Multi-Factor Authentication"
+  },
+  {
+    "term": "OAuth 2.0",
+    "acronymExpansion": "Open Authorization"
+  },
+  {
+    "term": "TLS",
+    "acronymExpansion": "Transport Layer Security"
+  },
+  {
+    "term": "JWT",
+    "acronymExpansion": "JSON Web Token"
+  },
+  {
+    "term": "PKI",
+    "acronymExpansion": "Public Key Infrastructure"
+  },
+  {
+    "term": "CI/CD",
+    "acronymExpansion": "Continuous Integration and Continuous Delivery or Continuous Deployment"
+  },
+  {
+    "term": "ORM",
+    "acronymExpansion": "Object-Relational Mapping"
+  },
+  {
+    "term": "PWA",
+    "acronymExpansion": "Progressive Web App"
+  },
+  {
+    "term": "PostgreSQL",
+    "acronymExpansion": "PostgreSQL database system (Postgres + SQL)"
+  },
+  {
+    "term": "SQLite",
+    "acronymExpansion": "SQLite database engine (SQL = Structured Query Language)"
+  },
+  {
+    "term": "NoSQL Database",
+    "acronymExpansion": "Not Only SQL"
+  },
+  {
+    "term": "ETL",
+    "acronymExpansion": "Extract, Transform, Load"
+  },
+  {
+    "term": "LLM",
+    "acronymExpansion": "Large Language Model"
+  },
+  {
+    "term": "RAG",
+    "acronymExpansion": "Retrieval-Augmented Generation"
+  },
+  {
+    "term": "Semantic HTML",
+    "acronymExpansion": "HyperText Markup Language"
+  },
+  {
+    "term": "DNSSEC",
+    "acronymExpansion": "Domain Name System Security Extensions"
+  },
+  {
+    "term": "IPv6",
+    "acronymExpansion": "Internet Protocol version 6"
+  },
+  {
+    "term": "Breadth-first search (BFS)",
+    "acronymExpansion": "Breadth-First Search"
+  },
+  {
+    "term": "Depth-first search (DFS)",
+    "acronymExpansion": "Depth-First Search"
+  },
+  {
+    "term": "CAP theorem",
+    "acronymExpansion": "Consistency, Availability and Partition Tolerance"
+  },
+  {
+    "term": "MVCC",
+    "acronymExpansion": "Multi-Version Concurrency Control"
+  },
+  {
+    "term": "Content Security Policy (CSP)",
+    "acronymExpansion": "Content Security Policy"
+  },
+  {
+    "term": "HTTP Strict Transport Security (HSTS)",
+    "acronymExpansion": "HTTP Strict Transport Security"
+  },
+  {
+    "term": "Subresource Integrity (SRI)",
+    "acronymExpansion": "Subresource Integrity"
+  },
+  {
+    "term": "DNS over HTTPS (DoH)",
+    "acronymExpansion": "DNS over HTTPS"
+  },
+  {
+    "term": "DNS over TLS (DoT)",
+    "acronymExpansion": "DNS over TLS"
+  },
+  {
+    "term": "HTTP/3",
+    "acronymExpansion": "Hypertext Transfer Protocol version 3"
+  },
+  {
+    "term": "QUIC",
+    "acronymExpansion": "Quick UDP Internet Connections"
+  },
+  {
+    "term": "Content Delivery Network (CDN)",
+    "acronymExpansion": "Content Delivery Network"
+  },
+  {
+    "term": "WebRTC",
+    "acronymExpansion": "Web Real-Time Communication"
+  },
+  {
+    "term": "Transport Layer Security (TLS) handshake",
+    "acronymExpansion": "Transport Layer Security"
+  },
+  {
+    "term": "Public key infrastructure (PKI)",
+    "acronymExpansion": "Public Key Infrastructure"
+  },
+  {
+    "term": "OAuth 2.0 authorisation code flow",
+    "acronymExpansion": "Open Authorization"
+  },
+  {
+    "term": "OpenID Connect (OIDC)",
+    "acronymExpansion": "OpenID Connect"
+  },
+  {
+    "term": "ACID isolation levels",
+    "acronymExpansion": "Atomicity, Consistency, Isolation and Durability"
+  },
+  {
+    "term": "Compare-and-swap (CAS)",
+    "acronymExpansion": "Compare-and-Swap"
+  },
+  {
+    "term": "CQRS",
+    "acronymExpansion": "Command Query Responsibility Segregation"
+  },
+  {
+    "term": "Change data capture (CDC)",
+    "acronymExpansion": "Change Data Capture"
+  },
+  {
+    "term": "CSP nonce",
+    "acronymExpansion": "Content Security Policy"
+  },
+  {
+    "term": "OpenID Connect ID token",
+    "acronymExpansion": "OpenID identity standard"
+  },
+  {
+    "term": "Proof Key for Code Exchange (PKCE)",
+    "acronymExpansion": "Proof Key for Code Exchange"
+  },
+  {
+    "term": "JSON Web Key Set (JWKS)",
+    "acronymExpansion": "JSON Web Key Set"
+  },
+  {
+    "term": "Retrieval-augmented generation (RAG)",
+    "acronymExpansion": "Retrieval-Augmented Generation"
+  },
+  {
+    "term": "Mixture of experts (MoE)",
+    "acronymExpansion": "Mixture of Experts"
+  },
+  {
+    "term": "Software bill of materials (SBOM)",
+    "acronymExpansion": "Software Bill of Materials"
+  },
+  {
+    "term": "Progressive web app (PWA)",
+    "acronymExpansion": "Progressive Web App"
+  },
+  {
+    "term": "IndexedDB",
+    "acronymExpansion": "Indexed Database API"
+  },
+  {
+    "term": "WebAssembly (Wasm)",
+    "acronymExpansion": "WebAssembly"
+  },
+  {
+    "term": "Software-defined networking (SDN)",
+    "acronymExpansion": "Software-Defined Networking"
+  },
+  {
+    "term": "Network function virtualisation (NFV)",
+    "acronymExpansion": "Network Functions Virtualisation"
+  },
+  {
+    "term": "System-on-chip (SoC)",
+    "acronymExpansion": "System on a Chip"
+  },
+  {
+    "term": "Battery management system (BMS)",
+    "acronymExpansion": "Battery Management System"
+  },
+  {
+    "term": "Time-sensitive networking (TSN)",
+    "acronymExpansion": "Time-Sensitive Networking"
+  },
+  {
+    "term": "Ultra-wideband (UWB)",
+    "acronymExpansion": "Ultra-Wideband"
+  },
+  {
+    "term": "Field-programmable gate array (FPGA)",
+    "acronymExpansion": "Field-Programmable Gate Array"
+  },
+  {
+    "term": "Application-specific integrated circuit (ASIC)",
+    "acronymExpansion": "Application-Specific Integrated Circuit"
+  },
+  {
+    "term": "Conflict-free replicated data type (CRDT)",
+    "acronymExpansion": "Conflict-Free Replicated Data Type"
+  },
+  {
+    "term": "Service-level objective (SLO)",
+    "acronymExpansion": "Service-Level Objective"
+  },
+  {
+    "term": "Mutual TLS (mTLS)",
+    "acronymExpansion": "Mutual Transport Layer Security"
+  },
+  {
+    "term": "API versioning",
+    "acronymExpansion": "Application Programming Interface"
+  },
+  {
+    "term": "OpenAPI specification",
+    "acronymExpansion": "OpenAPI specification for describing HTTP APIs"
+  },
+  {
+    "term": "gRPC",
+    "acronymExpansion": "Google Remote Procedure Call"
+  },
+  {
+    "term": "API Contract",
+    "acronymExpansion": "Application Programming Interface"
+  },
+  {
+    "term": "API Endpoint",
+    "acronymExpansion": "Application Programming Interface"
+  },
+  {
+    "term": "DNS Spoofing",
+    "acronymExpansion": "Domain Name System"
+  },
+  {
+    "term": "HTTP/2",
+    "acronymExpansion": "Hypertext Transfer Protocol version 2"
+  },
+  {
+    "term": "IP Allowlisting",
+    "acronymExpansion": "Internet Protocol"
+  },
+  {
+    "term": "Secure API",
+    "acronymExpansion": "Application Programming Interface"
+  },
+  {
+    "term": "API Schema Evolution",
+    "acronymExpansion": "Application Programming Interface"
+  },
+  {
+    "term": "API Rate Limiting",
+    "acronymExpansion": "Application Programming Interface"
+  },
+  {
+    "term": "Encryption at Rest",
+    "acronymExpansion": "Representational State Transfer"
+  },
+  {
+    "term": "HTML element",
+    "acronymExpansion": "HyperText Markup Language"
+  },
+  {
+    "term": "HTML attribute",
+    "acronymExpansion": "HyperText Markup Language"
+  },
+  {
+    "term": "DOCTYPE declaration",
+    "acronymExpansion": "Document Type Declaration"
+  },
+  {
+    "term": "HTML head element",
+    "acronymExpansion": "HyperText Markup Language"
+  },
+  {
+    "term": "HTML form",
+    "acronymExpansion": "HyperText Markup Language"
+  },
+  {
+    "term": "HTML input",
+    "acronymExpansion": "HyperText Markup Language"
+  },
+  {
+    "term": "HTML table",
+    "acronymExpansion": "HyperText Markup Language"
+  },
+  {
+    "term": "HTML list",
+    "acronymExpansion": "HyperText Markup Language"
+  },
+  {
+    "term": "HTML image element",
+    "acronymExpansion": "HyperText Markup Language"
+  },
+  {
+    "term": "Document Object Model (DOM)",
+    "acronymExpansion": "Document Object Model"
+  },
+  {
+    "term": "HTML5",
+    "acronymExpansion": "HyperText Markup Language version 5"
+  },
+  {
+    "term": "HTML entity",
+    "acronymExpansion": "HyperText Markup Language"
+  },
+  {
+    "term": "HTML canvas",
+    "acronymExpansion": "HyperText Markup Language"
+  },
+  {
+    "term": "SVG",
+    "acronymExpansion": "Scalable Vector Graphics"
+  },
+  {
+    "term": "ARIA",
+    "acronymExpansion": "Accessible Rich Internet Applications"
+  },
+  {
+    "term": "CSS selector",
+    "acronymExpansion": "Cascading Style Sheets"
+  },
+  {
+    "term": "CSS specificity",
+    "acronymExpansion": "Cascading Style Sheets"
+  },
+  {
+    "term": "CSS box model",
+    "acronymExpansion": "Cascading Style Sheets"
+  },
+  {
+    "term": "CSS Grid",
+    "acronymExpansion": "Cascading Style Sheets"
+  },
+  {
+    "term": "CSS variable",
+    "acronymExpansion": "Cascading Style Sheets"
+  },
+  {
+    "term": "CSS positioning",
+    "acronymExpansion": "Cascading Style Sheets"
+  },
+  {
+    "term": "CSS transition",
+    "acronymExpansion": "Cascading Style Sheets"
+  },
+  {
+    "term": "CSS animation",
+    "acronymExpansion": "Cascading Style Sheets"
+  },
+  {
+    "term": "CSS units",
+    "acronymExpansion": "Cascading Style Sheets"
+  },
+  {
+    "term": "Inheritance in CSS",
+    "acronymExpansion": "Cascading Style Sheets"
+  },
+  {
+    "term": "Single-page application (SPA)",
+    "acronymExpansion": "Single-page application"
+  },
+  {
+    "term": "Server-side rendering (SSR)",
+    "acronymExpansion": "Server-side rendering"
+  },
+  {
+    "term": "Client-side rendering (CSR)",
+    "acronymExpansion": "Client-side rendering"
+  },
+  {
+    "term": "Static site generation (SSG)",
+    "acronymExpansion": "Static site generation"
+  },
+  {
+    "term": "Fetch API",
+    "acronymExpansion": "Application Programming Interface"
+  },
+  {
+    "term": "JavaScript module",
+    "acronymExpansion": "ECMAScript Module"
+  },
+  {
+    "term": "Object-oriented programming",
+    "acronymExpansion": "Object-Oriented Programming"
+  },
+  {
+    "term": "Dictionary (Python)",
+    "acronymExpansion": "Dictionary"
+  },
+  {
+    "term": "SQL JOIN",
+    "acronymExpansion": "Structured Query Language"
+  },
+  {
+    "term": "SQL view",
+    "acronymExpansion": "Structured Query Language"
+  },
+  {
+    "term": "SQL injection",
+    "acronymExpansion": "Structured Query Language"
+  },
+  {
+    "term": "Pull request",
+    "acronymExpansion": "Pull Request"
+  },
+  {
+    "term": "Pipe (command line)",
+    "acronymExpansion": "Pipe"
+  },
+  {
+    "term": "SSH",
+    "acronymExpansion": "Secure Shell"
+  },
+  {
+    "term": "DHCP",
+    "acronymExpansion": "Dynamic Host Configuration Protocol"
+  },
+  {
+    "term": "MAC address",
+    "acronymExpansion": "Media Access Control address"
+  },
+  {
+    "term": "TCP",
+    "acronymExpansion": "Transmission Control Protocol"
+  },
+  {
+    "term": "UDP",
+    "acronymExpansion": "User Datagram Protocol"
+  },
+  {
+    "term": "HTTP status code",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "HTTP request method",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "HTTP header",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "REST API",
+    "acronymExpansion": "Representational State Transfer Application Programming Interface"
+  },
+  {
+    "term": "SOLID Principles",
+    "acronymExpansion": "Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation and Dependency Inversion principles"
+  },
+  {
+    "term": "PHP",
+    "acronymExpansion": "PHP: Hypertext Preprocessor"
+  },
+  {
+    "term": "MATLAB",
+    "acronymExpansion": "MATrix LABoratory"
+  },
+  {
+    "term": "COBOL",
+    "acronymExpansion": "Common Business-Oriented Language"
+  },
+  {
+    "term": "C++",
+    "acronymExpansion": "C plus plus (language name; not an acronym)"
+  },
+  {
+    "term": "OCaml",
+    "acronymExpansion": "Objective Caml"
+  },
+  {
+    "term": "REPL",
+    "acronymExpansion": "Read-Eval-Print Loop"
+  },
+  {
+    "term": "Shadow DOM",
+    "acronymExpansion": "Document Object Model"
+  },
+  {
+    "term": "AJAX",
+    "acronymExpansion": "Asynchronous JavaScript and XML"
+  },
+  {
+    "term": "CORS",
+    "acronymExpansion": "Cross-Origin Resource Sharing"
+  },
+  {
+    "term": "HTTP Cookie",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "URI",
+    "acronymExpansion": "Uniform Resource Identifier"
+  },
+  {
+    "term": "URN",
+    "acronymExpansion": "Uniform Resource Name"
+  },
+  {
+    "term": "URL Encoding",
+    "acronymExpansion": "Uniform Resource Locator encoding"
+  },
+  {
+    "term": "MIME Type",
+    "acronymExpansion": "Multipurpose Internet Mail Extensions"
+  },
+  {
+    "term": "DNS Record",
+    "acronymExpansion": "Domain Name System"
+  },
+  {
+    "term": "AAAA Record",
+    "acronymExpansion": "IPv6 Address Record"
+  },
+  {
+    "term": "CNAME Record",
+    "acronymExpansion": "Canonical Name Record"
+  },
+  {
+    "term": "MX Record",
+    "acronymExpansion": "Mail Exchange Record"
+  },
+  {
+    "term": "TXT Record",
+    "acronymExpansion": "Text Record"
+  },
+  {
+    "term": "DNS Propagation",
+    "acronymExpansion": "Domain Name System"
+  },
+  {
+    "term": "Apache HTTP Server",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "Tailwind CSS",
+    "acronymExpansion": "Cascading Style Sheets"
+  },
+  {
+    "term": "ESLint",
+    "acronymExpansion": "ECMAScript Lint"
+  },
+  {
+    "term": "BASE Properties",
+    "acronymExpansion": "Basically Available, Soft State, Eventual Consistency"
+  },
+  {
+    "term": "ELT",
+    "acronymExpansion": "Extract, Load, Transform"
+  },
+  {
+    "term": "ORC File Format",
+    "acronymExpansion": "Optimized Row Columnar"
+  },
+  {
+    "term": "OSI Model",
+    "acronymExpansion": "Open Systems Interconnection"
+  },
+  {
+    "term": "TCP/IP Model",
+    "acronymExpansion": "Transmission Control Protocol / Internet Protocol"
+  },
+  {
+    "term": "IP Subnetting",
+    "acronymExpansion": "Internet Protocol"
+  },
+  {
+    "term": "CIDR",
+    "acronymExpansion": "Classless Inter-Domain Routing"
+  },
+  {
+    "term": "NAT",
+    "acronymExpansion": "Network Address Translation"
+  },
+  {
+    "term": "PAT",
+    "acronymExpansion": "Port Address Translation"
+  },
+  {
+    "term": "VLAN",
+    "acronymExpansion": "Virtual Local Area Network"
+  },
+  {
+    "term": "VPN",
+    "acronymExpansion": "Virtual Private Network"
+  },
+  {
+    "term": "IPsec",
+    "acronymExpansion": "Internet Protocol Security"
+  },
+  {
+    "term": "BGP",
+    "acronymExpansion": "Border Gateway Protocol"
+  },
+  {
+    "term": "OSPF",
+    "acronymExpansion": "Open Shortest Path First"
+  },
+  {
+    "term": "MTU",
+    "acronymExpansion": "Maximum Transmission Unit"
+  },
+  {
+    "term": "ARP",
+    "acronymExpansion": "Address Resolution Protocol"
+  },
+  {
+    "term": "ICMP",
+    "acronymExpansion": "Internet Control Message Protocol"
+  },
+  {
+    "term": "DNS over HTTPS",
+    "acronymExpansion": "Domain Name System"
+  },
+  {
+    "term": "DNS over TLS",
+    "acronymExpansion": "Domain Name System"
+  },
+  {
+    "term": "DHCP Lease",
+    "acronymExpansion": "Dynamic Host Configuration Protocol lease"
+  },
+  {
+    "term": "TCP Congestion Control",
+    "acronymExpansion": "Transmission Control Protocol congestion control"
+  },
+  {
+    "term": "OpenID Connect",
+    "acronymExpansion": "OpenID identity standard"
+  },
+  {
+    "term": "SAML",
+    "acronymExpansion": "Security Assertion Markup Language"
+  },
+  {
+    "term": "Salt (Cryptography)",
+    "acronymExpansion": "Salt"
+  },
+  {
+    "term": "HMAC",
+    "acronymExpansion": "Hash-Based Message Authentication Code"
+  },
+  {
+    "term": "AES",
+    "acronymExpansion": "Advanced Encryption Standard"
+  },
+  {
+    "term": "RSA",
+    "acronymExpansion": "Rivest–Shamir–Adleman"
+  },
+  {
+    "term": "SHA-256",
+    "acronymExpansion": "Secure Hash Algorithm 256-bit"
+  },
+  {
+    "term": "ARP Spoofing",
+    "acronymExpansion": "Address Resolution Protocol"
+  },
+  {
+    "term": "Span (Distributed Tracing)",
+    "acronymExpansion": "Span"
+  },
+  {
+    "term": "Sampling (Observability)",
+    "acronymExpansion": "Sampling"
+  },
+  {
+    "term": "TTL",
+    "acronymExpansion": "Time to Live"
+  },
+  {
+    "term": "TLS handshake",
+    "acronymExpansion": "Transport Layer Security"
+  },
+  {
+    "term": "Mutual TLS",
+    "acronymExpansion": "Transport Layer Security"
+  },
+  {
+    "term": "HSTS",
+    "acronymExpansion": "HTTP Strict Transport Security"
+  },
+  {
+    "term": "CSRF",
+    "acronymExpansion": "Cross-Site Request Forgery"
+  },
+  {
+    "term": "XSS",
+    "acronymExpansion": "Cross-Site Scripting"
+  },
+  {
+    "term": "SSRF",
+    "acronymExpansion": "Server-Side Request Forgery"
+  },
+  {
+    "term": "PBKDF2",
+    "acronymExpansion": "Password-Based Key Derivation Function 2"
+  },
+  {
+    "term": "TPM",
+    "acronymExpansion": "Trusted Platform Module"
+  },
+  {
+    "term": "LRU cache",
+    "acronymExpansion": "Least Recently Used"
+  },
+  {
+    "term": "Correlation ID",
+    "acronymExpansion": "Identifier"
+  },
+  {
+    "term": "UEFI",
+    "acronymExpansion": "Unified Extensible Firmware Interface"
+  },
+  {
+    "term": "GPT partition table",
+    "acronymExpansion": "GUID Partition Table"
+  },
+  {
+    "term": "DRAM",
+    "acronymExpansion": "Dynamic Random-Access Memory"
+  },
+  {
+    "term": "SRAM",
+    "acronymExpansion": "Static Random-Access Memory"
+  },
+  {
+    "term": "ECC memory",
+    "acronymExpansion": "Error-Correcting Code"
+  },
+  {
+    "term": "CPU core",
+    "acronymExpansion": "Central Processing Unit core"
+  },
+  {
+    "term": "MOSFET",
+    "acronymExpansion": "Metal-Oxide-Semiconductor Field-Effect Transistor"
+  },
+  {
+    "term": "NDVI",
+    "acronymExpansion": "Normalized Difference Vegetation Index"
+  },
+  {
+    "term": "JSON Schema",
+    "acronymExpansion": "JavaScript Object Notation Schema"
+  },
+  {
+    "term": "NDJSON",
+    "acronymExpansion": "Newline Delimited JSON"
+  },
+  {
+    "term": "SOCKS proxy",
+    "acronymExpansion": "Socket Secure"
+  },
+  {
+    "term": "HTTP 301",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "HTTP 302",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "HTTP 304",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "HTTP 401",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "HTTP 403",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "HTTP 404",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "HTTP 429",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "HTTP 500",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "HTTP 502",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "HTTP 503",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "HTTP 504",
+    "acronymExpansion": "Hypertext Transfer Protocol"
+  },
+  {
+    "term": "IEEE 754",
+    "acronymExpansion": "Institute of Electrical and Electronics Engineers"
+  },
+  {
+    "term": "SIMD",
+    "acronymExpansion": "Single Instruction, Multiple Data"
+  },
+  {
+    "term": "MIMD",
+    "acronymExpansion": "Multiple Instruction, Multiple Data"
+  },
+  {
+    "term": "GPU compute",
+    "acronymExpansion": "Graphics Processing Unit compute"
+  },
+  {
+    "term": "CUDA",
+    "acronymExpansion": "Compute Unified Device Architecture"
+  },
+  {
+    "term": "OpenCL",
+    "acronymExpansion": "Open Computing Language"
+  },
+  {
+    "term": "FPGA",
+    "acronymExpansion": "Field-Programmable Gate Array"
+  },
+  {
+    "term": "ASIC",
+    "acronymExpansion": "Application-Specific Integrated Circuit"
+  },
+  {
+    "term": "I2C",
+    "acronymExpansion": "Inter-Integrated Circuit"
+  },
+  {
+    "term": "SPI",
+    "acronymExpansion": "Serial Peripheral Interface"
+  },
+  {
+    "term": "UART",
+    "acronymExpansion": "Universal Asynchronous Receiver-Transmitter"
+  },
+  {
+    "term": "CAN bus",
+    "acronymExpansion": "Controller Area Network"
+  },
+  {
+    "term": "MQTT",
+    "acronymExpansion": "Message Queuing Telemetry Transport"
+  },
+  {
+    "term": "CoAP",
+    "acronymExpansion": "Constrained Application Protocol"
+  },
+  {
+    "term": "ARIMA",
+    "acronymExpansion": "AutoRegressive Integrated Moving Average"
+  },
+  {
+    "term": "SMOTE",
+    "acronymExpansion": "Synthetic Minority Over-sampling Technique"
+  },
+  {
+    "term": "ROC curve",
+    "acronymExpansion": "Receiver Operating Characteristic"
+  },
+  {
+    "term": "ICE plot",
+    "acronymExpansion": "Individual Conditional Expectation"
+  }
+]
