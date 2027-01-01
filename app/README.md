@@ -11,7 +11,7 @@ Serve this folder over HTTP; service workers do not work reliably from file URLs
 
 ## Dictionary content and Android packaging
 
-The base dictionary is `app/data/words.json`, with 500 additional entries in `app/data/words-extra.json` and acronym expansions in `app/data/acronym-overrides.json`. The web application loads the matching files from `app/web/data/`. Keep the base, supplemental and override files in sync; the app combines them into 1,900 searchable entries.
+The base dictionary is `app/data/words.json`, with 1,100 additional entries in `app/data/words-extra.json` and acronym expansions in `app/data/acronym-overrides.json`. The web application loads the matching files from `app/web/data/`. Keep the base, supplemental and override files in sync; the app combines them into 2,500 searchable entries.
 
 Capacitor uses `webDir: "web"`, so the web dataset is the content that is copied into the native Android project. After changing dictionary content, synchronise the native project and rebuild the Android artefact:
 
@@ -22,7 +22,7 @@ Capacitor uses `webDir: "web"`, so the web dataset is the content that is copied
 
 Then build and test a signed Android App Bundle (AAB) in Android Studio. A source change in `app/web/data/words.json` does not update an already-built APK or AAB by itself. Keep the application ID `com.techipedia.app` stable after the first Play Store release.
 
-The 500 entries added in this update are marked `draft` and need editorial and reference review before they are treated as approved content. The current app loader does not filter entries by status, so do not assume draft entries are hidden from the interface.
+The 600 entries added in this update are marked `draft` and include expanded explanations, worked conceptual examples, use cases, limitations, learning notes and references. and need editorial and reference review before they are treated as approved content. The current app loader does not filter entries by status, so do not assume draft entries are hidden from the interface.
 
 ## Offline behaviour
 
