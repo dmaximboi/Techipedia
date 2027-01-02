@@ -1,1 +1,31 @@
-const CACHE='techipedia-v13';const FILES=['./','./index.html','./styles.css','./app.js','./manifest.json','./assets/techipedia-logo.svg','./assets/techipedia-mark.svg','./assets/techipedia-technology.svg','./data/words.json'];self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(caches.match(e.request).then(hit=>hit||fetch(e.request).then(res=>{if(res.ok&&new URL(e.request.url).origin===self.location.origin){const copy=res.clone();caches.open(CACHE).then(c=>c.put(e.request,copy))}return res}).catch(()=>caches.match('./index.html'))))});
+const CACHE='techipedia-v14';
+const FILES=['./','./web/index.html','./web/styles.css','./web/app.js','./web/manifest.json','./web/assets/techipedia-logo.svg','./web/assets/techipedia-mark.svg','./web/assets/techipedia-technology.svg','./web/data/words.json','./web/data/words-extra.json','./web/data/acronym-overrides.json','./web/support-config.js'];
+self.addEventListener('install',event=>event.waitUntil(
+  caches.open(CACHE)
+    .then(cache=>cache.addAll(FILES.map(path=>new Request(path,{cache:'reload'}))))
+    .then(()=>self.skipWaiting())
+));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{
+  const previous=(await caches.keys()).filter(name=>name.startsWith('techipedia-')&&name!==CACHE);
+  await Promise.all(previous.map(name=>caches.delete(name)));
+  await self.clients.claim();
+  for(const client of await self.clients.matchAll({type:'window'})){
+    client.navigate(client.url).catch(()=>{});
+  }
+})()));
+// Always prefer the deployed release. Cached files are only an offline fallback.
+self.addEventListener('fetch',event=>{
+  const request=event.request;
+  if(request.method!=='GET'||new URL(request.url).origin!==self.location.origin)return;
+  event.respondWith(fetch(request,{cache:'no-store'}).then(response=>{
+    if(response.ok){
+      const copy=response.clone();
+      event.waitUntil(caches.open(CACHE).then(cache=>cache.put(request,copy)));
+    }
+    return response;
+  }).catch(async()=>{
+    return (await caches.match(request)) ||
+      (request.mode==='navigate' ? await caches.match('./') : null) ||
+      Response.error();
+  }));
+});
