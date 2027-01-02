@@ -1,6 +1,6 @@
 {
   "name": "techipedia",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "private": true,
   "description": "Offline-first technology dictionary",
   "scripts": {
