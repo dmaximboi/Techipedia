@@ -97,3 +97,5 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 .menu-icon-index{font-family:var(--sans)}
 @keyframes updateSpin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.menu-bottom #checkUpdatesButton[aria-busy="true"]:before{animation:none}}
+
+footer .footer-support{font-weight:600;text-decoration:none;color:var(--accent)}
